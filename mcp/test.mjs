@@ -40,6 +40,10 @@ test("search is offline, paginated and preserves distinct editions", () => {
     assert.equal(search({ query: item.slug }).models[0].slug, item.slug);
   }
   assert.equal(search({ query: "１‑６０" }).models[0].slug, glb);
+  assert.equal(search({ query: "DB" }).total, 1);
+  assert.equal(search({ query: "1-60" }).total, 1);
+  assert.equal(search({ query: "Ratchet 1-60" }).models[0].slug, glb);
+  assert.equal(search({ query: "BX-50" }).total, 9);
   assert.equal(search({ query: "ghostcircle" }).models[0].name, "Ghost Circle");
   assert.equal(search({ query: "BX-50-03" }).total, 2);
   assert.deepEqual(search({ query: "BX-50-03" }).models.map(m => m.variant), ["A", "B"]);

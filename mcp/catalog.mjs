@@ -59,16 +59,18 @@ if (models.size !== manifest.counts.total) throw new Error("Incomplete catalog")
 
 export function search({ query = "", category, offset = 0, limit = 12 }) {
   const term = fold(query);
+  const exactCode = term && [...models.values()].some(({ summary }) => fold(summary.code) === term);
   const matches = [];
   for (const { summary: part } of models.values()) {
     if (category && part.category !== category) continue;
     const code = fold(part.code), name = fold(part.name);
     const slug = fold(part.slug);
     if (query.trim() && !term) continue;
+    if (exactCode && code !== term) continue;
     const rank = !term || term === code || term === slug ? 0
       : term === name ? 1
       : code.startsWith(term) || name.startsWith(term) ? 2
-      : (code + name).includes(term) || slug.includes(term) || (name + code).includes(term) ? 3
+      : (code + name).includes(term) || (part.category + code).includes(term) || (name + code).includes(term) || (part.category + name).includes(term) ? 3
       : -1;
     if (rank >= 0) matches.push({ rank, part });
   }
