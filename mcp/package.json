@@ -1,7 +1,7 @@
 {
   "name": "@outsmartchad/321goshoot-mcp",
-  "version": "1.0.0",
-  "description": "Find and download verified 321GoShoot 3D models with a local MCP client.",
+  "version": "1.1.0",
+  "description": "Find parts, share a build and export a verified, assembled 321GoShoot GLB with a local MCP agent.",
   "type": "module",
   "private": true,
   "license": "MIT",

@@ -1,26 +1,38 @@
 # Beyblade X Open 3D
 
-**412 freely downloadable parts, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
+**414 freely downloadable parts, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
 
-[3D archive](https://321goshoot.app/3d/) · [MCP for agents](mcp) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS)
+[Combo Studio](https://321goshoot.app/3d/studio/) · [3D archive](https://321goshoot.app/3d/) · [MCP for agents](mcp) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS) · [Contribute](CONTRIBUTING.md)
 
 | Folder | Models | Contents |
 | --- | ---: | --- |
-| [Blades](models/blades-clean) | 318 | Layered chassis, machined faces, raised inserts and neutral centers |
+| [Blades](models/blades-clean) | 320 | Layered chassis, machined faces, raised inserts and neutral centers |
 | [Ratchets](models/ratchets) | 38 | Molded shoulders, fasteners and four single-lobe profiles with planar cheeks |
 | [Bits](models/bits) | 56 | Shafts, pinions, flanges and contact profiles |
 
-All 824 files are self-contained. Geometry is in meters with Y up. Dimensions and finishes are approximate reconstructions for visualization. The collection excludes catalog photographs, printed artwork and separately reconstructed photo editions.
+All 828 files are self-contained. Geometry is in meters with Y up. Dimensions and finishes are approximate reconstructions for visualization. The collection excludes catalog photographs, printed artwork and separately reconstructed photo editions.
+
+## Assemble a combo
+
+[Open Wizard Rod · 9-60 · Ball](https://321goshoot.app/3d/studio/?blade=blade-bx-35-04-wizardrod-d4eee0-clean&ratchet=ratchet-9-60&bit=bit-b). Swap parts, separate the layers, spin the assembly or copy a link that preserves your choices. Export the assembled neutral meshes as one GLB with individually selectable parts. No sign-in is required.
+
+The [assembly engine](studio) is shared by the browser and MCP. It estimates dimensions from the meshes. You can enter measured masses to refine the weight and vertical balance estimate. The preview does not establish physical fit, tournament legality or performance.
+
+The [archive](https://321goshoot.app/3d/) also shows 11 photo-based editions reserved for preview. The open collection covers blades, ratchets and bits. Individual chips and modular blade layers are outside this release. [Suggest a missing part](CONTRIBUTING.md).
 
 ## Download a pair
 
-Find the part in [manifest.json](manifest.json) using its unique `slug`. Some product codes refer to multiple releases or variants. Each record includes a display name, category, triangle count, relative paths, sizes and SHA-256 checksums.
+Find the part in [manifest.json](manifest.json) using its unique `slug`. Legacy product identifiers remain searchable through the optional `aliases` field. Some product codes refer to multiple releases or variants. Each record includes a display name, category, triangle count, relative paths, sizes and SHA-256 checksums.
 
 For example, [1-60 GLB](models/ratchets/ratchet-1-60.glb) and [1-60 USDZ](models/ratchets/ratchet-1-60.usdz) share the same geometry. GLB works with web viewers and Blender. USDZ supports Apple Quick Look.
 
 ## Ask an agent
 
-Install the [321GoShoot MCP server](mcp) and ask your agent to find the 1-60 ratchet, download the GLB and return the credit line. The local server verifies each file before saving it.
+Install the [321GoShoot MCP server](mcp) and give your agent this request.
+
+> Build me a Wizard Rod 9-60 Ball, show me the 3D assembly and download it as GLB.
+
+The server returns a Studio link, verifies each input against a pinned catalog and saves the assembled file locally. Use `search_models` to choose a specific edition. [Share your build or tell us what you made](CONTRIBUTING.md).
 
 ## Browse and validate a checkout
 

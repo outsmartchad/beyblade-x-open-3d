@@ -162,6 +162,9 @@
     .btn:hover { border-color: var(--accent); }
     @media (max-width: 760px) {
       body { grid-template-columns: 1fr; grid-template-rows: 46vh 54vh; }
+      .hud { flex-direction: column; align-items: stretch; gap: 6px; bottom: 8px; }
+      .card { padding: 6px; gap: 5px; flex-wrap: wrap; }
+      .btn { font-size: 11px; padding: 5px; }
       aside { border-right: none; border-bottom: 1px solid var(--border); }
     }
   </style>
@@ -202,8 +205,9 @@
         </div>
       </div>
       <div class="card" id="hud-links">
-        <a class="btn" id="dl-glb" download>Download GLB</a>
-        <a class="btn" id="dl-usdz" download>Download USDZ</a>
+        <a class="btn" id="combo">Combo Studio ↗</a>
+        <a class="btn" id="dl-glb" download>GLB ↓</a>
+        <a class="btn" id="dl-usdz" download>USDZ ↓</a>
       </div>
     </div>
   </main>
@@ -230,6 +234,9 @@
       viewer.alt = hudName.textContent;
       history.replaceState(null, "", "#" + it.slug);
       hudMeta.textContent = `${it.triangles.toLocaleString()} tris · ${(it.glb_bytes / 1024).toFixed(0)} KB GLB · ${(it.usdz_bytes / 1024).toFixed(0)} KB USDZ · ${it.generator}`;
+      const build = new URL("https://321goshoot.app/3d/studio/");
+      build.searchParams.set(it.category === "blade-clean" ? "blade" : it.category, it.slug);
+      document.getElementById("combo").href = build.href;
       dlGlb.href = glbUrl;
       dlUsdz.href = usdzUrl;
       renderList();
