@@ -2,10 +2,12 @@ Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 Copyright (c) 2026 Vincent So (outsmartchad)
 
-All 3D geometry assets under `models/` in this repository are clean-room
+This license covers the geometry in `models/` and `equipment/models/` and the
+associated court data in `equipment/courts/`. The original parts are clean-room
 parametric CAD reconstructions (Ratchets, Bits) or untextured neutral-emblem
 chassis meshes (Blades) containing zero third-party artwork, brand marks,
-logos, or copyrighted textures.
+logos, or copyrighted textures. Equipment models are independently authored,
+logo-free approximations with no printed graphics.
 
 You are free to:
   - Share: copy and redistribute the material in any medium or format

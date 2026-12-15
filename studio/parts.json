@@ -1365,7 +1365,12 @@
     "radius": 8.275,
     "seatY": 0.999,
     "grams": 2.0,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.36,
+      0,
+      0
+    ]
   },
   "bit-j": {
     "minY": -13.097,
@@ -1383,7 +1388,12 @@
     "radius": 8.275,
     "seatY": 0.999,
     "grams": 2,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.36,
+      0,
+      0
+    ]
   },
   "bit-l": {
     "minY": -13.147,
@@ -1428,7 +1438,12 @@
     "radius": 8.275,
     "seatY": 0.4,
     "grams": 2,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.36,
+      0,
+      0
+    ]
   },
   "bit-lr": {
     "minY": -12.5,
@@ -1437,7 +1452,12 @@
     "radius": 8.275,
     "seatY": 0.4,
     "grams": 2,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.36,
+      0,
+      0
+    ]
   },
   "bit-m": {
     "minY": -13.1,
@@ -1510,7 +1530,12 @@
     "seatY": 9.235,
     "integrated": true,
     "grams": 8.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.71,
+      0,
+      0
+    ]
   },
   "bit-p": {
     "minY": -13.1,
@@ -1573,7 +1598,12 @@
     "radius": 8.275,
     "seatY": 0.998,
     "grams": 2,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.36,
+      0,
+      0
+    ]
   },
   "bit-tp": {
     "minY": -13.1,
@@ -1582,7 +1612,12 @@
     "radius": 8.275,
     "seatY": 1.0,
     "grams": 2,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.36,
+      0,
+      0
+    ]
   },
   "bit-tr": {
     "minY": -9.235,
@@ -1592,7 +1627,12 @@
     "seatY": 9.235,
     "integrated": true,
     "grams": 8.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.61004,
+      0,
+      0
+    ]
   },
   "bit-u": {
     "minY": -13.1,
@@ -1610,7 +1650,12 @@
     "radius": 8.275,
     "seatY": -0.001,
     "grams": 2,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.36,
+      0,
+      0
+    ]
   },
   "bit-un": {
     "minY": -12.1,
@@ -1664,7 +1709,12 @@
     "radius": 11.357,
     "seatY": 1.047,
     "grams": 2,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.64928,
+      0,
+      0
+    ]
   },
   "bit-z": {
     "minY": -13.1,
@@ -1681,7 +1731,12 @@
     "surfaceY": -0.079,
     "radius": 25.512,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01517,
+      0,
+      -0.00079
+    ]
   },
   "blade-bx-00-01-bx-00-01-obi-wan-kenobi-5a0652-clean": {
     "minY": -4.519,
@@ -1689,7 +1744,12 @@
     "surfaceY": -0.026,
     "radius": 26.091,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05004,
+      0,
+      0.0646
+    ]
   },
   "blade-bx-00-02-bx-00-02-chewbacca-56973d-clean": {
     "minY": -4.517,
@@ -1697,7 +1757,12 @@
     "surfaceY": -0.041,
     "radius": 26.516,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00012,
+      0,
+      -0.14999
+    ]
   },
   "blade-bx-00-02-bx-00-02-stormtrooper-7fe72e-clean": {
     "minY": -4.524,
@@ -1713,7 +1778,12 @@
     "surfaceY": 0.024,
     "radius": 26.367,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.10611,
+      0,
+      0.05112
+    ]
   },
   "blade-bx-00-03-bx-00-03-red-hulk-6508e1-clean": {
     "minY": -4.47,
@@ -1721,7 +1791,12 @@
     "surfaceY": 0.007,
     "radius": 25.457,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.15,
+      0,
+      -0.04767
+    ]
   },
   "blade-bx-00-04-bx-00-04-green-goblin-6af4d9-clean": {
     "minY": -4.486,
@@ -1729,7 +1804,12 @@
     "surfaceY": -0.012,
     "radius": 25.445,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      2e-05,
+      0,
+      -0.04944
+    ]
   },
   "blade-bx-00-04-bx-00-04-miles-morales-7bd09b-clean": {
     "minY": -4.513,
@@ -1737,7 +1817,12 @@
     "surfaceY": -0.049,
     "radius": 25.65,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05851,
+      0,
+      -0.05407
+    ]
   },
   "blade-bx-01-01-dransword-edb8d4-clean": {
     "minY": -4.48,
@@ -1745,7 +1830,12 @@
     "surfaceY": -0.096,
     "radius": 26.245,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.53555,
+      0,
+      0.05002
+    ]
   },
   "blade-bx-02-02-hellsscythe-b8c984-clean": {
     "minY": -4.528,
@@ -1753,7 +1843,12 @@
     "surfaceY": -0.029,
     "radius": 26.666,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01469,
+      0,
+      0.00036
+    ]
   },
   "blade-bx-03-03-wizardarrow-fc0e7c-clean": {
     "minY": -4.481,
@@ -1761,7 +1856,12 @@
     "surfaceY": -0.003,
     "radius": 25.545,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00047,
+      0,
+      0.04564
+    ]
   },
   "blade-bx-04-04-knightshield-8efeef-clean": {
     "minY": -4.476,
@@ -1769,7 +1869,12 @@
     "surfaceY": -0.023,
     "radius": 25.96,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.04163,
+      0,
+      -0.25023
+    ]
   },
   "blade-bx-04-knightshield-a60246-clean": {
     "minY": -4.466,
@@ -1777,7 +1882,12 @@
     "surfaceY": 0.056,
     "radius": 25.855,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.18581,
+      0,
+      0
+    ]
   },
   "blade-bx-05-wizardarrow-b8e593-clean": {
     "minY": -4.505,
@@ -1785,7 +1895,12 @@
     "surfaceY": 0.003,
     "radius": 25.856,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01438,
+      0,
+      -0.15005
+    ]
   },
   "blade-bx-06-knightshield-a68525-clean": {
     "minY": -4.476,
@@ -1793,7 +1908,12 @@
     "surfaceY": 0.046,
     "radius": 25.724,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01442,
+      0,
+      -0.05
+    ]
   },
   "blade-bx-07-dransword-853bdf-clean": {
     "minY": -4.441,
@@ -1801,7 +1921,12 @@
     "surfaceY": -0.01,
     "radius": 26.12,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14953,
+      0,
+      0.00083
+    ]
   },
   "blade-bx-08-01-hellsscythe-9d15ef-clean": {
     "minY": -4.513,
@@ -1809,7 +1934,12 @@
     "surfaceY": 0.023,
     "radius": 25.543,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.09991,
+      0,
+      0
+    ]
   },
   "blade-bx-08-02-knightshield-ac17e0-clean": {
     "minY": -4.525,
@@ -1817,7 +1947,12 @@
     "surfaceY": -0.001,
     "radius": 26.03,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      2e-05,
+      0,
+      0.00152
+    ]
   },
   "blade-bx-08-03-wizardarrow-0f5603-clean": {
     "minY": -4.506,
@@ -1825,7 +1960,12 @@
     "surfaceY": 0.038,
     "radius": 25.77,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.05024,
+      0,
+      -0.19843
+    ]
   },
   "blade-bx-13-knightlance-a4189d-clean": {
     "minY": -4.523,
@@ -1833,7 +1973,12 @@
     "surfaceY": -0.052,
     "radius": 25.751,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.03564,
+      0,
+      -0.20063
+    ]
   },
   "blade-bx-14-01-sharkedge-3595ac-clean": {
     "minY": -4.503,
@@ -1841,7 +1986,12 @@
     "surfaceY": -0.07,
     "radius": 26.019,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.033,
+      0,
+      -0.05004
+    ]
   },
   "blade-bx-14-02-sharkedge-0fb9ef-clean": {
     "minY": -4.522,
@@ -1849,7 +1999,12 @@
     "surfaceY": -0.055,
     "radius": 25.882,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04774,
+      0,
+      0.00161
+    ]
   },
   "blade-bx-14-03-dransword-effc1d-clean": {
     "minY": -4.45,
@@ -1857,7 +2012,12 @@
     "surfaceY": 0.012,
     "radius": 26.095,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.19444,
+      0,
+      -0.00022
+    ]
   },
   "blade-bx-14-04-hellsscythe-0ad3e8-clean": {
     "minY": -4.524,
@@ -1873,7 +2033,12 @@
     "surfaceY": 0.012,
     "radius": 25.77,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.09982,
+      0,
+      0
+    ]
   },
   "blade-bx-14-06-wizardarrow-25235d-clean": {
     "minY": -4.505,
@@ -1881,7 +2046,12 @@
     "surfaceY": 0.002,
     "radius": 25.503,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00026,
+      0,
+      0.00054
+    ]
   },
   "blade-bx-15-leonclaw-74631f-clean": {
     "minY": -4.513,
@@ -1897,7 +2067,12 @@
     "surfaceY": 0.004,
     "radius": 25.949,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04999,
+      0,
+      0
+    ]
   },
   "blade-bx-16-02-vipertail-f65992-clean": {
     "minY": -4.481,
@@ -1905,7 +2080,12 @@
     "surfaceY": 0.006,
     "radius": 25.878,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.30235,
+      0,
+      1e-05
+    ]
   },
   "blade-bx-16-03-vipertail-97f5f5-clean": {
     "minY": -4.511,
@@ -1921,7 +2101,12 @@
     "surfaceY": -0.033,
     "radius": 26.118,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.1,
+      0,
+      -0.04395
+    ]
   },
   "blade-bx-17-02-wizardarrow-d51f96-clean": {
     "minY": -4.508,
@@ -1929,7 +2114,12 @@
     "surfaceY": -0.029,
     "radius": 25.458,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04981,
+      0,
+      0
+    ]
   },
   "blade-bx-19-rhinohorn-880507-clean": {
     "minY": -4.522,
@@ -1937,7 +2127,12 @@
     "surfaceY": -0.064,
     "radius": 25.633,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      3e-05,
+      0,
+      -0.14853
+    ]
   },
   "blade-bx-20-01-drandagger-03be38-clean": {
     "minY": -4.44,
@@ -1953,7 +2148,12 @@
     "surfaceY": -0.094,
     "radius": 25.697,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00773,
+      0,
+      0
+    ]
   },
   "blade-bx-20-03-knightshield-ae35c4-clean": {
     "minY": -4.523,
@@ -1961,7 +2161,12 @@
     "surfaceY": 0.002,
     "radius": 25.88,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.13559,
+      0,
+      0
+    ]
   },
   "blade-bx-21-01-hellschain-c75861-clean": {
     "minY": -4.509,
@@ -1969,7 +2174,12 @@
     "surfaceY": 0.003,
     "radius": 26.237,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.15018,
+      0,
+      0
+    ]
   },
   "blade-bx-21-02-knightlance-37e020-clean": {
     "minY": -4.476,
@@ -1977,7 +2187,12 @@
     "surfaceY": 0.034,
     "radius": 26.157,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01444,
+      0,
+      0.00079
+    ]
   },
   "blade-bx-21-03-wizardarrow-7e2672-clean": {
     "minY": -4.495,
@@ -1985,7 +2200,12 @@
     "surfaceY": 0.059,
     "radius": 25.597,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.0502,
+      0,
+      -0.05
+    ]
   },
   "blade-bx-22-dransword-0075f8-clean": {
     "minY": -4.413,
@@ -1993,7 +2213,12 @@
     "surfaceY": 0.027,
     "radius": 26.018,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00454,
+      0,
+      0
+    ]
   },
   "blade-bx-24-01-wyverngale-274ced-clean": {
     "minY": -4.508,
@@ -2009,7 +2234,12 @@
     "surfaceY": 0.019,
     "radius": 25.489,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.05007,
+      0,
+      0
+    ]
   },
   "blade-bx-24-03-knightlance-0e8484-clean": {
     "minY": -4.487,
@@ -2017,7 +2247,12 @@
     "surfaceY": 0.009,
     "radius": 26.18,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01444,
+      0,
+      -0.02283
+    ]
   },
   "blade-bx-24-04-vipertail-bd57d3-clean": {
     "minY": -4.511,
@@ -2025,7 +2260,12 @@
     "surfaceY": -0.026,
     "radius": 25.74,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.20607,
+      0,
+      -0.00616
+    ]
   },
   "blade-bx-24-05-leonclaw-063cb8-clean": {
     "minY": -4.513,
@@ -2033,7 +2273,12 @@
     "surfaceY": -0.023,
     "radius": 26.256,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00042,
+      0,
+      -0.04942
+    ]
   },
   "blade-bx-24-06-wizardarrow-eb5ef4-clean": {
     "minY": -4.511,
@@ -2049,7 +2294,12 @@
     "surfaceY": 0.002,
     "radius": 25.629,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.11107,
+      0,
+      -0.05
+    ]
   },
   "blade-bx-27-01-sphinxcowl-386a27-clean": {
     "minY": -4.497,
@@ -2057,7 +2307,12 @@
     "surfaceY": -0.015,
     "radius": 26.024,
     "grams": 37,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00341,
+      0,
+      0.00073
+    ]
   },
   "blade-bx-27-02-sphinxcowl-857428-clean": {
     "minY": -4.517,
@@ -2065,7 +2320,12 @@
     "surfaceY": -0.036,
     "radius": 26.295,
     "grams": 37,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.10191,
+      0,
+      -0.14445
+    ]
   },
   "blade-bx-27-03-sphinxcowl-2c0f3f-clean": {
     "minY": -4.508,
@@ -2073,7 +2333,12 @@
     "surfaceY": -0.056,
     "radius": 25.834,
     "grams": 37,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.01066,
+      0,
+      0.01272
+    ]
   },
   "blade-bx-31-01-tyrannobeat-b63773-clean": {
     "minY": -4.489,
@@ -2081,7 +2346,12 @@
     "surfaceY": -0.023,
     "radius": 25.644,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0,
+      0,
+      -0.04563
+    ]
   },
   "blade-bx-31-02-tyrannobeat-0bd1bd-clean": {
     "minY": -4.503,
@@ -2089,7 +2359,12 @@
     "surfaceY": -0.032,
     "radius": 25.547,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.11,
+      0,
+      -0.09799
+    ]
   },
   "blade-bx-31-03-hellschain-bf1c51-clean": {
     "minY": -4.516,
@@ -2097,7 +2372,12 @@
     "surfaceY": -0.014,
     "radius": 26.454,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      6e-05,
+      0,
+      -0.09995
+    ]
   },
   "blade-bx-31-04-drandagger-14d342-clean": {
     "minY": -4.444,
@@ -2105,7 +2385,12 @@
     "surfaceY": 0.003,
     "radius": 25.922,
     "grams": 27,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.08558,
+      0,
+      -0.0499
+    ]
   },
   "blade-bx-31-05-sharkedge-63727a-clean": {
     "minY": -4.469,
@@ -2113,7 +2398,12 @@
     "surfaceY": -0.042,
     "radius": 25.919,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.05103,
+      0,
+      -0.04995
+    ]
   },
   "blade-bx-31-06-rhinohorn-91c2cc-clean": {
     "minY": -4.488,
@@ -2121,7 +2411,12 @@
     "surfaceY": -0.025,
     "radius": 25.512,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01484,
+      0,
+      -0.1
+    ]
   },
   "blade-bx-33-weisstiger-7a0a82-clean": {
     "minY": -4.523,
@@ -2129,7 +2424,12 @@
     "surfaceY": -0.119,
     "radius": 25.87,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00019,
+      0,
+      -0.1007
+    ]
   },
   "blade-bx-34-cobaltdragoon-8bd253-clean": {
     "minY": -4.482,
@@ -2138,7 +2438,12 @@
     "radius": 25.395,
     "left": true,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.10655,
+      0,
+      -0.0526
+    ]
   },
   "blade-bx-35-01-blackshell-c05389-clean": {
     "minY": -4.449,
@@ -2146,7 +2451,12 @@
     "surfaceY": -0.021,
     "radius": 25.405,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00017,
+      0,
+      -0.05
+    ]
   },
   "blade-bx-35-02-blackshell-59a6da-clean": {
     "minY": -4.47,
@@ -2154,7 +2464,12 @@
     "surfaceY": -0.046,
     "radius": 25.289,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0,
+      0,
+      -0.15
+    ]
   },
   "blade-bx-35-03-unicornsting-e93dd1-clean": {
     "minY": -4.455,
@@ -2162,7 +2477,12 @@
     "surfaceY": 0.101,
     "radius": 25.659,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04576,
+      0,
+      -0.05527
+    ]
   },
   "blade-bx-35-04-wizardrod-d4eee0-clean": {
     "minY": -4.5,
@@ -2170,7 +2490,12 @@
     "surfaceY": 0.018,
     "radius": 25.562,
     "grams": 34,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.15,
+      0,
+      0
+    ]
   },
   "blade-bx-35-05-phoenixwing-d37594-clean": {
     "minY": -4.488,
@@ -2178,7 +2503,12 @@
     "surfaceY": -0.047,
     "radius": 25.683,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00227,
+      0,
+      -0.14834
+    ]
   },
   "blade-bx-35-06-vipertail-ddaf64-clean": {
     "minY": -4.509,
@@ -2186,7 +2516,12 @@
     "surfaceY": -0.032,
     "radius": 25.736,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.05608,
+      0,
+      -0.01062
+    ]
   },
   "blade-bx-36-01-whalewave-5bf468-clean": {
     "minY": -4.518,
@@ -2202,7 +2537,12 @@
     "surfaceY": -0.033,
     "radius": 27.171,
     "grams": 34,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      6e-05,
+      0,
+      -0.04431
+    ]
   },
   "blade-bx-36-03-whalewave-35b876-clean": {
     "minY": -4.514,
@@ -2210,7 +2550,12 @@
     "surfaceY": -0.071,
     "radius": 27.056,
     "grams": 34,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14996,
+      0,
+      -0.04596
+    ]
   },
   "blade-bx-37-bearscratch-4da4b0-clean": {
     "minY": -4.509,
@@ -2226,7 +2571,12 @@
     "surfaceY": -0.021,
     "radius": 25.662,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.02694,
+      0,
+      -0.15006
+    ]
   },
   "blade-bx-38-crimsongaruda-2d019f-clean": {
     "minY": -4.487,
@@ -2234,7 +2584,12 @@
     "surfaceY": -0.021,
     "radius": 25.662,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.02694,
+      0,
+      -0.15006
+    ]
   },
   "blade-bx-39-01-shelterdrake-58ad77-clean": {
     "minY": -4.5,
@@ -2242,7 +2597,12 @@
     "surfaceY": -0.067,
     "radius": 25.426,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.13554,
+      0,
+      -0.1
+    ]
   },
   "blade-bx-39-02-shelterdrake-2deeed-clean": {
     "minY": -4.487,
@@ -2250,7 +2610,12 @@
     "surfaceY": -0.06,
     "radius": 25.456,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      5e-05,
+      0,
+      -0.04995
+    ]
   },
   "blade-bx-39-03-shelterdrake-e66c01-clean": {
     "minY": -4.476,
@@ -2258,7 +2623,12 @@
     "surfaceY": -0.044,
     "radius": 25.453,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.11003,
+      0,
+      -0.10437
+    ]
   },
   "blade-bx-44-tricerapress-a10912-clean": {
     "minY": -4.5,
@@ -2266,7 +2636,12 @@
     "surfaceY": -0.052,
     "radius": 26.163,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00221,
+      0,
+      -0.00042
+    ]
   },
   "blade-bx-45-samuraicalibur-2b595d-clean": {
     "minY": -4.417,
@@ -2274,7 +2649,12 @@
     "surfaceY": 0.013,
     "radius": 25.603,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00018,
+      0,
+      -0.14999
+    ]
   },
   "blade-bx-46-01-cobaltdrake-2813e4-clean": {
     "minY": -4.435,
@@ -2282,7 +2662,12 @@
     "surfaceY": -0.012,
     "radius": 26.032,
     "grams": 38,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.04505,
+      0,
+      -0.00143
+    ]
   },
   "blade-bx-46-02-goattackle-846e34-clean": {
     "minY": -4.504,
@@ -2290,7 +2675,12 @@
     "surfaceY": -0.087,
     "radius": 25.387,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.05006,
+      0,
+      0
+    ]
   },
   "blade-bx-48-01-cobaltdragoon-7466ea-clean": {
     "minY": -4.119,
@@ -2299,7 +2689,12 @@
     "radius": 25.36,
     "left": true,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14889,
+      0,
+      -0.05
+    ]
   },
   "blade-bx-48-02-sharkedge-087dbe-clean": {
     "minY": -4.373,
@@ -2307,7 +2702,12 @@
     "surfaceY": 0.007,
     "radius": 26.019,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.15001,
+      0,
+      -0.05009
+    ]
   },
   "blade-bx-48-03-mammothtusk-c36fcd-clean": {
     "minY": -4.171,
@@ -2315,7 +2715,12 @@
     "surfaceY": 0.315,
     "radius": 25.508,
     "grams": 38,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14973,
+      0,
+      -0.08997
+    ]
   },
   "blade-bx-48-04-hellsscythe-a550a6-clean": {
     "minY": -4.492,
@@ -2323,7 +2728,12 @@
     "surfaceY": -0.023,
     "radius": 25.617,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00345,
+      0,
+      -0.05
+    ]
   },
   "blade-bx-48-05-dranbuster-b93e64-clean": {
     "minY": -4.376,
@@ -2339,7 +2749,12 @@
     "surfaceY": -0.485,
     "radius": 26.141,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.03604,
+      0,
+      0.03811
+    ]
   },
   "blade-bx-50-03-bx-50-03-impactdrake-8ac044-clean": {
     "minY": -4.474,
@@ -2347,7 +2762,12 @@
     "surfaceY": 0.112,
     "radius": 25.257,
     "grams": 37,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04916,
+      0,
+      -0.09944
+    ]
   },
   "blade-bx-50-03-impactdrake-0b55bc-clean": {
     "minY": -4.474,
@@ -2355,7 +2775,12 @@
     "surfaceY": 0.112,
     "radius": 25.257,
     "grams": 39,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.04916,
+      0,
+      -0.09944
+    ]
   },
   "blade-bx-50-04-bx-50-04-cerberusreaper-c2fc94-clean": {
     "minY": -4.494,
@@ -2363,7 +2788,12 @@
     "surfaceY": 0.287,
     "radius": 26.274,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01426,
+      0,
+      0
+    ]
   },
   "blade-bx-50-04-ghostcircle-7b9d07-clean": {
     "minY": -4.586,
@@ -2387,7 +2817,12 @@
     "surfaceY": 0.249,
     "radius": 26.197,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00257,
+      0,
+      0.00092
+    ]
   },
   "blade-bx-50-06-bx-50-06-wolfflame-570a6b-clean": {
     "minY": -4.475,
@@ -2395,7 +2830,12 @@
     "surfaceY": 0.249,
     "radius": 26.197,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00257,
+      0,
+      0.00092
+    ]
   },
   "blade-bx-50-06-cerberusreaperb-f7cc9a-clean": {
     "minY": -4.494,
@@ -2403,7 +2843,12 @@
     "surfaceY": 0.287,
     "radius": 26.274,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01426,
+      0,
+      0
+    ]
   },
   "blade-bx-52-lusterdragoon-d77871-clean": {
     "minY": -4.452,
@@ -2412,7 +2857,12 @@
     "radius": 25.665,
     "left": true,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.03205,
+      0,
+      0.04834
+    ]
   },
   "blade-bx-53-01-aeropegasus-8af26b-clean": {
     "minY": -4.44,
@@ -2420,7 +2870,12 @@
     "surfaceY": 0.046,
     "radius": 26.41,
     "grams": 38.2,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.0146,
+      0,
+      -4e-05
+    ]
   },
   "blade-bx-53-02-arrowwizardversion2-0-5222de-clean": {
     "minY": -4.453,
@@ -2428,7 +2883,12 @@
     "surfaceY": 0.038,
     "radius": 25.302,
     "grams": 36,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.00165,
+      0,
+      0.05052
+    ]
   },
   "blade-bx-53-03-helmknightversion2-0-acab02-clean": {
     "minY": -4.464,
@@ -2436,7 +2896,12 @@
     "surfaceY": 0.025,
     "radius": 25.595,
     "grams": 32.3,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.08564,
+      0,
+      -0.00089
+    ]
   },
   "blade-bx-54-suppresssuperion-3af6f6-clean": {
     "minY": -4.407,
@@ -2444,7 +2909,12 @@
     "surfaceY": 0.038,
     "radius": 25.46,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00995,
+      0,
+      0
+    ]
   },
   "blade-bx-55-01-shatterhorus-100827-clean": {
     "minY": -4.52,
@@ -2452,7 +2922,12 @@
     "surfaceY": -0.021,
     "radius": 26.644,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00061,
+      0,
+      0
+    ]
   },
   "blade-bx-55-02-shatterhorus-a498b2-clean": {
     "minY": -4.521,
@@ -2460,7 +2935,12 @@
     "surfaceY": -0.046,
     "radius": 26.658,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00472,
+      0,
+      -0.04998
+    ]
   },
   "blade-bx-55-03-fangleont-e6b1ac-clean": {
     "minY": -4.482,
@@ -2468,7 +2948,12 @@
     "surfaceY": 0.014,
     "radius": 25.391,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00042,
+      0,
+      -0.00615
+    ]
   },
   "blade-bx-55-04-foxblastr-e4efc2-clean": {
     "minY": -4.494,
@@ -2476,7 +2961,12 @@
     "surfaceY": 0.004,
     "radius": 26.976,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00013,
+      0,
+      -0.05715
+    ]
   },
   "blade-bx-55-05-bracetriceratops-c99786-clean": {
     "minY": -4.508,
@@ -2484,7 +2974,12 @@
     "surfaceY": -0.055,
     "radius": 25.98,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01556,
+      0,
+      -0.05158
+    ]
   },
   "blade-bx-55-06-mirageclock-434911-clean": {
     "minY": -4.5,
@@ -2492,7 +2987,12 @@
     "surfaceY": 0.057,
     "radius": 25.322,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.0356,
+      0,
+      -0.00547
+    ]
   },
   "blade-bxa-01-dransword-4fd02b-clean": {
     "minY": -4.434,
@@ -2500,7 +3000,12 @@
     "surfaceY": -0.059,
     "radius": 25.863,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.0032,
+      0,
+      -0.00986
+    ]
   },
   "blade-bxc-00-01-dransword-ce2145-clean": {
     "minY": -4.447,
@@ -2508,7 +3013,12 @@
     "surfaceY": -0.104,
     "radius": 26.108,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04835,
+      0,
+      -0.09011
+    ]
   },
   "blade-bxc-00-02-dransword-ba4edc-clean": {
     "minY": -4.502,
@@ -2516,7 +3026,12 @@
     "surfaceY": -0.152,
     "radius": 25.945,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14894,
+      0,
+      -0.14025
+    ]
   },
   "blade-bxc-00-03-dransword-baa813-clean": {
     "minY": -4.479,
@@ -2524,7 +3039,12 @@
     "surfaceY": -0.14,
     "radius": 26.219,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00578,
+      0,
+      -0.09995
+    ]
   },
   "blade-bxc-01-phoenixfeather-1c27ea-clean": {
     "minY": -4.492,
@@ -2532,7 +3052,12 @@
     "surfaceY": -0.049,
     "radius": 26.471,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.09983,
+      0,
+      0.0101
+    ]
   },
   "blade-bxc-02-specialcrossbeyhellsscythe-4d58b5-clean": {
     "minY": -4.498,
@@ -2540,7 +3065,12 @@
     "surfaceY": 0.051,
     "radius": 25.571,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.13566,
+      0,
+      0.05001
+    ]
   },
   "blade-bxc-03-dranbuster-7bd11c-clean": {
     "minY": -4.382,
@@ -2548,7 +3078,12 @@
     "surfaceY": 0.023,
     "radius": 25.466,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.19983,
+      0,
+      -0.0502
+    ]
   },
   "blade-bxc-04-dransword-4d2f49-clean": {
     "minY": -4.474,
@@ -2556,7 +3091,12 @@
     "surfaceY": -0.038,
     "radius": 26.359,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.15,
+      0,
+      -0.05653
+    ]
   },
   "blade-bxc-05-phoenixwing-ff5b82-clean": {
     "minY": -4.374,
@@ -2564,7 +3104,12 @@
     "surfaceY": 0.079,
     "radius": 25.892,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.04987,
+      0,
+      -0.04568
+    ]
   },
   "blade-bxc-07-crococrunch-59b6ce-clean": {
     "minY": -4.462,
@@ -2572,7 +3117,12 @@
     "surfaceY": -0.045,
     "radius": 25.823,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00313,
+      0,
+      -0.05019
+    ]
   },
   "blade-bxc-08-phoenixfeather-799bdc-clean": {
     "minY": -4.515,
@@ -2580,7 +3130,12 @@
     "surfaceY": -0.028,
     "radius": 26.505,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.09941,
+      0,
+      -0.05026
+    ]
   },
   "blade-bxc-11-samuraisteel-e2b2d5-clean": {
     "minY": -4.523,
@@ -2596,7 +3151,12 @@
     "surfaceY": 0.31,
     "radius": 25.39,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00969,
+      0,
+      0.00835
+    ]
   },
   "blade-bxc-13-dranarcs-d721eb-clean": {
     "minY": -4.475,
@@ -2604,7 +3164,12 @@
     "surfaceY": 0.037,
     "radius": 25.42,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05,
+      0,
+      -0.00161
+    ]
   },
   "blade-bxc-15-orochicluster-347179-clean": {
     "minY": -4.498,
@@ -2612,7 +3177,12 @@
     "surfaceY": -0.086,
     "radius": 25.484,
     "grams": 45,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00047,
+      0,
+      0.09988
+    ]
   },
   "blade-bxc-18-dransword-01f875-clean": {
     "minY": -4.498,
@@ -2620,7 +3190,12 @@
     "surfaceY": -0.092,
     "radius": 26.843,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.0011,
+      0,
+      -0.00616
+    ]
   },
   "blade-bxc-19-bahamutblitzbk-de243d-clean": {
     "minY": -4.479,
@@ -2628,7 +3203,12 @@
     "surfaceY": -0.015,
     "radius": 26.239,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.64713,
+      0,
+      -0.00319
+    ]
   },
   "blade-bxc-20-mirageclock-896547-clean": {
     "minY": -4.382,
@@ -2636,7 +3216,12 @@
     "surfaceY": 0.142,
     "radius": 25.341,
     "grams": 37.7,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.01446,
+      0,
+      -0.04999
+    ]
   },
   "blade-bxc-21-kidhuntk-c0118c-clean": {
     "minY": -4.494,
@@ -2644,7 +3229,12 @@
     "surfaceY": 0.005,
     "radius": 26.262,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.03073,
+      0,
+      0.02615
+    ]
   },
   "blade-bxg-01-dranzerspiral-405362-clean": {
     "minY": -4.49,
@@ -2660,7 +3250,12 @@
     "surfaceY": -0.036,
     "radius": 25.565,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0,
+      0,
+      -0.15
+    ]
   },
   "blade-bxg-04-drigerslash-0ea7fe-clean": {
     "minY": -4.496,
@@ -2668,7 +3263,12 @@
     "surfaceY": -0.002,
     "radius": 25.489,
     "grams": 38,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.81442,
+      0,
+      0
+    ]
   },
   "blade-bxg-05-leonclaw-ba257f-clean": {
     "minY": -4.497,
@@ -2676,7 +3276,12 @@
     "surfaceY": -0.03,
     "radius": 26.258,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00164,
+      0,
+      -0.00554
+    ]
   },
   "blade-bxg-06-sharkedge-e32c53-clean": {
     "minY": -4.477,
@@ -2684,7 +3289,12 @@
     "surfaceY": -0.105,
     "radius": 25.981,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00126,
+      0,
+      -0.00105
+    ]
   },
   "blade-bxg-07-00-lightning-l-drago-d552da-clean": {
     "minY": -4.44,
@@ -2693,7 +3303,12 @@
     "radius": 25.915,
     "left": true,
     "grams": 42,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.05009,
+      0,
+      -0.00028
+    ]
   },
   "blade-bxg-07-01-lightning-l-drago-9f1c43-clean": {
     "minY": -4.478,
@@ -2702,7 +3317,12 @@
     "radius": 25.932,
     "left": true,
     "grams": 42,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      2e-05,
+      0,
+      0.00159
+    ]
   },
   "blade-bxg-08-hellschain-45eb78-clean": {
     "minY": -4.407,
@@ -2710,7 +3330,12 @@
     "surfaceY": 0.121,
     "radius": 26.04,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.03563,
+      0,
+      -0.20006
+    ]
   },
   "blade-bxg-09-cobaltdragoon-f37610-clean": {
     "minY": -4.036,
@@ -2719,7 +3344,12 @@
     "radius": 25.435,
     "left": true,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.15,
+      0,
+      -0.05
+    ]
   },
   "blade-bxg-11-dracielshield-5bdd42-clean": {
     "minY": -4.437,
@@ -2727,7 +3357,12 @@
     "surfaceY": 0.019,
     "radius": 25.343,
     "grams": 37,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.0149,
+      0,
+      -0.10006
+    ]
   },
   "blade-bxg-12-01-dragoonstorm-6cdc99-clean": {
     "minY": -4.506,
@@ -2736,7 +3371,12 @@
     "radius": 26.009,
     "left": true,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00057,
+      0,
+      0.0016
+    ]
   },
   "blade-bxg-12-02-stormpegasis-fb2c25-clean": {
     "minY": -4.409,
@@ -2752,7 +3392,12 @@
     "surfaceY": 0.013,
     "radius": 26.361,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00028,
+      0,
+      -0.15002
+    ]
   },
   "blade-bxg-12-04-dransword-5799dc-clean": {
     "minY": -4.417,
@@ -2760,7 +3405,12 @@
     "surfaceY": 0.009,
     "radius": 26.147,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00058,
+      0,
+      0.03817
+    ]
   },
   "blade-bxg-13-xenoxcalibur-a28e78-clean": {
     "minY": -4.147,
@@ -2768,7 +3418,12 @@
     "surfaceY": 0.304,
     "radius": 25.383,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.10016,
+      0,
+      -0.00414
+    ]
   },
   "blade-bxg-14-drandagger-4f23e5-clean": {
     "minY": -4.318,
@@ -2776,7 +3431,12 @@
     "surfaceY": 0.086,
     "radius": 25.524,
     "grams": 27,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.09994,
+      0,
+      -0.20039
+    ]
   },
   "blade-bxg-15-dranzerspiral-a49117-clean": {
     "minY": -4.469,
@@ -2784,7 +3444,12 @@
     "surfaceY": 0.017,
     "radius": 25.337,
     "grams": 27,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.0351,
+      0,
+      -0.1
+    ]
   },
   "blade-bxg-16-shinobiknife-b9ae7b-clean": {
     "minY": -4.42,
@@ -2792,7 +3457,12 @@
     "surfaceY": 0.028,
     "radius": 25.731,
     "grams": 38,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.08562,
+      0,
+      7e-05
+    ]
   },
   "blade-bxg-18-dranbuster-08d473-clean": {
     "minY": -4.368,
@@ -2800,7 +3470,12 @@
     "surfaceY": 0.046,
     "radius": 26.035,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      5e-05,
+      0,
+      -0.20211
+    ]
   },
   "blade-bxg-19-hellshammer-3f472b-clean": {
     "minY": -4.483,
@@ -2816,7 +3491,12 @@
     "surfaceY": 0.095,
     "radius": 25.536,
     "grams": 39,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.05005,
+      0,
+      -0.2556
+    ]
   },
   "blade-bxg-21-stormspriggan-62d9bd-clean": {
     "minY": -4.429,
@@ -2824,7 +3504,12 @@
     "surfaceY": 0.07,
     "radius": 26.464,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05005,
+      0,
+      0
+    ]
   },
   "blade-bxg-22-dragoonstorm-44efff-clean": {
     "minY": -4.504,
@@ -2833,7 +3518,12 @@
     "radius": 25.993,
     "left": true,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.1,
+      0,
+      -0.05168
+    ]
   },
   "blade-bxg-23-cobaltdrake-522f81-clean": {
     "minY": -4.446,
@@ -2857,7 +3547,12 @@
     "surfaceY": -0.073,
     "radius": 26.135,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01486,
+      0,
+      0.00568
+    ]
   },
   "blade-bxg-25-02-dranbuster-cc3daa-clean": {
     "minY": -4.447,
@@ -2865,7 +3560,12 @@
     "surfaceY": -0.002,
     "radius": 25.288,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01472,
+      0,
+      0
+    ]
   },
   "blade-bxg-25-03-drandagger-92474c-clean": {
     "minY": -4.465,
@@ -2873,7 +3573,12 @@
     "surfaceY": -0.043,
     "radius": 25.577,
     "grams": 27,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.09893,
+      0,
+      -0.00157
+    ]
   },
   "blade-bxg-29-01-bxg-29-01-spider-man-93de17-clean": {
     "minY": -4.485,
@@ -2881,7 +3586,12 @@
     "surfaceY": -0.016,
     "radius": 26.03,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.03934,
+      0,
+      -0.00468
+    ]
   },
   "blade-bxg-29-02-bxg-29-02-venom-c9191f-clean": {
     "minY": -4.43,
@@ -2889,7 +3599,12 @@
     "surfaceY": -0.012,
     "radius": 26.092,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.09889,
+      0,
+      -0.09424
+    ]
   },
   "blade-bxg-30-01-bxg-30-01-iron-man-fb6e06-clean": {
     "minY": -4.499,
@@ -2897,7 +3612,12 @@
     "surfaceY": -0.004,
     "radius": 25.583,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.0501,
+      0,
+      -0.09992
+    ]
   },
   "blade-bxg-30-02-bxg-30-02-thanos-ad7ac9-clean": {
     "minY": -4.484,
@@ -2905,7 +3625,12 @@
     "surfaceY": 0.005,
     "radius": 26.04,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      1e-05,
+      0,
+      -0.19756
+    ]
   },
   "blade-bxg-31-01-dranbuster-46f492-clean": {
     "minY": -4.298,
@@ -2913,7 +3638,12 @@
     "surfaceY": 0.099,
     "radius": 25.254,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14996,
+      0,
+      0.00112
+    ]
   },
   "blade-bxg-31-02-dranbuster-51b8d6-clean": {
     "minY": -4.261,
@@ -2921,7 +3651,12 @@
     "surfaceY": 0.163,
     "radius": 25.348,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.13573,
+      0,
+      0.00324
+    ]
   },
   "blade-bxg-31-03-dranbuster-e35071-clean": {
     "minY": -4.353,
@@ -2929,7 +3664,12 @@
     "surfaceY": 0.033,
     "radius": 25.358,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00018,
+      0,
+      0.00891
+    ]
   },
   "blade-bxg-31-11-dranbuster-6e5826-clean": {
     "minY": -4.305,
@@ -2945,7 +3685,12 @@
     "surfaceY": 0.181,
     "radius": 25.269,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01241,
+      0,
+      0
+    ]
   },
   "blade-bxg-32-mammothtusk-c9de4c-clean": {
     "minY": -4.416,
@@ -2953,7 +3698,12 @@
     "surfaceY": 0.039,
     "radius": 25.489,
     "grams": 38,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00037,
+      0,
+      -0.05
+    ]
   },
   "blade-bxg-33-01-bxg-33-01-luke-skywalker-19eb5f-clean": {
     "minY": -4.524,
@@ -2961,7 +3711,12 @@
     "surfaceY": -0.03,
     "radius": 25.717,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -2e-05,
+      0,
+      -0.04564
+    ]
   },
   "blade-bxg-33-02-bxg-33-02-darth-vader-6cbefb-clean": {
     "minY": -4.493,
@@ -2969,7 +3724,12 @@
     "surfaceY": -0.03,
     "radius": 26.177,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01441,
+      0,
+      -0.04384
+    ]
   },
   "blade-bxg-34-01-bxg-34-01-the-mandalorian-3c0fcd-clean": {
     "minY": -4.506,
@@ -2977,7 +3737,12 @@
     "surfaceY": -0.05,
     "radius": 26.221,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.10489,
+      0,
+      -0.04834
+    ]
   },
   "blade-bxg-34-02-bxg-34-02-moff-gideon-5bdbd8-clean": {
     "minY": -4.515,
@@ -2985,7 +3750,12 @@
     "surfaceY": -0.021,
     "radius": 25.643,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05006,
+      0,
+      -0.0001
+    ]
   },
   "blade-bxg-35-phoenixwing-dca278-clean": {
     "minY": -4.334,
@@ -2993,7 +3763,12 @@
     "surfaceY": 0.086,
     "radius": 25.936,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00404,
+      0,
+      -0.08934
+    ]
   },
   "blade-bxg-36-01-bxg-36-01-optimus-prime-dda736-clean": {
     "minY": -4.505,
@@ -3001,7 +3776,12 @@
     "surfaceY": 0.007,
     "radius": 25.848,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.04994,
+      0,
+      -0.04983
+    ]
   },
   "blade-bxg-36-02-bxg-36-02-megatron-2cf69c-clean": {
     "minY": -4.513,
@@ -3009,7 +3789,12 @@
     "surfaceY": -0.027,
     "radius": 25.611,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00012,
+      0,
+      -0.01537
+    ]
   },
   "blade-bxg-37-01-bxg-37-01-optimus-primal-27bf0f-clean": {
     "minY": -4.513,
@@ -3017,7 +3802,12 @@
     "surfaceY": -0.116,
     "radius": 25.613,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00632,
+      0,
+      -0.1
+    ]
   },
   "blade-bxg-37-02-bxg-37-02-starscream-d7e8ec-clean": {
     "minY": -4.478,
@@ -3025,7 +3815,12 @@
     "surfaceY": 0.054,
     "radius": 25.695,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05989,
+      0,
+      -0.2
+    ]
   },
   "blade-bxg-38-leonfangt-d0d3bb-clean": {
     "minY": -4.493,
@@ -3033,7 +3828,12 @@
     "surfaceY": -0.038,
     "radius": 25.641,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.09998,
+      0,
+      -0.05
+    ]
   },
   "blade-bxg-39-wyvernhover-34e08c-clean": {
     "minY": -4.456,
@@ -3041,7 +3841,12 @@
     "surfaceY": -0.001,
     "radius": 25.469,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01286,
+      0,
+      0.02183
+    ]
   },
   "blade-bxg-39-wyvernhover-8b28d4-clean": {
     "minY": -4.411,
@@ -3057,7 +3862,12 @@
     "surfaceY": -0.022,
     "radius": 25.622,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00056,
+      0,
+      -0.09931
+    ]
   },
   "blade-bxg-40-02-bxg-40-02-jurassic-world-mosasau-c4bc23-clean": {
     "minY": -4.503,
@@ -3065,7 +3875,12 @@
     "surfaceY": -0.033,
     "radius": 26.27,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00443,
+      0,
+      -0.05053
+    ]
   },
   "blade-bxg-41-01-bxg-41-01-jurassic-world-spinosa-b43d41-clean": {
     "minY": -4.481,
@@ -3073,7 +3888,12 @@
     "surfaceY": -0.05,
     "radius": 26.031,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00061,
+      0,
+      -0.04327
+    ]
   },
   "blade-bxg-41-02-bxg-41-02-jurassic-world-quetzal-2277d9-clean": {
     "minY": -4.427,
@@ -3081,7 +3901,12 @@
     "surfaceY": 0.077,
     "radius": 25.904,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00051,
+      0,
+      -0.10001
+    ]
   },
   "blade-bxg-42-knightmail-33bc81-clean": {
     "minY": -4.408,
@@ -3089,7 +3914,12 @@
     "surfaceY": 0.081,
     "radius": 25.561,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.08306,
+      0,
+      -0.10777
+    ]
   },
   "blade-bxg-43-wizardarcr-48422e-clean": {
     "minY": -4.413,
@@ -3097,7 +3927,12 @@
     "surfaceY": 0.092,
     "radius": 25.498,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      9e-05,
+      0,
+      -0.15355
+    ]
   },
   "blade-bxg-45-pegasusblasta-134a7c-clean": {
     "minY": -4.525,
@@ -3105,7 +3940,12 @@
     "surfaceY": -0.029,
     "radius": 27.247,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.04966,
+      0,
+      -0.10003
+    ]
   },
   "blade-bxg-47-stormpegasis-db94c8-clean": {
     "minY": -4.444,
@@ -3113,7 +3953,12 @@
     "surfaceY": 0.026,
     "radius": 25.479,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.03726,
+      0,
+      -0.00612
+    ]
   },
   "blade-bxg-49-dranswordversion2-0-2b292a-clean": {
     "minY": -4.476,
@@ -3121,7 +3966,12 @@
     "surfaceY": -0.085,
     "radius": 25.977,
     "grams": 37,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.08565,
+      0,
+      0.04745
+    ]
   },
   "blade-bxg-49-dranswordversion2-0-8fb2f3-clean": {
     "minY": -4.476,
@@ -3129,7 +3979,12 @@
     "surfaceY": -0.085,
     "radius": 25.977,
     "grams": 37,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.08565,
+      0,
+      0.04745
+    ]
   },
   "blade-bxg-51-dranbrave-s-metallic-coat-92e2d2-clean": {
     "minY": -4.43,
@@ -3137,7 +3992,12 @@
     "surfaceY": 0.024,
     "radius": 27.948,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.16013,
+      0,
+      0.05744
+    ]
   },
   "blade-bxg-52-dransword-502722-clean": {
     "minY": -4.431,
@@ -3145,7 +4005,12 @@
     "surfaceY": 0.04,
     "radius": 26.506,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00309,
+      0,
+      -0.04793
+    ]
   },
   "blade-bxg-53-cobaltdragoon-f5ae3f-clean": {
     "minY": -4.484,
@@ -3154,7 +4019,12 @@
     "radius": 25.339,
     "left": true,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.18893,
+      0,
+      -0.05
+    ]
   },
   "blade-bxg-54-warriorsaber-68c55f-clean": {
     "minY": -4.525,
@@ -3162,7 +4032,12 @@
     "surfaceY": 0.257,
     "radius": 25.272,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.05002,
+      0,
+      -0.2
+    ]
   },
   "blade-bxg-55-sharkedge-946a08-clean": {
     "minY": -4.252,
@@ -3170,7 +4045,12 @@
     "surfaceY": 0.131,
     "radius": 25.745,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14708,
+      0,
+      0.00278
+    ]
   },
   "blade-bxg-56-whalewave-dd81cb-clean": {
     "minY": -4.46,
@@ -3178,7 +4058,12 @@
     "surfaceY": -0.014,
     "radius": 26.989,
     "grams": 34,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.04837,
+      0,
+      0.03434
+    ]
   },
   "blade-bxg-57-01-evaarc-b-unit-00-ver-d4ffc7-clean": {
     "minY": -4.48,
@@ -3186,7 +4071,12 @@
     "surfaceY": -0.011,
     "radius": 25.407,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05001,
+      0,
+      -0.10422
+    ]
   },
   "blade-bxg-57-02-evabrave-a-unit-01-ver-1fa196-clean": {
     "minY": -4.345,
@@ -3194,7 +4084,12 @@
     "surfaceY": 0.131,
     "radius": 28.03,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00039,
+      0,
+      0.05647
+    ]
   },
   "blade-bxg-57-03-evabrush-t-unit-02-ver-ad1fcf-clean": {
     "minY": -4.338,
@@ -3202,7 +4097,12 @@
     "surfaceY": 0.056,
     "radius": 25.383,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01182,
+      0,
+      -0.04
+    ]
   },
   "blade-bxg-61-scorpiospear-3ebdbf-clean": {
     "minY": -4.423,
@@ -3210,7 +4110,12 @@
     "surfaceY": 0.042,
     "radius": 26.573,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.03565,
+      0,
+      6e-05
+    ]
   },
   "blade-bxg-63-gloryvalkyrie-571db2-clean": {
     "minY": -4.41,
@@ -3219,7 +4124,12 @@
     "radius": 26.353,
     "integrated": true,
     "grams": 43.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.0355,
+      0,
+      -0.04973
+    ]
   },
   "blade-bxg-63-gloryvalkyrie-bfe793-clean": {
     "minY": -4.41,
@@ -3228,7 +4138,12 @@
     "radius": 26.353,
     "integrated": true,
     "grams": 43.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.0355,
+      0,
+      -0.04973
+    ]
   },
   "blade-bxg-64-blitzbahamutbk-f94cc5-clean": {
     "minY": -4.446,
@@ -3236,7 +4151,12 @@
     "surfaceY": 0.055,
     "radius": 25.587,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00707,
+      0,
+      0.00071
+    ]
   },
   "blade-bxg-65-valkyrievoltsgunmetalver-b45533-clean": {
     "minY": -4.469,
@@ -3244,7 +4164,12 @@
     "surfaceY": 0.028,
     "radius": 26.521,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.04959,
+      0,
+      0.00011
+    ]
   },
   "blade-bxg-70-01-tigarageft-3c6989-clean": {
     "minY": -4.421,
@@ -3252,7 +4177,12 @@
     "surfaceY": 0.062,
     "radius": 25.404,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.02211,
+      0,
+      -0.05002
+    ]
   },
   "blade-bxg-70-11-tigarageft-d6e9c4-clean": {
     "minY": -4.417,
@@ -3260,7 +4190,12 @@
     "surfaceY": 0.072,
     "radius": 25.383,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.0149,
+      0,
+      -6e-05
+    ]
   },
   "blade-bxg-70-21-tigarageft-d7db0e-clean": {
     "minY": -4.414,
@@ -3268,7 +4203,12 @@
     "surfaceY": 0.071,
     "radius": 25.372,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01489,
+      0,
+      0
+    ]
   },
   "blade-bxg-70-tigarageft-0daa94-clean": {
     "minY": -4.417,
@@ -3276,7 +4216,12 @@
     "surfaceY": 0.072,
     "radius": 25.383,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.0149,
+      0,
+      -6e-05
+    ]
   },
   "blade-bxg-70-tigarageft-223e26-clean": {
     "minY": -4.414,
@@ -3284,7 +4229,12 @@
     "surfaceY": 0.071,
     "radius": 25.372,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01489,
+      0,
+      0
+    ]
   },
   "blade-bxg-70-tigarageft-858835-clean": {
     "minY": -4.421,
@@ -3292,7 +4242,12 @@
     "surfaceY": 0.062,
     "radius": 25.404,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.02211,
+      0,
+      -0.05002
+    ]
   },
   "blade-bxg-71-01-valorbison-a1af65-clean": {
     "minY": -4.504,
@@ -3301,7 +4256,12 @@
     "radius": 26.158,
     "integrated": true,
     "grams": 43.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.08602,
+      0,
+      -0.05
+    ]
   },
   "blade-bxg-71-02-valorbison-f55aff-clean": {
     "minY": -4.516,
@@ -3310,7 +4270,12 @@
     "radius": 26.175,
     "integrated": true,
     "grams": 43.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00034,
+      0,
+      -0.05007
+    ]
   },
   "blade-bxg-79-hornet-fort-16164d-clean": {
     "minY": -4.502,
@@ -3318,7 +4283,12 @@
     "surfaceY": -0.028,
     "radius": 26.353,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.05777,
+      0,
+      0.05007
+    ]
   },
   "blade-bxg-79-hornetfortr-8755d9-clean": {
     "minY": -4.502,
@@ -3326,7 +4296,12 @@
     "surfaceY": -0.028,
     "radius": 26.353,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.05777,
+      0,
+      0.05007
+    ]
   },
   "blade-bxg-80-kraken-wriggle-ce4921-clean": {
     "minY": -4.453,
@@ -3334,7 +4309,12 @@
     "surfaceY": -0.005,
     "radius": 25.815,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01439,
+      0,
+      -0.04997
+    ]
   },
   "blade-bxg-80-krakenwriggles-57470c-clean": {
     "minY": -4.453,
@@ -3342,7 +4322,12 @@
     "surfaceY": -0.005,
     "radius": 25.815,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01439,
+      0,
+      -0.04997
+    ]
   },
   "blade-bxg-81-bucks-antlers-348999-clean": {
     "minY": -4.336,
@@ -3350,7 +4335,12 @@
     "surfaceY": 0.109,
     "radius": 26.41,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00356,
+      0,
+      0
+    ]
   },
   "blade-bxg-81-bucksantlersb-f6c879-clean": {
     "minY": -4.336,
@@ -3358,7 +4348,12 @@
     "surfaceY": 0.109,
     "radius": 26.41,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00356,
+      0,
+      0
+    ]
   },
   "blade-bxh-00-01-bxh-00-01-drake-brave-cf4b12-clean": {
     "minY": -4.52,
@@ -3366,7 +4361,12 @@
     "surfaceY": 0.306,
     "radius": 26.695,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00069,
+      0,
+      0.0099
+    ]
   },
   "blade-bxh-00-01-dranbustergoldplated-011985-clean": {
     "minY": -4.484,
@@ -3374,7 +4374,12 @@
     "surfaceY": -0.079,
     "radius": 25.556,
     "grams": 37,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.34869,
+      0,
+      -0.15
+    ]
   },
   "blade-bxh-00-02-dranbustersilverplated-74e1ad-clean": {
     "minY": -4.525,
@@ -3382,7 +4387,12 @@
     "surfaceY": -0.08,
     "radius": 25.435,
     "grams": 37,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.90234,
+      0,
+      -0.89839
+    ]
   },
   "blade-bxh-00-03-dranbusterbronzeplated-657ac1-clean": {
     "minY": -4.485,
@@ -3390,7 +4400,12 @@
     "surfaceY": -0.071,
     "radius": 25.36,
     "grams": 37,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.60011,
+      0,
+      -0.60616
+    ]
   },
   "blade-bxh-01-cobaltdrake-ded957-clean": {
     "minY": -4.356,
@@ -3398,7 +4413,12 @@
     "surfaceY": 0.041,
     "radius": 25.654,
     "grams": 38,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.03561,
+      0,
+      0
+    ]
   },
   "blade-bxh-02-knightshield-c66852-clean": {
     "minY": -4.496,
@@ -3406,7 +4426,12 @@
     "surfaceY": -0.106,
     "radius": 25.502,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0,
+      0,
+      0.05
+    ]
   },
   "blade-bxh-09-wizardrod-44c937-clean": {
     "minY": -4.444,
@@ -3414,7 +4439,12 @@
     "surfaceY": -0.071,
     "radius": 25.451,
     "grams": 34,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04242,
+      0,
+      -0.09968
+    ]
   },
   "blade-bxh-10-aeropegasus-135955-clean": {
     "minY": -4.49,
@@ -3422,7 +4452,12 @@
     "surfaceY": -0.043,
     "radius": 26.601,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.15,
+      0,
+      -0.05161
+    ]
   },
   "blade-bxh-14-valkyrievolts-643527-clean": {
     "minY": -4.497,
@@ -3430,7 +4465,12 @@
     "surfaceY": 0.049,
     "radius": 27.416,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00774,
+      0,
+      0
+    ]
   },
   "blade-bxh-15-perseusdarkb-8bfe70-clean": {
     "minY": -4.488,
@@ -3438,7 +4478,12 @@
     "surfaceY": -0.112,
     "radius": 25.344,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.04641,
+      0,
+      0.10003
+    ]
   },
   "blade-bxh-16-01-dranbraves-e0848d-clean": {
     "minY": -4.487,
@@ -3446,7 +4491,12 @@
     "surfaceY": -0.071,
     "radius": 28.088,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.13599,
+      0,
+      -0.10037
+    ]
   },
   "blade-bxh-16-02-dranbraves-5781bc-clean": {
     "minY": -4.52,
@@ -3454,7 +4504,12 @@
     "surfaceY": -0.09,
     "radius": 28.121,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.08596,
+      0,
+      0.05493
+    ]
   },
   "blade-bxh-16-03-dranbraves-3e768c-clean": {
     "minY": -4.491,
@@ -3462,7 +4517,12 @@
     "surfaceY": -0.087,
     "radius": 28.023,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.15075,
+      0,
+      0
+    ]
   },
   "blade-bxh-22-ragnaragefe-6c3b9a-clean": {
     "minY": -4.435,
@@ -3470,7 +4530,12 @@
     "surfaceY": -0.061,
     "radius": 25.424,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.15027,
+      0,
+      -0.05166
+    ]
   },
   "blade-bxh-23-drake-brave-5ca3d9-clean": {
     "minY": -4.52,
@@ -3478,7 +4543,12 @@
     "surfaceY": 0.306,
     "radius": 26.695,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00069,
+      0,
+      0.0099
+    ]
   },
   "blade-bxh-23-drakebraveg-268241-clean": {
     "minY": -4.457,
@@ -3486,7 +4556,12 @@
     "surfaceY": 0.001,
     "radius": 26.689,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00023,
+      0,
+      0.00158
+    ]
   },
   "blade-bxh-23-drakebraveg-74f659-clean": {
     "minY": -4.457,
@@ -3494,7 +4569,12 @@
     "surfaceY": 0.001,
     "radius": 26.689,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00023,
+      0,
+      0.00158
+    ]
   },
   "blade-bxh-25-01-dranstrike-edcfff-clean": {
     "minY": -4.465,
@@ -3502,7 +4582,12 @@
     "surfaceY": -0.1,
     "radius": 27.214,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00081,
+      0,
+      -0.0099
+    ]
   },
   "blade-bxh-25-02-dranstrike-e151ca-clean": {
     "minY": -4.467,
@@ -3510,7 +4595,12 @@
     "surfaceY": -0.066,
     "radius": 27.283,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00077,
+      0,
+      -0.17569
+    ]
   },
   "blade-bxh-25-03-dranstrike-a93ce9-clean": {
     "minY": -4.385,
@@ -3518,7 +4608,12 @@
     "surfaceY": -0.036,
     "radius": 27.485,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04687,
+      0,
+      -0.09441
+    ]
   },
   "blade-cx-02-cx-02-wizardarcr-8e35cc-clean": {
     "minY": -4.396,
@@ -3526,7 +4621,12 @@
     "surfaceY": -0.067,
     "radius": 25.451,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01444,
+      0,
+      -0.00616
+    ]
   },
   "blade-cx-03-cx-03-perseusdarkb-5972a7-clean": {
     "minY": -4.264,
@@ -3534,7 +4634,12 @@
     "surfaceY": 0.027,
     "radius": 26.021,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00059,
+      0,
+      -0.19978
+    ]
   },
   "blade-cx-04-01-cx-04-01-dranbraves-special-ver-c2a83e-clean": {
     "minY": -4.439,
@@ -3542,7 +4647,12 @@
     "surfaceY": -0.129,
     "radius": 28.03,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.1,
+      0,
+      0.01066
+    ]
   },
   "blade-cx-04-02-cx-04-02-perseusdarkb-special-ver-c1b789-clean": {
     "minY": -4.527,
@@ -3550,7 +4660,12 @@
     "surfaceY": -0.191,
     "radius": 25.802,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05008,
+      0,
+      -0.04988
+    ]
   },
   "blade-cx-05-01-cx-05-01-hellsreapert-345644-clean": {
     "minY": -4.449,
@@ -3558,7 +4673,12 @@
     "surfaceY": -0.136,
     "radius": 25.497,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.17994,
+      0,
+      -0.05161
+    ]
   },
   "blade-cx-05-02-cx-05-02-rhinoreaperc-975fef-clean": {
     "minY": -4.504,
@@ -3566,7 +4686,12 @@
     "surfaceY": -0.147,
     "radius": 26.2,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.13558,
+      0,
+      -0.19564
+    ]
   },
   "blade-cx-05-03-cx-05-03-hellsarct-88f9cf-clean": {
     "minY": -4.419,
@@ -3574,7 +4699,12 @@
     "surfaceY": -0.113,
     "radius": 25.419,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      2e-05,
+      0,
+      -0.15
+    ]
   },
   "blade-cx-05-04-cx-05-04-leoncrest-321c9f-clean": {
     "minY": -4.437,
@@ -3582,7 +4712,12 @@
     "surfaceY": -0.198,
     "radius": 25.529,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.05778,
+      0,
+      0
+    ]
   },
   "blade-cx-05-05-cx-05-05-phoenixrudder-057ce9-clean": {
     "minY": -4.435,
@@ -3590,7 +4725,12 @@
     "surfaceY": -0.142,
     "radius": 26.169,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.05023,
+      0,
+      0.00616
+    ]
   },
   "blade-cx-05-06-cx-05-06-whalewave-b2ec3b-clean": {
     "minY": -4.519,
@@ -3598,7 +4738,12 @@
     "surfaceY": -0.243,
     "radius": 27.047,
     "grams": 34,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      6e-05,
+      0,
+      -0.15
+    ]
   },
   "blade-cx-06-01-cx-06-01-foxbrushj-da131b-clean": {
     "minY": -4.335,
@@ -3606,7 +4751,12 @@
     "surfaceY": -0.109,
     "radius": 25.549,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.14292,
+      0,
+      -0.00031
+    ]
   },
   "blade-cx-06-02-cx-06-02-foxbrushj-a088a1-clean": {
     "minY": -4.333,
@@ -3614,7 +4764,12 @@
     "surfaceY": -0.059,
     "radius": 25.355,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00138,
+      0,
+      0.00319
+    ]
   },
   "blade-cx-06-03-cx-06-03-foxbrushj-6c6bfe-clean": {
     "minY": -4.296,
@@ -3630,7 +4785,12 @@
     "surfaceY": -0.196,
     "radius": 27.112,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      6e-05,
+      0,
+      -0.04565
+    ]
   },
   "blade-cx-08-01-cx-08-01-cerberusflamew-c9be76-clean": {
     "minY": -4.455,
@@ -3638,7 +4798,12 @@
     "surfaceY": -0.147,
     "radius": 26.222,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.02741,
+      0,
+      -0.15616
+    ]
   },
   "blade-cx-08-02-cx-08-02-whaleflamem-0a0b42-clean": {
     "minY": -4.48,
@@ -3646,7 +4811,12 @@
     "surfaceY": -0.196,
     "radius": 26.378,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.14931,
+      0,
+      0
+    ]
   },
   "blade-cx-08-03-cx-08-03-cerberusdarkw-732544-clean": {
     "minY": -4.361,
@@ -3662,7 +4832,12 @@
     "surfaceY": -0.192,
     "radius": 25.815,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14984,
+      0,
+      -0.60014
+    ]
   },
   "blade-cx-08-05-cx-08-05-blackshell-d8cdab-clean": {
     "minY": -4.433,
@@ -3670,7 +4845,12 @@
     "surfaceY": -0.197,
     "radius": 25.421,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00059,
+      0,
+      -0.15
+    ]
   },
   "blade-cx-08-06-cx-08-06-cobaltdragoon-4c238a-clean": {
     "minY": -4.397,
@@ -3679,7 +4859,12 @@
     "radius": 25.459,
     "left": true,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.1,
+      0,
+      -0.10001
+    ]
   },
   "blade-cx-09-cx-09-soleclipsed-45f556-clean": {
     "minY": -4.417,
@@ -3687,7 +4872,12 @@
     "surfaceY": -0.071,
     "radius": 26.113,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.10035,
+      0,
+      -0.04999
+    ]
   },
   "blade-cx-10-cx-10-wolfhuntf-bdd1ad-clean": {
     "minY": -4.412,
@@ -3695,7 +4885,12 @@
     "surfaceY": -0.057,
     "radius": 25.904,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.05214,
+      0,
+      -0.05015
+    ]
   },
   "blade-cx-11-01-cx-11-01-emperormighth-metallic-c-ebf252-clean": {
     "minY": -4.48,
@@ -3703,7 +4898,12 @@
     "surfaceY": 0.589,
     "radius": 25.592,
     "grams": 52,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      1e-05,
+      0,
+      -0.10037
+    ]
   },
   "blade-cx-11-01r-emperormighth-clean": {
     "minY": -4.48,
@@ -3711,7 +4911,12 @@
     "surfaceY": 0.546,
     "radius": 25.468,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00422,
+      0,
+      -0.02462
+    ]
   },
   "blade-cx-11-02-cx-11-02-golemrock-metallic-coat-12058a-clean": {
     "minY": -4.419,
@@ -3719,7 +4924,12 @@
     "surfaceY": -0.16,
     "radius": 25.952,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.04982,
+      0,
+      -0.19999
+    ]
   },
   "blade-cx-11-03-cx-11-03-sharkgill-49fdd4-clean": {
     "minY": -4.399,
@@ -3727,7 +4937,12 @@
     "surfaceY": -0.14,
     "radius": 25.452,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.04842,
+      0,
+      -0.1
+    ]
   },
   "blade-cx-12-cx-12-phoenixflarez-metallic-coat-re-583983-clean": {
     "minY": -4.421,
@@ -3743,7 +4958,12 @@
     "surfaceY": -0.074,
     "radius": 25.66,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00517,
+      0,
+      0.00211
+    ]
   },
   "blade-cx-14-cx-14-knightfortressgv-7bbb5c-clean": {
     "minY": -4.372,
@@ -3751,7 +4971,12 @@
     "surfaceY": 0.006,
     "radius": 25.801,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.03555,
+      0,
+      -0.14957
+    ]
   },
   "blade-cx-15-cx-15-ragnaragefe-7f95c5-clean": {
     "minY": -4.361,
@@ -3759,7 +4984,12 @@
     "surfaceY": -0.023,
     "radius": 25.533,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.04995,
+      0,
+      -2e-05
+    ]
   },
   "blade-cx-16-cx-16-bahamutblitzbk-special-ver-c5fed1-clean": {
     "minY": -4.179,
@@ -3767,7 +4997,12 @@
     "surfaceY": 0.088,
     "radius": 25.779,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -2e-05,
+      0,
+      0.0025
+    ]
   },
   "blade-cx-17-01-cx-17-01-unicorndeltapo-4437e0-clean": {
     "minY": -4.423,
@@ -3775,7 +5010,12 @@
     "surfaceY": -0.12,
     "radius": 26.508,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.13558,
+      0,
+      0.05438
+    ]
   },
   "blade-cx-17-02-cx-17-02-unicorndeltapo-01b33d-clean": {
     "minY": -4.524,
@@ -3783,7 +5023,12 @@
     "surfaceY": -0.177,
     "radius": 26.759,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.13562,
+      0,
+      3e-05
+    ]
   },
   "blade-cx-17-03-cx-17-03-warriorsaber-cbaa3f-clean": {
     "minY": -4.525,
@@ -3791,7 +5036,12 @@
     "surfaceY": 0.107,
     "radius": 25.281,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00021,
+      0,
+      -0.05
+    ]
   },
   "blade-cx-17-04-cx-17-04-hellshammer-d64661-clean": {
     "minY": -4.522,
@@ -3799,7 +5049,12 @@
     "surfaceY": -0.223,
     "radius": 26.781,
     "grams": 40,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      4e-05,
+      0,
+      -0.10002
+    ]
   },
   "blade-cx-17-05-cx-17-05-tyrannobeat-9ed530-clean": {
     "minY": -4.467,
@@ -3807,7 +5062,12 @@
     "surfaceY": -0.203,
     "radius": 25.578,
     "grams": 33,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.07409,
+      0,
+      0.05023
+    ]
   },
   "blade-cx-17-06-cx-17-06-crimsongaruda-d3eeb4-clean": {
     "minY": -4.496,
@@ -3815,7 +5075,12 @@
     "surfaceY": -0.211,
     "radius": 25.696,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.06183,
+      0,
+      0.10081
+    ]
   },
   "blade-cx-18-01-cx-18-01-brachiowhip-7afdc7-clean": {
     "minY": -4.461,
@@ -3823,7 +5088,12 @@
     "surfaceY": -0.068,
     "radius": 26.532,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -1e-05,
+      0,
+      -0.05
+    ]
   },
   "blade-cx-18-02-cx-18-02-brachiowhip-51775f-clean": {
     "minY": -4.5,
@@ -3831,7 +5101,12 @@
     "surfaceY": -0.14,
     "radius": 26.703,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.02671,
+      0,
+      -0.00012
+    ]
   },
   "blade-cx-18-03-cx-18-03-brachiowhip-456fb6-clean": {
     "minY": -4.477,
@@ -3839,7 +5114,12 @@
     "surfaceY": -0.115,
     "radius": 27.092,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.04997,
+      0,
+      -0.05009
+    ]
   },
   "blade-cx-19-01-crocotreadtq-5d336f-clean": {
     "minY": -4.473,
@@ -3847,7 +5127,12 @@
     "surfaceY": -0.134,
     "radius": 26.046,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.03567,
+      0,
+      -1e-05
+    ]
   },
   "blade-cx-19-02-crocotreadtq-32631c-clean": {
     "minY": -4.455,
@@ -3855,7 +5140,12 @@
     "surfaceY": -0.148,
     "radius": 25.925,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.04575,
+      0,
+      -0.01057
+    ]
   },
   "blade-cx-19-03-crocotreadtq-e0376c-clean": {
     "minY": -4.477,
@@ -3863,7 +5153,12 @@
     "surfaceY": -0.178,
     "radius": 25.95,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00615,
+      0,
+      -0.00166
+    ]
   },
   "blade-cx-20-01-phoenixforcewh-01d564-clean": {
     "minY": -4.515,
@@ -3879,7 +5174,12 @@
     "surfaceY": -0.27,
     "radius": 26.001,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01438,
+      0,
+      -0.10014
+    ]
   },
   "blade-cx-20-03-wandwizard-e143c5-clean": {
     "minY": -4.483,
@@ -3887,7 +5187,12 @@
     "surfaceY": -0.213,
     "radius": 25.476,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01436,
+      0,
+      -0.04993
+    ]
   },
   "blade-cx-20-04-scytheincendioversion2-0-958650-clean": {
     "minY": -4.515,
@@ -3903,7 +5208,12 @@
     "surfaceY": 0.01,
     "radius": 25.415,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.14584,
+      0,
+      -0.04757
+    ]
   },
   "blade-ux-04-02-ux-04-02-wizardrod-special-ver-6375d6-clean": {
     "minY": -4.494,
@@ -3911,7 +5221,12 @@
     "surfaceY": 0.066,
     "radius": 25.591,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.14988,
+      0,
+      0.00832
+    ]
   },
   "blade-ux-05-01-ux-05-01-shinobishadow-56adb7-clean": {
     "minY": -4.512,
@@ -3919,7 +5234,12 @@
     "surfaceY": 0.013,
     "radius": 26.434,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.1,
+      0,
+      0
+    ]
   },
   "blade-ux-05-02-ux-05-02-shinobishadow-719b1e-clean": {
     "minY": -4.496,
@@ -3927,7 +5247,12 @@
     "surfaceY": 0.041,
     "radius": 26.467,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.14999,
+      0,
+      -0.00089
+    ]
   },
   "blade-ux-05-03-ux-05-03-shinobishadow-5465ff-clean": {
     "minY": -4.472,
@@ -3935,7 +5260,12 @@
     "surfaceY": 0.115,
     "radius": 26.472,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01524,
+      0,
+      -0.09985
+    ]
   },
   "blade-ux-06-ux-06-leoncrest-c7a8a1-clean": {
     "minY": -4.504,
@@ -3943,7 +5273,12 @@
     "surfaceY": -0.055,
     "radius": 25.826,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.04928,
+      0,
+      -0.00457
+    ]
   },
   "blade-ux-07-01-ux-07-01-phoenixrudder-metallic-c-0873d2-clean": {
     "minY": -4.403,
@@ -3951,7 +5286,12 @@
     "surfaceY": 0.02,
     "radius": 25.744,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01519,
+      0,
+      0.00156
+    ]
   },
   "blade-ux-07-02-ux-07-02-wyverngale-4c4bf2-clean": {
     "minY": -4.52,
@@ -3959,7 +5299,12 @@
     "surfaceY": -0.041,
     "radius": 25.393,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0,
+      0,
+      -0.05
+    ]
   },
   "blade-ux-07-03-ux-07-03-sphinxcowl-cd6c66-clean": {
     "minY": -4.518,
@@ -3967,7 +5312,12 @@
     "surfaceY": -0.048,
     "radius": 25.894,
     "grams": 37,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.03247,
+      0,
+      -0.04384
+    ]
   },
   "blade-ux-08-ux-08-silverwolf-b0ebee-clean": {
     "minY": -4.516,
@@ -3975,7 +5325,12 @@
     "surfaceY": -0.01,
     "radius": 26.244,
     "grams": 32,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.015,
+      0,
+      -0.2
+    ]
   },
   "blade-ux-09-ux-09-warriorsaber-feeb58-clean": {
     "minY": -4.525,
@@ -3983,7 +5338,12 @@
     "surfaceY": 0.284,
     "radius": 25.477,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.15,
+      0,
+      -0.04834
+    ]
   },
   "blade-ux-10-01-ux-10-01-knightmail-08fb19-clean": {
     "minY": -4.518,
@@ -3991,7 +5351,12 @@
     "surfaceY": -0.037,
     "radius": 25.719,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01382,
+      0,
+      4e-05
+    ]
   },
   "blade-ux-10-02-ux-10-02-tyrannobeat-metallic-coa-86e0f4-clean": {
     "minY": -4.313,
@@ -3999,7 +5364,12 @@
     "surfaceY": 0.029,
     "radius": 25.654,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.00479,
+      0,
+      0.05
+    ]
   },
   "blade-ux-10-03-ux-10-03-pteraswing-78648e-clean": {
     "minY": -4.475,
@@ -4007,7 +5377,12 @@
     "surfaceY": -0.047,
     "radius": 25.722,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00046,
+      0,
+      -0.05001
+    ]
   },
   "blade-ux-10-04-ux-10-04-hellshammer-metallic-coa-9b4774-clean": {
     "minY": -4.417,
@@ -4015,7 +5390,12 @@
     "surfaceY": -0.052,
     "radius": 26.54,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01438,
+      0,
+      0.05166
+    ]
   },
   "blade-ux-11-ux-11-impactdrake-b49c0c-clean": {
     "minY": -4.485,
@@ -4023,7 +5403,12 @@
     "surfaceY": -0.019,
     "radius": 25.514,
     "grams": 37,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.04964,
+      0,
+      0.00161
+    ]
   },
   "blade-ux-12-01-ux-12-01-ghostcircle-215a32-clean": {
     "minY": -4.512,
@@ -4031,7 +5416,12 @@
     "surfaceY": 0.066,
     "radius": 25.829,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.09994,
+      0,
+      0.04254
+    ]
   },
   "blade-ux-12-02-ux-12-02-ghostcircle-1986dc-clean": {
     "minY": -4.51,
@@ -4039,7 +5429,12 @@
     "surfaceY": 0.038,
     "radius": 25.775,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.04996,
+      0,
+      -0.05006
+    ]
   },
   "blade-ux-12-03-ux-12-03-shinobishadow-764c4a-clean": {
     "minY": -4.513,
@@ -4047,7 +5442,12 @@
     "surfaceY": 0.01,
     "radius": 25.924,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.09995,
+      0,
+      -0.05304
+    ]
   },
   "blade-ux-12-04-ux-12-04-leonclaw-2e4b6e-clean": {
     "minY": -4.523,
@@ -4055,7 +5455,12 @@
     "surfaceY": -0.016,
     "radius": 26.43,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01269,
+      0,
+      0.00597
+    ]
   },
   "blade-ux-12-05-ux-12-05-phoenixfeather-e836ae-clean": {
     "minY": -4.518,
@@ -4063,7 +5468,12 @@
     "surfaceY": -0.056,
     "radius": 26.444,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00025,
+      0,
+      -0.04904
+    ]
   },
   "blade-ux-12-06-ux-12-06-wyverngale-fad0c1-clean": {
     "minY": -4.5,
@@ -4079,7 +5489,12 @@
     "surfaceY": -0.068,
     "radius": 25.48,
     "grams": 38,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00159,
+      0,
+      1e-05
+    ]
   },
   "blade-ux-14-01-ux-14-01-scorpiospear-dfb1a8-clean": {
     "minY": -4.509,
@@ -4087,7 +5502,12 @@
     "surfaceY": -0.054,
     "radius": 27.183,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.00078,
+      0,
+      -0.11022
+    ]
   },
   "blade-ux-14-ux-14-scorpiospear-c7c4e9-clean": {
     "minY": -4.483,
@@ -4095,7 +5515,12 @@
     "surfaceY": 0.023,
     "radius": 26.293,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.05013,
+      0,
+      0.05
+    ]
   },
   "blade-ux-15-02-ux-15-02-tyrannoroar-c2c3f0-clean": {
     "minY": -4.469,
@@ -4103,7 +5528,12 @@
     "surfaceY": -0.044,
     "radius": 26.134,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.18579,
+      0,
+      -0.00022
+    ]
   },
   "blade-ux-15-03-ux-15-03-hellsbravej-c19af4-clean": {
     "minY": -4.353,
@@ -4111,7 +5541,12 @@
     "surfaceY": 0.159,
     "radius": 27.875,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.0443,
+      0,
+      0.00605
+    ]
   },
   "blade-ux-16-01-ux-16-01-clockmirage-5bc1b4-clean": {
     "minY": -4.384,
@@ -4119,7 +5554,12 @@
     "surfaceY": 0.126,
     "radius": 25.487,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.13564,
+      0,
+      0
+    ]
   },
   "blade-ux-16-02-ux-16-02-clockmirage-3244c4-clean": {
     "minY": -4.394,
@@ -4127,7 +5567,12 @@
     "surfaceY": 0.172,
     "radius": 25.383,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.05,
+      0,
+      1e-05
+    ]
   },
   "blade-ux-16-03-ux-16-03-clockmirage-990883-clean": {
     "minY": -4.179,
@@ -4135,7 +5580,12 @@
     "surfaceY": 0.322,
     "radius": 25.349,
     "grams": 30,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.05,
+      0,
+      0
+    ]
   },
   "blade-ux-18-01-ux-18-01-mummycurse-ccb833-clean": {
     "minY": -4.519,
@@ -4143,7 +5593,12 @@
     "surfaceY": -0.056,
     "radius": 26.432,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.13559,
+      0,
+      -0.05
+    ]
   },
   "blade-ux-18-02-ux-18-02-mummycurse-4c6fd3-clean": {
     "minY": -4.526,
@@ -4151,7 +5606,12 @@
     "surfaceY": -0.052,
     "radius": 26.502,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00058,
+      0,
+      -0.05
+    ]
   },
   "blade-ux-18-03-ux-18-03-pegasusbrushm-9bd109-clean": {
     "minY": -4.185,
@@ -4159,7 +5619,12 @@
     "surfaceY": 0.244,
     "radius": 25.542,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      2e-05,
+      0,
+      0.04987
+    ]
   },
   "blade-ux-18-04-ux-18-04-solbravec-1b6b4b-clean": {
     "minY": -4.501,
@@ -4167,7 +5632,12 @@
     "surfaceY": -0.018,
     "radius": 27.753,
     "grams": 37.0,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01646,
+      0,
+      -0.05
+    ]
   },
   "blade-ux-18-05-ux-18-05-drandagger-3b3cad-clean": {
     "minY": -4.428,
@@ -4175,7 +5645,12 @@
     "surfaceY": -0.033,
     "radius": 25.551,
     "grams": 27,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.13555,
+      0,
+      0.00221
+    ]
   },
   "blade-ux-18-06-ux-18-06-weisstiger-ce6c62-clean": {
     "minY": -4.528,
@@ -4183,7 +5658,12 @@
     "surfaceY": -0.072,
     "radius": 25.799,
     "grams": 31,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.0149,
+      0,
+      -0.0034
+    ]
   },
   "blade-ux-21-03-wyvernhover-c5f9ea-clean": {
     "minY": -4.52,
@@ -4191,7 +5671,12 @@
     "surfaceY": -0.039,
     "radius": 25.517,
     "grams": 35,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00026,
+      0,
+      0.05037
+    ]
   },
   "blade-ux-22-vanishlucifer-7b0737-clean": {
     "minY": -4.513,
@@ -4200,7 +5685,12 @@
     "radius": 25.425,
     "integrated": true,
     "grams": 43.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      6e-05,
+      0,
+      -0.04734
+    ]
   },
   "bx01-dran-sword-clean": {
     "minY": -4.418,
@@ -4208,7 +5698,12 @@
     "surfaceY": 0.0,
     "radius": 26.041,
     "grams": 29,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.00287,
+      0,
+      -0.06066
+    ]
   },
   "bx02-hells-scythe-clean": {
     "minY": -4.521,
@@ -4224,7 +5719,12 @@
     "surfaceY": 0.023,
     "radius": 25.788,
     "grams": 28,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      0.01444,
+      0,
+      0
+    ]
   },
   "cx01-dran-brave-clean": {
     "minY": -4.41,
@@ -7988,7 +9488,12 @@
     "surfaceY": -0.498,
     "radius": 18.427,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.07799,
+      0,
+      2.97224
+    ]
   },
   "ratchet-1-60": {
     "minY": -4.49,
@@ -7996,7 +9501,12 @@
     "surfaceY": -0.463,
     "radius": 18.427,
     "grams": 6,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      -0.07799,
+      0,
+      2.97224
+    ]
   },
   "ratchet-1-70": {
     "minY": -4.99,
@@ -8004,7 +9514,12 @@
     "surfaceY": -0.433,
     "radius": 18.427,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.07799,
+      0,
+      2.97224
+    ]
   },
   "ratchet-1-80": {
     "minY": -5.49,
@@ -8012,7 +9527,12 @@
     "surfaceY": -0.406,
     "radius": 18.427,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.07799,
+      0,
+      2.97224
+    ]
   },
   "ratchet-2-60": {
     "minY": -4.49,
@@ -8044,7 +9564,12 @@
     "surfaceY": -0.424,
     "radius": 20.346,
     "grams": 6,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.21267,
+      0,
+      -1.77
+    ]
   },
   "ratchet-3-70": {
     "minY": -4.99,
@@ -8052,7 +9577,12 @@
     "surfaceY": -0.388,
     "radius": 20.346,
     "grams": 6.2,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.21267,
+      0,
+      -1.77
+    ]
   },
   "ratchet-3-80": {
     "minY": -5.49,
@@ -8060,7 +9590,12 @@
     "surfaceY": -0.357,
     "radius": 20.346,
     "grams": 6.9,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.21267,
+      0,
+      -1.77
+    ]
   },
   "ratchet-3-85": {
     "minY": -5.74,
@@ -8068,7 +9603,12 @@
     "surfaceY": -0.343,
     "radius": 20.432,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.21097,
+      0,
+      -1.86923
+    ]
   },
   "ratchet-4-50": {
     "minY": -3.99,
@@ -8116,7 +9656,12 @@
     "surfaceY": -0.462,
     "radius": 19.162,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.07759,
+      0,
+      -1.1719
+    ]
   },
   "ratchet-5-60": {
     "minY": -4.49,
@@ -8124,7 +9669,12 @@
     "surfaceY": -0.421,
     "radius": 19.162,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.07759,
+      0,
+      -1.1719
+    ]
   },
   "ratchet-5-70": {
     "minY": -4.99,
@@ -8132,7 +9682,12 @@
     "surfaceY": -0.385,
     "radius": 19.162,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.07759,
+      0,
+      -1.1719
+    ]
   },
   "ratchet-5-80": {
     "minY": -5.49,
@@ -8140,7 +9695,12 @@
     "surfaceY": -0.354,
     "radius": 19.162,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      -0.07759,
+      0,
+      -1.1719
+    ]
   },
   "ratchet-6-60": {
     "minY": -4.49,
@@ -8172,7 +9732,12 @@
     "surfaceY": -0.415,
     "radius": 17.934,
     "grams": 5,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.01812,
+      0,
+      -0.29715
+    ]
   },
   "ratchet-7-60": {
     "minY": -4.49,
@@ -8180,7 +9745,12 @@
     "surfaceY": -0.394,
     "radius": 17.86,
     "grams": 7,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.01804,
+      0,
+      -0.29592
+    ]
   },
   "ratchet-7-70": {
     "minY": -4.99,
@@ -8188,7 +9758,12 @@
     "surfaceY": -0.353,
     "radius": 17.86,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01804,
+      0,
+      -0.29592
+    ]
   },
   "ratchet-7-80": {
     "minY": -5.49,
@@ -8196,7 +9771,12 @@
     "surfaceY": -0.318,
     "radius": 17.86,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.01804,
+      0,
+      -0.29592
+    ]
   },
   "ratchet-8-70": {
     "minY": -4.99,
@@ -8220,7 +9800,12 @@
     "surfaceY": -0.454,
     "radius": 17.431,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0,
+      0,
+      -0.31319
+    ]
   },
   "ratchet-9-65": {
     "minY": -4.74,
@@ -8228,7 +9813,12 @@
     "surfaceY": -0.437,
     "radius": 17.526,
     "grams": 5,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0,
+      0,
+      -0.31453
+    ]
   },
   "ratchet-9-70": {
     "minY": -4.99,
@@ -8236,7 +9826,12 @@
     "surfaceY": -0.421,
     "radius": 17.431,
     "grams": 6,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0,
+      0,
+      -0.31319
+    ]
   },
   "ratchet-9-80": {
     "minY": -5.49,
@@ -8244,7 +9839,12 @@
     "surfaceY": -0.393,
     "radius": 17.431,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0,
+      0,
+      -0.31319
+    ]
   },
   "ratchet-m-65": {
     "minY": -4.675,
@@ -8252,7 +9852,12 @@
     "surfaceY": -0.482,
     "radius": 19.188,
     "grams": 6.1,
-    "source": "median"
+    "source": "median",
+    "datum": [
+      0.1705,
+      0,
+      -1.055
+    ]
   },
   "ratchet-m-85": {
     "minY": -5.675,
@@ -8260,7 +9865,12 @@
     "surfaceY": -0.411,
     "radius": 19.188,
     "grams": 11,
-    "source": "part"
+    "source": "part",
+    "datum": [
+      0.1705,
+      0,
+      -1.055
+    ]
   },
   "ux01-dran-buster-clean": {
     "minY": -4.467,
@@ -8268,7 +9878,12 @@
     "surfaceY": -0.011,
     "radius": 25.788,
     "grams": 36,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.05012,
+      0,
+      0
+    ]
   },
   "ux02-hells-hammer-clean": {
     "minY": -4.46,
@@ -8276,6 +9891,11 @@
     "surfaceY": 0.059,
     "radius": 26.936,
     "grams": 40,
-    "source": "family"
+    "source": "family",
+    "datum": [
+      -0.00049,
+      0,
+      0.04989
+    ]
   }
 }
