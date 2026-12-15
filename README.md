@@ -2,7 +2,7 @@
 
 **412 freely downloadable parts, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
 
-[321GoShoot](https://321goshoot.app/) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS)
+[3D archive](https://321goshoot.app/3d/) · [MCP for agents](mcp) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS)
 
 | Folder | Models | Contents |
 | --- | ---: | --- |
@@ -17,6 +17,10 @@ All 824 files are self-contained. Geometry is in meters with Y up. Dimensions an
 Find the part in [manifest.json](manifest.json) using its unique `slug`. Some product codes refer to multiple releases or variants. Each record includes a display name, category, triangle count, relative paths, sizes and SHA-256 checksums.
 
 For example, [1-60 GLB](models/ratchets/ratchet-1-60.glb) and [1-60 USDZ](models/ratchets/ratchet-1-60.usdz) share the same geometry. GLB works with web viewers and Blender. USDZ supports Apple Quick Look.
+
+## Ask an agent
+
+Install the [321GoShoot MCP server](mcp) and ask your agent to find the 1-60 ratchet, download the GLB and return the credit line. The local server verifies each file before saving it.
 
 ## Browse and validate a checkout
 
