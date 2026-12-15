@@ -1,24 +1,31 @@
 # Beyblade X Open 3D
 
-**414 freely downloadable parts, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
+**783 freely downloadable part editions, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
 
 [Combo Studio](https://321goshoot.app/3d/studio/) · [3D archive](https://321goshoot.app/3d/) · [MCP for agents](mcp) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS) · [Contribute](CONTRIBUTING.md)
 
 | Folder | Models | Contents |
 | --- | ---: | --- |
-| [Blades](models/blades-clean) | 320 | Layered chassis, machined faces, raised inserts and neutral centers |
+| [Blades](models/blades-clean) | 374 | Layered chassis, machined faces, raised inserts and neutral centers |
 | [Ratchets](models/ratchets) | 38 | Molded shoulders, fasteners and four single-lobe profiles with planar cheeks |
 | [Bits](models/bits) | 56 | Shafts, pinions, flanges and contact profiles |
+| [Lock Chips](models/lock-chips) | 90 | Neutral faces and indexed lock features |
+| [Main Blades](models/main-blades) | 86 | Includes 23 joined Over and Metal pairs |
+| [Over Blades](models/over-blades) | 25 | Outer profiles for CX Expand |
+| [Metal Blades](models/metal-blades) | 24 | Inner carriers for CX Expand |
+| [Assist Blades](models/assist-blades) | 90 | Lower rings with distinct contact surfaces |
 
-All 828 files are self-contained. Geometry is in meters with Y up. Dimensions and finishes are approximate reconstructions for visualization. The collection excludes catalog photographs, printed artwork and separately reconstructed photo editions.
+All 1,566 files are self-contained. Geometry is in meters with Y up. Dimensions and finishes are approximate reconstructions for visualization. The collection excludes catalog photographs, printed artwork and separately reconstructed photo editions.
 
 ## Assemble a combo
 
 [Open Wizard Rod · 9-60 · Ball](https://321goshoot.app/3d/studio/?blade=blade-bx-35-04-wizardrod-d4eee0-clean&ratchet=ratchet-9-60&bit=bit-b). Swap parts, separate the layers, spin the assembly or copy a link that preserves your choices. Export the assembled neutral meshes as one GLB with individually selectable parts. No sign-in is required.
 
+Start with [Dran Brave S](https://321goshoot.app/3d/studio/?stock=CX-01) to swap a Lock Chip, Main Blade or Assist Blade. [Bahamut Blitz BK](https://321goshoot.app/3d/studio/?stock=CX-13) and [Hurricane Enlil IS](https://321goshoot.app/3d/studio/?stock=G2750) let you inspect the Over and Metal Blades separately. The [stock index](studio/stock.json) lists 244 exportable builds by release code, including 180 Hasbro combinations. The site can also preview nine combinations that use a photo edition.
+
 The [assembly engine](studio) is shared by the browser and MCP. It estimates dimensions from the meshes. You can enter measured masses to refine the weight and vertical balance estimate. The preview does not establish physical fit, tournament legality or performance.
 
-The [archive](https://321goshoot.app/3d/) also shows 11 photo-based editions reserved for preview. The open collection covers blades, ratchets and bits. Individual chips and modular blade layers are outside this release. [Suggest a missing part](CONTRIBUTING.md).
+The [archive](https://321goshoot.app/3d/) also shows 11 photo-based editions reserved for preview. Some editions share the same mold or use a representative finish. The model count tracks catalog editions. [Suggest a missing part](CONTRIBUTING.md).
 
 ## Download a pair
 
@@ -60,6 +67,15 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 \
 ```
 
 The [single-lobe profile](generators/detail/single.py) defines the short tip flat and the two planar faces for 1-50, 1-60, 1-70 and 1-80. The original [parametric generator](generators/tier1_parametric.py) remains available for lighter meshes.
+
+## Rebuild a Lock Chip
+
+The [Lock Chip generator](generators/detail/chips.py) reads [edition parameters](generators/detail/chips.json). Omit the code to build all 90 releases. Each chip has a neutral face. Choose a new output folder for each build.
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 \
+  -P generators/detail/chips.py -- --out ./out/chips --code CX-01
+```
 
 ## Make a neutral blade
 

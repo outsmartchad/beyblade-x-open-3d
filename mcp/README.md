@@ -1,6 +1,6 @@
 # 321GoShoot 3D for MCP
 
-A local Model Context Protocol server for finding 414 open 3D parts and assembling them into a single GLB. Search and combo calculations work offline. Downloads use a pinned [Hugging Face snapshot](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d/tree/3b307f0e1506045af668a9c1ae05abfeaf17cebe) with a [GitHub mirror](https://github.com/outsmartchad/beyblade-x-open-3d/tree/4d89a443f0f6b43e587a8341f4a82ef434ef4a10). No API key or account is needed.
+A local Model Context Protocol server for finding 783 open 3D part editions and assembling them into a single GLB. Search and combo calculations work offline. Downloads use a pinned [Hugging Face snapshot](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d/tree/86d18711018e032c975110d4417fd1abcfc9c31d) with a [GitHub mirror](https://github.com/outsmartchad/beyblade-x-open-3d/tree/ab85d05d458b4aa18b220e80f2cfcdcaf7d720d5). No API key or account is needed.
 
 ## Install
 
@@ -30,14 +30,29 @@ Use `build_combo` for a link and estimates. Call `download_combo` with the same 
 
 [Open this combo](https://321goshoot.app/3d/studio/?blade=blade-bx-35-04-wizardrod-d4eee0-clean&ratchet=ratchet-9-60&bit=bit-b). Wizard Rod defaults to BX-35-04. For other ambiguous names or codes, use an exact slug from the search result. You can also copy a part prompt from the [3D archive](https://321goshoot.app/3d/) or a build prompt from [Combo Studio](https://321goshoot.app/3d/studio/).
 
+Use a single stock code such as `{"stock":"CX-13"}` or `{"stock":"G2750"}` to assemble a release. The [stock index](../studio/stock.json) contains 244 combinations. For a custom build, supply individual layers. This example splits [Bahamut Blitz BK](https://321goshoot.app/3d/studio/?stock=CX-13) into six parts.
+
+```json
+{
+  "lockChip": "lock-cx-13-bahamut",
+  "overBlade": "over-cx-13-b",
+  "metalBlade": "metal-cx-13-blitz",
+  "assistBlade": "assist-cx-13-k",
+  "ratchet": "ratchet-1-50",
+  "bit": "bit-i"
+}
+```
+
+For five layers, replace the Over and Metal fields with `"mainBlade":"main-cx-13-b-blitz"`. For a Classic build, replace the entire CX top with a single `blade`. Never combine stock codes with explicit part selections.
+
 Omit `ratchet` for an integrated part, such as `{"blade":"CX-11-01R","bit":"OP"}`. The optional `grams` object accepts any selected layer from 0.1 to 150 grams, for instance `"grams":{"blade":35.2}`. Supplied masses are included in the share URL. [How the estimates work](../studio).
 
 | Tool | Inputs | Result |
 | --- | --- | --- |
-| `search_models` | Optional `query`, `category` (blade, ratchet, bit), `offset`, `limit` (1–50) | Matching slugs, names, codes, preview URLs and a pagination offset |
+| `search_models` | Optional `query`, `category` (one of the [eight layer keys](../studio#choose-the-layers)), `offset`, `limit` (1–50) | Matching slugs, names, codes, preview URLs and a pagination offset |
 | `get_model` | `slug` | File URLs, byte counts, SHA-256 digests and license credit |
 | `download_model` | `slug`, `format` (glb or usdz) | Verified local path, checksum and attribution |
-| `build_combo` | `blade`, `bit`, `ratchet` where needed, optional `grams` | Studio URL, layers, estimates, sources, credit and notes |
+| `build_combo` | `stock` or individual layers, optional `grams` | Studio URL, layers, estimates, sources, credit and notes |
 | `download_combo` | Same as `build_combo` | Assembled GLB path, SHA-256, build details, credit and changes |
 
 ## File and network access

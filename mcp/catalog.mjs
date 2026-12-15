@@ -11,10 +11,11 @@ import { homedir } from "node:os";
 import { isAbsolute, join } from "node:path";
 import manifest from "../manifest.json" with { type: "json" };
 import mounting from "../studio/parts.json" with { type: "json" };
+import releases from "../studio/stock.json" with { type: "json" };
 
 export const revisions = {
-  huggingFace: "3b307f0e1506045af668a9c1ae05abfeaf17cebe",
-  github: "4d89a443f0f6b43e587a8341f4a82ef434ef4a10",
+  huggingFace: "86d18711018e032c975110d4417fd1abcfc9c31d",
+  github: "ab85d05d458b4aa18b220e80f2cfcdcaf7d720d5",
 };
 export const credit = {
   author: "outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative)",
@@ -39,6 +40,11 @@ const folders = {
   "blade-clean": "blades-clean",
   ratchet: "ratchets",
   bit: "bits",
+  lockChip: "lock-chips",
+  mainBlade: "main-blades",
+  overBlade: "over-blades",
+  metalBlade: "metal-blades",
+  assistBlade: "assist-blades",
 };
 const models = new Map();
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
@@ -47,7 +53,7 @@ const fold = (text) =>
     .normalize("NFKC")
     .toLowerCase()
     .replace(/[^a-z0-9]/g, "");
-const key = (part) => part.code + " " + part.name;
+const key = (part) => part.category + " " + part.code + " " + part.name;
 const counts = new Map();
 for (const part of manifest.assets)
   counts.set(key(part), (counts.get(key(part)) || 0) + 1);
@@ -96,6 +102,7 @@ for (const part of manifest.assets) {
   if (!Object.hasOwn(mounting, slug))
     throw new Error("Missing part dimensions.");
   if (mounting[slug].integrated) summary.integratedRatchet = true;
+  if (mounting[slug].split) summary.split = mounting[slug].split;
   if (part.aliases?.length) summary.aliases = part.aliases;
   if (counts.get(key(part)) > 1) {
     const position = seen.get(key(part)) || 0;
@@ -108,12 +115,32 @@ for (const part of manifest.assets) {
 if (models.size !== manifest.counts.total)
   throw new Error("Incomplete catalog");
 
+const sets = new Map();
+for (const [code, release] of Object.entries(releases)) {
+  if (
+    sets.has(fold(code)) ||
+    !release.parts.bit ||
+    Object.entries(release.parts).some(
+      ([category, slug]) => models.get(slug)?.summary.category !== category,
+    )
+  )
+    throw Error("Invalid stock combo.");
+  sets.set(fold(code), { code, ...release });
+}
+export function stockBuild(code) {
+  return sets.get(fold(code));
+}
+
 export function search({ query = "", category, offset = 0, limit = 12 }) {
   const term = fold(query);
   const exact = (p) =>
     fold(p.code) === term || p.aliases?.some((alias) => fold(alias) === term);
   const exactCode =
-    term && [...models.values()].some(({ summary }) => exact(summary));
+    term &&
+    [...models.values()].some(
+      ({ summary }) =>
+        (!category || category === summary.category) && exact(summary),
+    );
   const matches = [];
   for (const { summary: part } of models.values()) {
     if (category && part.category !== category) continue;
@@ -130,17 +157,26 @@ export function search({ query = "", category, offset = 0, limit = 12 }) {
           : code.startsWith(term) || name.startsWith(term)
             ? 2
             : (code + name).includes(term) ||
-                (part.category + code).includes(term) ||
+                (fold(part.category) + code).includes(term) ||
                 (name + code).includes(term) ||
-                (part.category + name).includes(term)
+                (fold(part.category) + name).includes(term)
               ? 3
               : -1;
     if (rank >= 0) matches.push({ rank, part });
   }
   matches.sort((a, b) => a.rank - b.rank);
+  const stock = stockBuild(query);
+  if (!matches.length && stock) {
+    for (const slug of Object.values(stock.parts)) {
+      const part = models.get(slug).summary;
+      if (!category || part.category === category)
+        matches.push({ rank: 0, part });
+    }
+  }
   const total = matches.length;
   return {
     total,
+    ...(stock ? { stock } : {}),
     offset,
     nextOffset: offset + limit < total ? offset + limit : null,
     models: matches.slice(offset, offset + limit).map((match) => match.part),

@@ -4,6 +4,20 @@
 
 [The manifest](../manifest.json) lists the public meshes. Join each record to [parts.json](parts.json) by slug. The dataset calls this index `assembly.json`. Keep the two files from the same release. The browser and local MCP server use the same [placement](assembly.ts) and [GLB packing](glb.ts) functions.
 
+## Choose the layers
+
+Use [stock.json](stock.json) for 244 exportable starting builds. Each key is a product code. Resolve the slugs in its `parts` object against the same release of the manifest and fit index.
+
+| Layout | Blade components, top to bottom | Example |
+| --- | --- | --- |
+| Classic | `blade` | [Yell Kong](https://321goshoot.app/3d/studio/?stock=G1754) |
+| CX | `lockChip`, `mainBlade`, `assistBlade` | [Dran Brave S](https://321goshoot.app/3d/studio/?stock=CX-01) |
+| CX Expand | `lockChip`, `overBlade`, `metalBlade`, `assistBlade` | [Bahamut Blitz BK](https://321goshoot.app/3d/studio/?stock=CX-13) |
+
+Add `bit` and a separate `ratchet` unless the blade or bit already integrates that ratchet. Keep the bit in every build. The engine rejects mixed blade layouts. To separate a joined Main Blade, replace it with the two slugs in its `fit.split` array, in Over then Metal order. Weigh the joined part once or assign separate masses to the two pieces.
+
+An optional `datum` vector in the fit index gives the XYZ translation, in millimeters, from a mesh centered on its bounds to the blade's common local coordinate system. Preserve all three signed offsets when placing an asymmetric module. `assemble` returns the resulting `x`, `y` and `z` in millimeters, with missing horizontal coordinates treated as zero.
+
 ## Assemble in TypeScript
 
 The following example runs in a TypeScript project with JSON imports enabled. Supply the files from this folder and the repository manifest.

@@ -3,9 +3,10 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 import { details, download, search } from "./catalog.mjs";
 import { buildCombo, downloadCombo } from "./combo.mjs";
+import { allLayers } from "../studio/assembly.ts";
 
 const server = new McpServer(
-  { name: "321goshoot-3d", version: "1.1.0" },
+  { name: "321goshoot-3d", version: "1.2.0" },
   {
     instructions:
       "Find open 321GoShoot geometry with search_models. Multiple variants may share a product code. Use an exact slug when inspecting or downloading. Download only when requested. Include CC BY 4.0 credit when sharing.",
@@ -34,10 +35,10 @@ server.registerTool(
   {
     title: "Search 321GoShoot models",
     description:
-      "Search the local index of free downloadable models by name, code or slug. Try 1-60, BX-50 or Ghost Circle. Returns all matching variants with pagination. Omit the query to browse.",
+      "Search the local index of free downloadable models by name, code or slug. Try 1-60, BX-50, G1754 or CX-13. Filter by layer for CX and CX Expand. Matching release codes also return their stock parts. Returns all matching variants with pagination. Omit the query to browse.",
     inputSchema: {
       query: z.string().max(160).optional(),
-      category: z.enum(["blade", "ratchet", "bit"]).optional(),
+      category: z.enum(allLayers).optional(),
       limit: z.number().int().min(1).max(50).optional(),
       offset: z.number().int().min(0).max(100000).optional(),
     },
@@ -81,20 +82,56 @@ const part = z
   .trim()
   .min(1)
   .max(160)
-  .regex(/^[\p{L}\p{N}\p{Pd} ·.()&+_]+$/u);
+  .regex(/^[\p{L}\p{N}\p{Pd} ·.()&+_\/]+$/u);
 const mass = z.number().min(0.1).max(150).optional();
 const comboInputs = {
-  blade: part.describe(
-    "A blade slug, product code or exact name. Wizard Rod defaults to BX-35-04.",
-  ),
+  stock: part
+    .optional()
+    .describe(
+      "Load a complete catalog combination by code, e.g. CX-13 or G2750. Use alone or with grams. Omit individual layers.",
+    ),
+  blade: part
+    .optional()
+    .describe(
+      "Complete blade, e.g. Wizard Rod (defaults to BX-35-04). Omit when assembling CX modules.",
+    ),
+  lockChip: part
+    .optional()
+    .describe(
+      "CX lock chip, e.g. lock-cx-01-dran. Required for modular builds.",
+    ),
+  mainBlade: part
+    .optional()
+    .describe(
+      "CX main blade, e.g. main-cx-01-brave. Do not add overBlade or metalBlade.",
+    ),
+  overBlade: part
+    .optional()
+    .describe(
+      "CX Expand over blade, e.g. over-cx-13-b. Requires metalBlade instead of mainBlade.",
+    ),
+  metalBlade: part
+    .optional()
+    .describe(
+      "CX Expand metal blade, e.g. metal-cx-13-blitz. Requires overBlade.",
+    ),
+  assistBlade: part
+    .optional()
+    .describe(
+      "CX assist blade, e.g. assist-cx-01-s. Required for modular builds.",
+    ),
   ratchet: part
     .optional()
     .describe(
       "A ratchet slug or code like 9-60. Omit for integrated blades and bits.",
     ),
-  bit: part.describe("A bit slug, name or code like Ball or B."),
+  bit: part
+    .optional()
+    .describe(
+      "Required unless using stock. Bit slug, name or code like Ball or B.",
+    ),
   grams: z
-    .strictObject({ blade: mass, ratchet: mass, bit: mass })
+    .strictObject(Object.fromEntries(allLayers.map((key) => [key, mass])))
     .optional()
     .describe("Optional measured masses in grams. Omit unknown values."),
 };
@@ -103,7 +140,7 @@ server.registerTool(
   {
     title: "Preview a 321GoShoot combo",
     description:
-      "Build a shareable Combo Studio link offline and return aligned layers, approximate dimensions, mass sources and estimated center of mass. No file is saved. Use exact slugs to choose variants.",
+      "Build a shareable Combo Studio link offline and return aligned layers, approximate dimensions, mass sources and estimated center of mass. No file is saved. Use exact slugs to choose variants. Use blade or lockChip + (mainBlade or overBlade + metalBlade) + assistBlade. Add a ratchet unless integrated, and one bit.",
     inputSchema: comboInputs,
     annotations: readOnly,
   },

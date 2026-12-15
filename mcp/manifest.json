@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "321goshoot-3d",
   "display_name": "321GoShoot 3D",
-  "version": "1.1.0",
-  "description": "Search 414 free models. Preview builds, download individual parts or assemble one GLB.",
-  "long_description": "Browse the local 321GoShoot Open 3D catalog of 320 blade chassis, 38 ratchets and 56 bits. Downloads come from the public Hugging Face dataset or GitHub and are checked against bundled SHA-256 digests. Files go into Downloads/321GoShoot. No account or API key required. Combo Studio supports two or three layers and shows estimated dimensions and mass.",
+  "version": "1.2.0",
+  "description": "Search 783 free releases. Preview builds, download individual parts or assemble one GLB.",
+  "long_description": "Browse the local 321GoShoot Open 3D catalog of 374 blade chassis, 315 CX modules, 38 ratchets and 56 bits. Downloads come from the public Hugging Face dataset or GitHub and are checked against bundled SHA-256 digests. Files go into Downloads/321GoShoot. No account or API key required. Combo Studio supports two to six layers including CX Expand and shows estimated dimensions and mass.",
   "author": {
     "name": "Vincent So",
     "url": "https://github.com/outsmartchad"

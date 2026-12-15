@@ -10,6 +10,29 @@ import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js"
 import { search, details, download } from "./catalog.mjs";
 
 const glb = "ratchet-1-60";
+const brave = {
+  lockChip: "CX-01",
+  mainBlade: "CX-01",
+  assistBlade: "CX-01",
+  ratchet: "6-60",
+  bit: "V",
+};
+const blitz = {
+  lockChip: "CX-13",
+  overBlade: "CX-13",
+  metalBlade: "CX-13",
+  assistBlade: "CX-13",
+  ratchet: "1-50",
+  bit: "I",
+};
+const hurricane = {
+  lockChip: "G2750",
+  overBlade: "G2750",
+  metalBlade: "G2750",
+  assistBlade: "G2750",
+  ratchet: "7-55",
+  bit: "T",
+};
 const folder = async (t) => {
   const dir = await mkdtemp(join(tmpdir(), "goshoot-test-"));
   const before = process.env.GOSHOOT_DOWNLOADS;
@@ -23,9 +46,14 @@ const folder = async (t) => {
 };
 
 test("search is offline, paginated and preserves distinct editions", () => {
-  assert.equal(search({}).total, 414);
+  assert.equal(search({}).total, 783);
   for (const [category, number] of Object.entries({
-    blade: 320,
+    blade: 374,
+    lockChip: 90,
+    mainBlade: 86,
+    assistBlade: 90,
+    overBlade: 25,
+    metalBlade: 24,
     ratchet: 38,
     bit: 56,
   })) {
@@ -37,7 +65,7 @@ test("search is offline, paginated and preserves distinct editions", () => {
     list.push(...page.models);
     offset = page.nextOffset;
   }
-  assert.equal(new Set(list.map((m) => m.slug)).size, 414);
+  assert.equal(new Set(list.map((m) => m.slug)).size, 783);
   assert.equal(list.flatMap((m) => m.aliases ?? []).length, 29);
   for (const item of list) {
     for (const query of item.aliases ?? []) {
@@ -54,7 +82,7 @@ test("search is offline, paginated and preserves distinct editions", () => {
   assert.equal(search({ query: "DB" }).total, 1);
   assert.equal(search({ query: "1-60" }).total, 1);
   assert.equal(search({ query: "Ratchet 1-60" }).models[0].slug, glb);
-  assert.equal(search({ query: "BX-50" }).total, 9);
+  assert.equal(search({ query: "BX-50", category: "blade" }).total, 9);
   assert.equal(search({ query: "ghostcircle" }).models[0].name, "Ghost Circle");
   assert.equal(search({ query: "BX-50-03" }).total, 2);
   assert.deepEqual(
@@ -152,6 +180,87 @@ test(
     );
     assert.equal((await call("get_model", { slug: "unlisted" })).isError, true);
     const wizard = { blade: "Wizard Rod", ratchet: "9-60", bit: "Ball" };
+    for (const [stock, layers] of [
+      ["CX-01", brave],
+      ["CX-13", blitz],
+      ["G2750", hurricane],
+    ]) {
+      const { structuredContent: kit } = await call("build_combo", { stock });
+      assert.deepEqual(
+        kit.layers,
+        (await call("build_combo", layers)).structuredContent.layers,
+      );
+      assert.equal(search({ query: stock }).stock.code, stock);
+    }
+    const found = await call("search_models", {
+      query: "CX-13",
+      category: "metalBlade",
+    });
+    assert.equal(found.structuredContent.models[0].slug, "metal-cx-13-blitz");
+    assert.deepEqual(details("main-cx-13-b-blitz").fit.split, [
+      "over-cx-13-b",
+      "metal-cx-13-blitz",
+    ]);
+    for (const [args, expected] of [
+      [brave, ["lockChip", "mainBlade", "assistBlade", "ratchet", "bit"]],
+      [
+        blitz,
+        [
+          "lockChip",
+          "overBlade",
+          "metalBlade",
+          "assistBlade",
+          "ratchet",
+          "bit",
+        ],
+      ],
+      [
+        hurricane,
+        [
+          "lockChip",
+          "overBlade",
+          "metalBlade",
+          "assistBlade",
+          "ratchet",
+          "bit",
+        ],
+      ],
+      [{ blade: "G1940-01", bit: "LF" }, ["blade", "bit"]],
+      [
+        { ...brave, ratchet: undefined, bit: "TR" },
+        ["lockChip", "mainBlade", "assistBlade", "bit"],
+      ],
+      [
+        { ...blitz, ratchet: undefined, bit: "OP" },
+        ["lockChip", "overBlade", "metalBlade", "assistBlade", "bit"],
+      ],
+    ]) {
+      const out = await call("build_combo", args);
+      assert(!out.isError, out.content[0].text);
+      const combo = out.structuredContent;
+      assert.deepEqual(
+        combo.layers.map((l) => l.category),
+        expected,
+      );
+      assert(
+        combo.heightMm > combo.centerAboveTipMm && combo.centerAboveTipMm > 0,
+      );
+      assert.equal(combo.layers.at(-1).category, "bit");
+      for (const layer of combo.layers)
+        assert.equal(
+          new URL(combo.preview).searchParams.get(layer.category),
+          layer.slug,
+        );
+    }
+    const custom = (
+      await call("build_combo", {
+        ...blitz,
+        grams: { lockChip: 1.77, metalBlade: 29.6 },
+      })
+    ).structuredContent;
+    assert.equal(custom.layers[0].grams, 1.77);
+    assert.equal(custom.layers[2].source, "user");
+    assert(custom.preview.includes("metalBladeG=29.6"));
     const preview = (await call("build_combo", wizard)).structuredContent;
     assert.deepEqual(
       preview.layers.map((l) => l.code),
@@ -184,6 +293,26 @@ test(
     );
     for (const args of [
       { ...wizard, blade: "BX-50-03" },
+      { ...wizard, lockChip: "CX-01" },
+      { stock: "CX-13", blade: "Wizard Rod" },
+      { stock: "F9324" },
+      { stock: "Missing" },
+      {
+        lockChip: "CX-01",
+        mainBlade: "CX-01",
+        assistBlade: "CX-01",
+        ratchet: "6-60",
+      },
+      { ...brave, mainBlade: undefined },
+      { ...brave, lockChip: undefined },
+      { ...brave, assistBlade: undefined },
+      { ...brave, grams: { overBlade: 4 } },
+      { ...blitz, mainBlade: "CX-01" },
+      { ...blitz, metalBlade: undefined },
+      { ...blitz, overBlade: undefined },
+      { ...blitz, metalBlade: "bit-b" },
+      { ...blitz, bit: "TR" },
+      { blade: "G4570", ratchet: "9-60", bit: "HN" },
       { ...wizard, blade: "../x" },
       { ...wizard, blade: "UX-17" },
       { ...wizard, bit: "OP" },
@@ -245,7 +374,7 @@ test(
   },
 );
 
-test("local assets assemble into two or three independent layers and reject damaged inputs", async (t) => {
+test("local assets assemble into two to six independent layers and reject damaged inputs", async (t) => {
   const { build } = await import("esbuild");
   const dir = await folder(t);
   const bundled = join(dir, "test-combo.mjs");
@@ -271,8 +400,13 @@ test("local assets assemble into two or three independent layers and reject dama
   };
   const wizard = { blade: "Wizard Rod", ratchet: "9-60", bit: "Ball" };
   const offline = (input) => downloadCombo(input, undefined, local);
-  for (const [input, category] of [
-    [wizard, null],
+  for (const [input, category, count] of [
+    [wizard, null, 3],
+    [brave, null, 5],
+    [blitz, null, 6],
+    [hurricane, null, 6],
+    [{ ...brave, ratchet: undefined, bit: "TR" }, "bit", 4],
+    [{ blade: "G4570", bit: "HN" }, "blade", 2],
     [{ blade: "CX-11-01R", bit: "TR" }, "bit"],
     [{ blade: "UX-22", bit: "B" }, "blade"],
   ]) {
@@ -282,8 +416,21 @@ test("local assets assemble into two or three independent layers and reject dama
       value.subarray(20, 20 + value.readUInt32LE(12)).toString(),
     );
     assert.equal(out.combo.integrated, category);
-    assert.equal(json.scenes[0].nodes.length, category ? 2 : 3);
+    assert.equal(json.scenes[0].nodes.length, count ?? 2);
     assert.deepEqual(json.asset.extras.combo.layers, buildCombo(input).layers);
+    for (const [i, id] of json.scenes[0].nodes.entries()) {
+      const { x = 0, y, z = 0 } = out.combo.layers[i];
+      assert.deepEqual(json.nodes[id].translation, [
+        x / 1000,
+        y / 1000,
+        z / 1000,
+      ]);
+    }
+    if (input === wizard)
+      assert.equal(
+        out.sha256,
+        "fd12af8497760d2406045c9e119044fe77178274f7cd0b9f977b8023abf94f58",
+      );
     assert.equal(json.asset.extras.license, out.credit.url);
     assert.equal(json.images, undefined);
     assert.equal(json.buffers.length, 1);
@@ -292,6 +439,8 @@ test("local assets assemble into two or three independent layers and reject dama
     assert.equal(createHash("sha256").update(value).digest("hex"), out.sha256);
     assert.equal((await offline(input)).status, "already_verified");
   }
+  const release = await offline({ stock: "CX-13" });
+  assert.equal(release.sha256, (await offline(blitz)).sha256);
   const other = await offline({ ...wizard, grams: { blade: 35.6 } });
   assert.equal(other.status, "downloaded");
   assert.equal(other.combo.layers[0].source, "user");
@@ -300,6 +449,15 @@ test("local assets assemble into two or three independent layers and reject dama
     () => buildCombo({ blade: "CX-11-01R", bit: "OP", grams: { ratchet: 6 } }),
     /No separate/,
   );
+  const paired = buildCombo({
+    lockChip: "CX-13",
+    mainBlade: "CX-13",
+    assistBlade: "CX-13",
+    ratchet: "1-50",
+    bit: "I",
+  });
+  assert.equal(paired.weightG, buildCombo(blitz).weightG);
+  assert.equal(paired.heightMm, buildCombo(blitz).heightMm);
   const before = await readdir(dir);
   await assert.rejects(
     downloadCombo(wizard, undefined, async (url) =>

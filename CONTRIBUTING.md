@@ -6,6 +6,8 @@ Start in [the archive](https://321goshoot.app/3d/), [Combo Studio](https://321go
 
 [Open a part report](https://github.com/outsmartchad/beyblade-x-open-3d/issues/new?template=part.md). Give the release code, region, part type and a link to the exact model if one exists. Include the slug for a specific edition. A photo from the side is often the best way to show a missing bevel. A top view helps distinguish the outline. Share only material you have permission to publish and remove location metadata.
 
+For CX, specify the affected layer. If a split pair is wrong, include both slugs and the stock build code from [the release index](studio/stock.json). For regional releases, include the local name and product code so we can distinguish reissues from new geometry.
+
 For measured weights, include the individual part, mass in grams, scale resolution and number of samples. State whether the ratchet is integrated. For height, describe the two surfaces you measured between. Flag estimates clearly. Please leave uncertain identities open for review.
 
 ## Share a build or an integration
