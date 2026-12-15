@@ -23,8 +23,8 @@ const folder = async t => {
 };
 
 test("search is offline, paginated and preserves distinct editions", () => {
-  assert.equal(search({}).total, 412);
-  for (const [category, number] of Object.entries({ blade: 318, ratchet: 38, bit: 56 })) {
+  assert.equal(search({}).total, 414);
+  for (const [category, number] of Object.entries({ blade: 320, ratchet: 38, bit: 56 })) {
     assert.equal(search({ category }).total, number);
   }
   const list = [];
@@ -33,8 +33,12 @@ test("search is offline, paginated and preserves distinct editions", () => {
     list.push(...page.models);
     offset = page.nextOffset;
   }
-  assert.equal(new Set(list.map(m => m.slug)).size, 412);
+  assert.equal(new Set(list.map(m => m.slug)).size, 414);
+  assert.equal(list.flatMap(m => m.aliases ?? []).length, 29);
   for (const item of list) {
+    for (const query of item.aliases ?? []) {
+      assert.deepEqual(search({ query }).models.map(m => m.slug), [item.slug]);
+    }
     const record = details(item.slug);
     assert.equal(record.credit.license, "CC BY 4.0");
     assert.equal(search({ query: item.slug }).models[0].slug, item.slug);

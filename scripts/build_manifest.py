@@ -55,6 +55,7 @@ def build(root: Path) -> dict:
                 "slug": slug,
                 "code": label["code"],
                 "name": label["name"],
+                **({"aliases": label["aliases"]} if label.get("aliases") else {}),
                 "category": category,
                 "generator": generator,
                 "glb": glb.relative_to(root).as_posix(),

@@ -47,6 +47,7 @@ for (const part of manifest.assets) {
     files[fmt] = { bytes, sha256, url: roots[0] + path + "?download=true", mirror: roots[1] + path };
   }
   const summary = { slug, code, name, category: category.replace("-clean", ""), triangles };
+  if (part.aliases?.length) summary.aliases = part.aliases;
   if (counts.get(key(part)) > 1) {
     const position = seen.get(key(part)) || 0;
     summary.variant = String.fromCharCode(65 + position);
@@ -59,15 +60,16 @@ if (models.size !== manifest.counts.total) throw new Error("Incomplete catalog")
 
 export function search({ query = "", category, offset = 0, limit = 12 }) {
   const term = fold(query);
-  const exactCode = term && [...models.values()].some(({ summary }) => fold(summary.code) === term);
+  const exact = p => fold(p.code) === term || p.aliases?.some(alias => fold(alias) === term);
+  const exactCode = term && [...models.values()].some(({ summary }) => exact(summary));
   const matches = [];
   for (const { summary: part } of models.values()) {
     if (category && part.category !== category) continue;
     const code = fold(part.code), name = fold(part.name);
     const slug = fold(part.slug);
     if (query.trim() && !term) continue;
-    if (exactCode && code !== term) continue;
-    const rank = !term || term === code || term === slug ? 0
+    if (exactCode && !exact(part)) continue;
+    const rank = !term || exact(part) || term === slug ? 0
       : term === name ? 1
       : code.startsWith(term) || name.startsWith(term) ? 2
       : (code + name).includes(term) || (part.category + code).includes(term) || (name + code).includes(term) || (part.category + name).includes(term) ? 3

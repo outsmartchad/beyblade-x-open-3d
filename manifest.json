@@ -6,10 +6,10 @@
   },
   "cleanRoom": true,
   "counts": {
-    "total": 412,
+    "total": 414,
     "ratchets": 38,
     "bits": 56,
-    "bladesClean": 318
+    "bladesClean": 320
   },
   "assets": [
     {
@@ -1712,6 +1712,9 @@
       "slug": "blade-bx-04-knightshield-a60246-clean",
       "code": "BX-04",
       "name": "Knight Shield",
+      "aliases": [
+        "BLADE-BX-04-KNIGHTSHIELD-A60246"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-04-knightshield-a60246-clean.glb",
@@ -1840,6 +1843,9 @@
       "slug": "blade-bx-14-01-sharkedge-3595ac-clean",
       "code": "BX-14-01",
       "name": "Shark Edge",
+      "aliases": [
+        "BLADE-BX-14-01-SHARKEDGE-3595AC"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-14-01-sharkedge-3595ac-clean.glb",
@@ -1936,6 +1942,9 @@
       "slug": "blade-bx-15-leonclaw-74631f-clean",
       "code": "BX-15",
       "name": "Leon Claw",
+      "aliases": [
+        "BLADE-BX-15-LEONCLAW-74631F"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-15-leonclaw-74631f-clean.glb",
@@ -2048,6 +2057,9 @@
       "slug": "blade-bx-20-01-drandagger-03be38-clean",
       "code": "BX-20-01",
       "name": "Dran Dagger",
+      "aliases": [
+        "BLADE-BX-20-01-DRANDAGGER-03BE38"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-20-01-drandagger-03be38-clean.glb",
@@ -2096,6 +2108,9 @@
       "slug": "blade-bx-21-01-hellschain-c75861-clean",
       "code": "BX-21-01",
       "name": "Hells Chain",
+      "aliases": [
+        "BLADE-BX-21-01-HELLSCHAIN-C75861"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-21-01-hellschain-c75861-clean.glb",
@@ -2160,6 +2175,9 @@
       "slug": "blade-bx-24-01-wyverngale-274ced-clean",
       "code": "BX-24-01",
       "name": "Wyvern Gale",
+      "aliases": [
+        "BLADE-BX-24-01-WYVERNGALE-274CED"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-24-01-wyverngale-274ced-clean.glb",
@@ -2256,6 +2274,9 @@
       "slug": "blade-bx-26-unicornsting-e63ece-clean",
       "code": "BX-26",
       "name": "Unicorn Sting",
+      "aliases": [
+        "BLADE-BX-26-UNICORNSTING-E63ECE"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-26-unicornsting-e63ece-clean.glb",
@@ -2320,6 +2341,9 @@
       "slug": "blade-bx-31-01-tyrannobeat-b63773-clean",
       "code": "BX-31-01",
       "name": "Tyranno Beat",
+      "aliases": [
+        "BLADE-BX-31-01-TYRANNOBEAT-B63773"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-31-01-tyrannobeat-b63773-clean.glb",
@@ -2432,6 +2456,9 @@
       "slug": "blade-bx-34-cobaltdragoon-8bd253-clean",
       "code": "BX-34",
       "name": "Cobalt Dragoon",
+      "aliases": [
+        "BLADE-BX-34-COBALTDRAGOON-8BD253"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-34-cobaltdragoon-8bd253-clean.glb",
@@ -2448,6 +2475,9 @@
       "slug": "blade-bx-35-01-blackshell-c05389-clean",
       "code": "BX-35-01",
       "name": "Black Shell",
+      "aliases": [
+        "BLADE-BX-35-01-BLACKSHELL-C05389"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-bx-35-01-blackshell-c05389-clean.glb",
@@ -3339,6 +3369,22 @@
       "images": 0,
       "glb_bytes": 2746240,
       "glb_sha256": "d254abfb7db0b0747a1990fabe2d78b6d1355e979385e61f217bde2270d89ab8"
+    },
+    {
+      "slug": "blade-bxc-12-warriorsaber-9051ac-clean",
+      "code": "BXC-12",
+      "name": "Warrior Saber",
+      "category": "blade-clean",
+      "generator": "layered-vector-cad-v4",
+      "glb": "models/blades-clean/blade-bxc-12-warriorsaber-9051ac-clean.glb",
+      "usdz": "models/blades-clean/blade-bxc-12-warriorsaber-9051ac-clean.usdz",
+      "usdz_bytes": 5902833,
+      "usdz_sha256": "13ef2e19a3848d985beb98973b1da86c8680530c93942c9eb028e61813bc5903",
+      "triangles": 124714,
+      "materials": 17,
+      "images": 0,
+      "glb_bytes": 3051812,
+      "glb_sha256": "7415effce83ec7e103d276c36beece42c4ce886488d080a3d21fa2037848c73b"
     },
     {
       "slug": "blade-bxc-13-dranarcs-d721eb-clean",
@@ -5168,6 +5214,9 @@
       "slug": "blade-cx-02-cx-02-wizardarcr-8e35cc-clean",
       "code": "CX-02",
       "name": "Wizard Arc R",
+      "aliases": [
+        "BLADE-CX-02-CX-02-WIZARDARCR-8E35CC"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-cx-02-cx-02-wizardarcr-8e35cc-clean.glb",
@@ -5184,6 +5233,9 @@
       "slug": "blade-cx-03-cx-03-perseusdarkb-5972a7-clean",
       "code": "CX-03",
       "name": "Perseus Dark B",
+      "aliases": [
+        "BLADE-CX-03-CX-03-PERSEUSDARKB-5972A7"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-cx-03-cx-03-perseusdarkb-5972a7-clean.glb",
@@ -5232,6 +5284,9 @@
       "slug": "blade-cx-05-01-cx-05-01-hellsreapert-345644-clean",
       "code": "CX-05-01",
       "name": "Hells Reaper T",
+      "aliases": [
+        "BLADE-CX-05-01-CX-05-01-HELLSREAPERT-345644"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-cx-05-01-cx-05-01-hellsreapert-345644-clean.glb",
@@ -5328,6 +5383,9 @@
       "slug": "blade-cx-06-01-cx-06-01-foxbrushj-da131b-clean",
       "code": "CX-06-01",
       "name": "Fox Brush J",
+      "aliases": [
+        "BLADE-CX-06-01-CX-06-01-FOXBRUSHJ-DA131B"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-cx-06-01-cx-06-01-foxbrushj-da131b-clean.glb",
@@ -5392,6 +5450,9 @@
       "slug": "blade-cx-08-01-cx-08-01-cerberusflamew-c9be76-clean",
       "code": "CX-08-01",
       "name": "Cerberus Flame W",
+      "aliases": [
+        "BLADE-CX-08-01-CX-08-01-CERBERUSFLAMEW-C9BE76"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-cx-08-01-cx-08-01-cerberusflamew-c9be76-clean.glb",
@@ -5531,6 +5592,22 @@
       "images": 0,
       "glb_bytes": 3595760,
       "glb_sha256": "d7acac5b8ed4441d2d5fb9a6e70d5e5da964007a6dbf370efa71b3d4147f0b1c"
+    },
+    {
+      "slug": "blade-cx-11-01r-emperormighth-clean",
+      "code": "CX-11-01R",
+      "name": "Emperor Might H",
+      "category": "blade-clean",
+      "generator": "layered-vector-cad-v4",
+      "glb": "models/blades-clean/blade-cx-11-01r-emperormighth-clean.glb",
+      "usdz": "models/blades-clean/blade-cx-11-01r-emperormighth-clean.usdz",
+      "usdz_bytes": 6323908,
+      "usdz_sha256": "bf815175fcbc35a9360de35e6aae36adbf962ab30c2e42de5c43860b185452f7",
+      "triangles": 132713,
+      "materials": 16,
+      "images": 0,
+      "glb_bytes": 3354080,
+      "glb_sha256": "c0efc0ef857c2fb3a86ca50bc58ddaa08d799be7f301d00104fd294ffde57741"
     },
     {
       "slug": "blade-cx-11-02-cx-11-02-golemrock-metallic-coat-12058a-clean",
@@ -5904,6 +5981,9 @@
       "slug": "blade-ux-04-01-ux-04-01-dranbuster-special-ver-0e682b-clean",
       "code": "UX-04-01",
       "name": "Dran Buster Special Ver.",
+      "aliases": [
+        "BLADE-UX-04-01-UX-04-01-DRANBUSTER-SPECIAL-VER-0E682B"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-04-01-ux-04-01-dranbuster-special-ver-0e682b-clean.glb",
@@ -5936,6 +6016,9 @@
       "slug": "blade-ux-05-01-ux-05-01-shinobishadow-56adb7-clean",
       "code": "UX-05-01",
       "name": "Shinobi Shadow",
+      "aliases": [
+        "BLADE-UX-05-01-UX-05-01-SHINOBISHADOW-56ADB7"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-05-01-ux-05-01-shinobishadow-56adb7-clean.glb",
@@ -5984,6 +6067,9 @@
       "slug": "blade-ux-06-ux-06-leoncrest-c7a8a1-clean",
       "code": "UX-06",
       "name": "Leon Crest",
+      "aliases": [
+        "BLADE-UX-06-UX-06-LEONCREST-C7A8A1"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-06-ux-06-leoncrest-c7a8a1-clean.glb",
@@ -6048,6 +6134,9 @@
       "slug": "blade-ux-08-ux-08-silverwolf-b0ebee-clean",
       "code": "UX-08",
       "name": "Silver Wolf",
+      "aliases": [
+        "BLADE-UX-08-UX-08-SILVERWOLF-B0EBEE"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-08-ux-08-silverwolf-b0ebee-clean.glb",
@@ -6064,6 +6153,9 @@
       "slug": "blade-ux-09-ux-09-warriorsaber-feeb58-clean",
       "code": "UX-09",
       "name": "Warrior Saber",
+      "aliases": [
+        "BLADE-UX-09-UX-09-WARRIORSABER-FEEB58"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-09-ux-09-warriorsaber-feeb58-clean.glb",
@@ -6080,6 +6172,9 @@
       "slug": "blade-ux-10-01-ux-10-01-knightmail-08fb19-clean",
       "code": "UX-10-01",
       "name": "Knight Mail",
+      "aliases": [
+        "BLADE-UX-10-01-UX-10-01-KNIGHTMAIL-08FB19"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-10-01-ux-10-01-knightmail-08fb19-clean.glb",
@@ -6144,6 +6239,9 @@
       "slug": "blade-ux-11-ux-11-impactdrake-b49c0c-clean",
       "code": "UX-11",
       "name": "Impact Drake",
+      "aliases": [
+        "BLADE-UX-11-UX-11-IMPACTDRAKE-B49C0C"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-11-ux-11-impactdrake-b49c0c-clean.glb",
@@ -6160,6 +6258,9 @@
       "slug": "blade-ux-12-01-ux-12-01-ghostcircle-215a32-clean",
       "code": "UX-12-01",
       "name": "Ghost Circle",
+      "aliases": [
+        "BLADE-UX-12-01-UX-12-01-GHOSTCIRCLE-215A32"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/blade-ux-12-01-ux-12-01-ghostcircle-215a32-clean.glb",
@@ -6512,6 +6613,9 @@
       "slug": "bx01-dran-sword-clean",
       "code": "BX-01",
       "name": "Dran Sword",
+      "aliases": [
+        "BX01-DRAN-SWORD"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/bx01-dran-sword-clean.glb",
@@ -6528,6 +6632,9 @@
       "slug": "bx02-hells-scythe-clean",
       "code": "BX-02",
       "name": "Hells Scythe",
+      "aliases": [
+        "BX02-HELLS-SCYTHE"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/bx02-hells-scythe-clean.glb",
@@ -6544,6 +6651,9 @@
       "slug": "bx03-wizard-arrow-clean",
       "code": "BX-03",
       "name": "Wizard Arrow",
+      "aliases": [
+        "BX03-WIZARD-ARROW"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/bx03-wizard-arrow-clean.glb",
@@ -6560,6 +6670,9 @@
       "slug": "cx01-dran-brave-clean",
       "code": "CX-01",
       "name": "Dran Brave S",
+      "aliases": [
+        "CX01-DRAN-BRAVE"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/cx01-dran-brave-clean.glb",
@@ -6576,6 +6689,9 @@
       "slug": "ux01-dran-buster-clean",
       "code": "UX-01",
       "name": "Dran Buster",
+      "aliases": [
+        "UX01-DRAN-BUSTER"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/ux01-dran-buster-clean.glb",
@@ -6592,6 +6708,9 @@
       "slug": "ux02-hells-hammer-clean",
       "code": "UX-02",
       "name": "Hells Hammer",
+      "aliases": [
+        "UX02-HELLS-HAMMER"
+      ],
       "category": "blade-clean",
       "generator": "layered-vector-cad-v4",
       "glb": "models/blades-clean/ux02-hells-hammer-clean.glb",
