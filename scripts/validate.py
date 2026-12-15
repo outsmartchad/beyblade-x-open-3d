@@ -9,6 +9,8 @@ Checks every asset listed in manifest.json (or under models/) for:
   - Matching USDZ pair exists and passes zip integrity (plus `usdchecker --arkit` on macOS)
 """
 
+from build_manifest import build
+
 import argparse
 import json
 import shutil
@@ -37,6 +39,10 @@ def inspect_glb(path: Path) -> dict:
         raise ValueError(f"{path}: first chunk is not JSON")
     gltf = json.loads(data[20 : 20 + json_len].decode("utf-8"))
 
+    if not gltf.get("meshes") or not gltf.get("buffers"):
+        raise ValueError(f"{path}: empty model")
+    if gltf.get("images") or gltf.get("textures"):
+        raise ValueError(f"{path}: public models must not use images or textures")
     for buf in gltf.get("buffers", []):
         if "uri" in buf:
             raise ValueError(f"{path}: external buffer URI not allowed")
@@ -87,8 +93,10 @@ def inspect_usdz(path: Path, run_arkit: bool) -> dict:
         raise ValueError(f"{path}: size={size} > {MAX_BYTES}")
     with zipfile.ZipFile(path, "r") as zf:
         names = zf.namelist()
-        if not any(n.endswith((".usd", ".usdc", ".usda")) for n in names):
-            raise ValueError(f"{path}: no USD layer in archive")
+        if zf.testzip() is not None:
+            raise ValueError(f"{path}: corrupt ZIP entry")
+        if len(names) != 1 or not names[0].endswith((".usd", ".usdc", ".usda")):
+            raise ValueError(f"{path}: expected exactly one USD layer")
         img_entries = [n for n in names if n.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))]
     if run_arkit:
         r = subprocess.run(["usdchecker", "--arkit", str(path)], capture_output=True, text=True)
@@ -109,6 +117,15 @@ def main():
     if not glbs:
         print("No GLB files found under models/", file=sys.stderr)
         sys.exit(1)
+
+    manifest = json.loads((root / "manifest.json").read_text())
+    if build(root) != manifest:
+        sys.exit("Asset names, sizes, hashes or metadata differ from manifest.json")
+    listed = {entry[fmt] for entry in manifest["assets"] for fmt in ("glb", "usdz")}
+    found = {p.relative_to(root).as_posix() for p in (root / "models").rglob("*")
+             if p.is_file() and p.name != ".DS_Store"}
+    if found != listed:
+        sys.exit(f"Unlisted or missing model files: {sorted(found ^ listed)}")
 
     has_usdchecker = (not args.skip_arkit) and (shutil.which("usdchecker") is not None)
     failures = 0

@@ -226,7 +226,9 @@
       const usdzUrl = "../" + it.usdz;
       viewer.src = glbUrl;
       viewer.iosSrc = usdzUrl;
-      hudName.textContent = it.code + " · " + it.category;
+      hudName.textContent = it.code + " · " + it.name;
+      viewer.alt = hudName.textContent;
+      history.replaceState(null, "", "#" + it.slug);
       hudMeta.textContent = `${it.triangles.toLocaleString()} tris · ${(it.glb_bytes / 1024).toFixed(0)} KB GLB · ${(it.usdz_bytes / 1024).toFixed(0)} KB USDZ · ${it.generator}`;
       dlGlb.href = glbUrl;
       dlUsdz.href = usdzUrl;
@@ -237,14 +239,20 @@
       const q = searchEl.value.trim().toLowerCase();
       const filtered = items.filter((it) => {
         if (activeCat !== "all" && it.category !== activeCat) return false;
-        if (q && !(it.code.toLowerCase().includes(q) || it.slug.toLowerCase().includes(q))) return false;
+        if (q && !([it.code, it.name, it.slug].some((value) => value.toLowerCase().includes(q)))) return false;
         return true;
       });
       listEl.innerHTML = "";
       for (const it of filtered) {
         const btn = document.createElement("button");
         btn.className = "item" + (it.slug === activeSlug ? " active" : "");
-        btn.innerHTML = `<span>${it.code}</span><span class="badge">${it.category}</span>`;
+        const name = document.createElement("span");
+        name.textContent = it.code + " · " + it.name;
+        const badge = document.createElement("span");
+        badge.className = "badge";
+        badge.textContent = it.category;
+        btn.title = it.slug;
+        btn.append(name, badge);
         btn.onclick = () => selectItem(it);
         listEl.appendChild(btn);
       }
@@ -265,7 +273,7 @@
       .then((m) => {
         items = m.assets || [];
         renderList();
-        if (items.length) selectItem(items[0]);
+        if (items.length) selectItem(items.find((item) => item.slug === location.hash.slice(1)) || items[0]);
       })
       .catch((err) => {
         hudName.textContent = "Serve via HTTP to browse 3D assets";

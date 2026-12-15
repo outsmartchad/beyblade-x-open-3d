@@ -1,110 +1,66 @@
 # Beyblade X Open 3D
 
-Clean-room parametric CAD and zero-photo-shoot multi-layer Vector-CAD 3D geometry for **Beyblade X** parts — exporting paired **glTF 2.0 (`.glb`)** and **Apple ARKit-validated `.usdz`** models in real physical millimeter scale (`Y-up`, meters).
+**412 freely downloadable parts, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
 
-Built to power the 3D encyclopedia in **[321GoShoot](https://321goshoot.app/)** (35,000+ players across iOS & Android) and open-sourced for hardware hackers, stadium physicists, mobile devs, and Beyblade X community tools.
+[321GoShoot](https://321goshoot.app/) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS)
 
----
+| Folder | Models | Contents |
+| --- | ---: | --- |
+| [Blades](models/blades-clean) | 318 | Layered chassis, machined faces, raised inserts and neutral centers |
+| [Ratchets](models/ratchets) | 38 | Molded shoulders, fasteners and four single-lobe profiles with planar cheeks |
+| [Bits](models/bits) | 56 | Shafts, pinions, flanges and contact profiles |
 
-## What's Inside (123 Clean-Room 3D Parts = 246 `.glb` + `.usdz` Files)
+All 824 files are self-contained. Geometry is in meters with Y up. Dimensions and finishes are approximate reconstructions for visualization. The collection excludes catalog photographs, printed artwork and separately reconstructed photo editions.
 
-| Layer | Coverage | Method | License |
-|---|---|---|---|
-| **`models/ratchets/`** | **38 Ratchets** (`0-60` through `M-85`) | Parametric Blender CAD (`generators/tier1_parametric.py`) | CC-BY-4.0 |
-| **`models/bits/`** | **56 Bits** (`A` through `Z`, incl. `DB`, `E`, `H`, `MN`, `Q`, `GU`, `GR`, `OP`, `TR`) | Parametric Blender CAD (`generators/tier1_parametric.py`) | CC-BY-4.0 |
-| **`models/blades-clean/`** | **29 Iconic Blade Chassis** (`BX-01`..`BX-35`, `UX-01`..`UX-12`, `CX-01`..`CX-08`) | Multi-Layer Vector-CAD (`generators/tier2_vector_cad_blade.py`, neutral-emblem clean-room) | CC-BY-4.0 |
-| **`generators/`** | Parametric CAD Ratchet/Bit builder + Automated Multi-Layer Vector-CAD Blade builder | Python + Blender `bmesh` + SciPy | MIT |
-| **`pipeline/`** | Optional NVIDIA DGX Spark (GB10) TRELLIS.2 INT8 + Blender hybrid CAD scripts | Python + ComfyUI + Docker | MIT |
-| **`viewer/`** | Standalone interactive 3D part browser + iOS AR Quick Look | `<model-viewer>` + `manifest.json` | MIT |
-| **`scripts/validate.py`** | glTF 2.0 + Apple ARKit `usdchecker` + clean-room (`0` images) hygiene validator | Python 3 (stdlib only) | MIT |
+## Download a pair
 
-> **Clean-Room IP Policy**
-> All 123 models (246 `.glb` + `.usdz` files) in `models/` are strictly clean-room geometry: procedural CAD Ratchets/Bits and untextured neutral-emblem Blade chassis (`0` embedded images, verified automatically by `scripts/validate.py`). Zero third-party artwork, Gear Chip illustrations, trademarks, or catalog photos are distributed here.
+Find the part in [manifest.json](manifest.json) using its unique `slug`. Some product codes refer to multiple releases or variants. Each record includes a display name, category, triangle count, relative paths, sizes and SHA-256 checksums.
 
----
+For example, [1-60 GLB](models/ratchets/ratchet-1-60.glb) and [1-60 USDZ](models/ratchets/ratchet-1-60.usdz) share the same geometry. GLB works with web viewers and Blender. USDZ supports Apple Quick Look.
 
-## Architecture: Zero-Photo-Shoot Precision CAD Pipeline
+## Browse and validate a checkout
 
-Single-view voxel AI generators (e.g., 32³ latent diffusion) tend to turn precision die-cast metal tops into lumpy, organic blobs. Instead, this repo uses **hard-surface multi-part CAD** throughout:
+From the repository root, serve the viewer locally and open [the part list](http://localhost:8080/viewer/).
 
-```text
-  Tier 1 — Parametric CAD Ratchets & Bits (3.2s total for all 94 models)
-  ┌─────────────────────────────────────────────────────────────────────┐
-  │  • 38 Ratchets: 0..9 beveled lobes, 50..85 height, POM collar,      │
-  │    recessed stainless steel fasteners (3,872 tris · 109 KB GLB)     │
-  │  • 56 Bits: 10/12/16-tooth involute Xtreme Dash pinion gear +       │
-  │    24 distinct tip profiles (1,704–3,944 tris · 54–103 KB GLB)      │
-  │  • 94/94 Apple `usdchecker --arkit` PASS                            │
-  └─────────────────────────────────────────────────────────────────────┘
-
-  Tier 2 — Automated Multi-Layer Vector-CAD Blades (~5s per blade)
-  ┌─────────────────────────────────────────────────────────────────────┐
-  │  Single top-down PNG -> 4x Lanczos supersample ->                   │
-  │    • Automatic rotational symmetry detection (2/3/4/5/6-fold vs 1)  │
-  │    • Ramer-Douglas-Peucker machined facet contour simplification    │
-  │    • Blade-specific inward cast-metal bridges (down to 11.2 mm)     │
-  │    • Connected-component translucent resin armor panel tracing      │
-  │    • Engineered underside: bayonet lock walls + 3 real Y-drive      │
-  │      tri-wing stainless steel screws (+ CX Assist Blade ring)       │
-  │    • ~57k–61k tris · ~1.7 MB GLB · 100% ARKit `usdchecker` PASS     │
-  └─────────────────────────────────────────────────────────────────────┘
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-The repository also retains our NVIDIA DGX Spark (GB10, 128 GB unified memory) TRELLIS.2 INT8 batch runner under `pipeline/spark_trellis_batch.py` and hybrid CAD post-processor under `pipeline/postprocess_blade.py` for experimental multi-view neural reconstruction workflows.
+Run the checks with Python 3.10 or newer. The validator compares every pair with the manifest, rejects unlisted models and embedded images, checks mesh budgets, tests ZIP integrity and runs `usdchecker --arkit` when available.
 
----
-
-## Quick Start
-
-### 1. Browse All 100 Clean-Room 3D Parts Locally
-
-```bash
-python3 -m http.server 8080
-# Open http://localhost:8080/viewer/
-```
-
-### 2. Validate All 100 GLB + USDZ Pairs (glTF 2.0 + Clean-Room + ARKit)
-
-```bash
+```sh
 python3 scripts/validate.py
-# Validated 100 GLB+USDZ pairs (634,494 total tris) | usdchecker=ON | failures=0
 ```
 
-### 3. Regenerate All 94 Parametric Ratchets & Bits from Scratch
+When contributing a model, add its label to [the catalog index](scripts/catalog-index.json), run `python3 scripts/build_manifest.py` and validate the result. Existing slugs are stable identifiers.
 
-Requires Blender 4.2+ / 5.x:
+## Rebuild the ratchets and bits
 
-```bash
-blender -b --factory-startup -P generators/tier1_parametric.py -- \
-  --out ./out_tier1 --mode all
+The [detailed generator](generators/detail/generate.py) uses Blender's embedded Python and the shared CAD primitives. Tested with Blender 5.2. Choose a new output directory. Omit both `--code` arguments to generate all 94 parts.
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 \
+  -P generators/detail/generate.py -- --out ./out/parts --code 1-60 --code DB
 ```
 
-### 4. Generate a Clean-Room Vector-CAD Blade from Any Top-Down PNG
+The [single-lobe profile](generators/detail/single.py) defines the short tip flat and the two planar faces for 1-50, 1-60, 1-70 and 1-80. The original [parametric generator](generators/tier1_parametric.py) remains available for lighter meshes.
 
-Requires Blender 4.2+ / 5.x and Python `numpy`, `Pillow`, `scipy`:
+## Make a neutral blade
 
-```bash
-blender -b --factory-startup --python-exit-code 1 \
+The [vector CAD generator](generators/tier2_vector_cad_blade.py) creates a starting mesh from a top view you have permission to use. Its image preprocessing needs NumPy, Pillow and SciPy. The finished catalog includes additional hand-tuned profiles and surface details.
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 \
   -P generators/tier2_vector_cad_blade.py -- \
-  --ref-png ./my-blade-top.png \
-  --slug my-blade --series BX \
-  --out-dir ./out_prod --clean-dir ./out_clean --qa-png ./qa.png
+  --ref-png ./my-blade-top.png --slug my-blade --series BX \
+  --out-dir ./out/display --clean-dir ./out/clean --qa-png ./out/qa.png
 ```
 
----
+The [neutral exporter](generators/neutral_export.py) removes artwork, UV layers and vertex colors from compatible display meshes before export. Review each output for any remaining recognizable marks before sharing. The [experimental reconstruction pipeline](pipeline) is optional.
 
-## Related Open-Source Beyblade X Projects
+## License and credit
 
-- **[321GoShoot](https://321goshoot.app/)** — Beyblade X companion app (35,000+ players, iOS & Android)
-- **[beyblade-x-open-dataset](https://github.com/outsmartchad/beyblade-x-open-dataset)** — Structured open Beyblade X parts dataset (`BX / UX / CX`)
-- **[beypass-ble-sdk](https://github.com/outsmartchad/beypass-ble-sdk)** — Swift & Kotlin SDK for Beybattle Pass BLE launcher telemetry
-- **[open-beybattle-pass](https://github.com/outsmartchad/open-beybattle-pass)** — Rust reverse-engineering toolkit for the Beybattle Pass BLE protocol
+- [MIT](LICENSE) covers the code, generators and viewer.
+- [CC BY 4.0](LICENSE-ASSETS) covers the geometry. Credit **outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative)**, link to [the license](https://creativecommons.org/licenses/by/4.0/) and describe your changes.
 
----
-
-## License
-
-- **Code, CAD generators, pipeline scripts, and viewer**: [MIT License](./LICENSE)
-- **Clean-room 3D geometry under `models/`**: [CC-BY-4.0](./LICENSE-ASSETS)
-
-*Beyblade and Beyblade X are trademarks of TAKARA TOMY / Hasbro. Independent open-source engineering project.*
+Beyblade and Beyblade X are trademarks of TAKARA TOMY / Hasbro. This independent community project has no affiliation with either company.

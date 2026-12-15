@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate manifest.json for outsmartchad/beyblade-x-open-3d from models/."""
 
+import argparse
 import hashlib
 import json
 import struct
@@ -30,43 +31,45 @@ def glb_stats(path: Path) -> dict:
     }
 
 
-def main():
+def build(root: Path) -> dict:
+    labels = json.loads((ROOT / "scripts/catalog-index.json").read_text())
     assets = []
     specs = [
-        ("ratchets", "ratchet", "tier1-parametric-cad"),
-        ("bits", "bit", "tier1-parametric-cad"),
-        ("blades-clean", "blade-clean", "dgx-spark-trellis2-hybrid-cad"),
+        ("ratchets", "ratchet", "parametric-cad-v4"),
+        ("bits", "bit", "parametric-cad-v4"),
+        ("blades-clean", "blade-clean", "layered-vector-cad-v4"),
     ]
     for folder, category, generator in specs:
-        d = ROOT / "models" / folder
-        if not d.exists():
-            continue
+        d = root / "models" / folder
+        if not d.is_dir():
+            raise ValueError(f"Missing category {folder}")
         for glb in sorted(d.glob("*.glb")):
             usdz = glb.with_suffix(".usdz")
-            if not usdz.exists():
-                continue
+            if not usdz.is_file():
+                raise ValueError(f"Missing USDZ for {glb.name}")
             slug = glb.stem
-            if category == "ratchet":
-                code = slug.removeprefix("ratchet-").upper()
-            elif category == "bit":
-                code = slug.removeprefix("bit-").upper()
-            else:
-                code = slug.removesuffix("-clean").upper()
+            label = labels.pop(slug)
             st = glb_stats(glb)
             usdz_bytes = usdz.read_bytes()
             assets.append({
                 "slug": slug,
-                "code": code,
+                "code": label["code"],
+                "name": label["name"],
                 "category": category,
                 "generator": generator,
-                "glb": str(glb.relative_to(ROOT)),
-                "usdz": str(usdz.relative_to(ROOT)),
+                "glb": glb.relative_to(root).as_posix(),
+                "usdz": usdz.relative_to(root).as_posix(),
                 "usdz_bytes": len(usdz_bytes),
                 "usdz_sha256": hashlib.sha256(usdz_bytes).hexdigest(),
                 **st,
             })
 
-    manifest = {
+    if labels:
+        raise ValueError(f"Missing geometry for {sorted(labels)}")
+    expected = {root / a["usdz"] for a in assets}
+    if expected != set((root / "models").rglob("*.usdz")):
+        raise ValueError("Unpaired USDZ files")
+    return {
         "schemaVersion": 1,
         "license": {"code": "MIT", "assets": "CC-BY-4.0"},
         "cleanRoom": True,
@@ -78,7 +81,14 @@ def main():
         },
         "assets": assets,
     }
-    out = ROOT / "manifest.json"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=ROOT)
+    args = parser.parse_args()
+    manifest = build(args.root)
+    out = args.root / "manifest.json"
     out.write_text(json.dumps(manifest, indent=2) + "\n")
     print(json.dumps(manifest["counts"], indent=2))
 
