@@ -211,3 +211,35 @@ test("Deterministic results, controlled spin-down and invalid input rejection", 
   assert.throws(() => w.step(-1));
   assert.throws(() => new World(courts.standard, { hitBounce: 1.5 }));
 });
+
+test("Viewer and MCP launch presets run on all nine layouts and exits remain possible", async () => {
+  const { defaultAim, launchOptions } = await import("./launch.mjs");
+  const rod = build(choices.rod).shape,
+    sword = build(choices.sword).shape;
+  for (const [layout, court] of Object.entries(courts)) {
+    const solo = new World(court);
+    const first = solo.launch(
+      rod,
+      launchOptions(4800, 3, false, defaultAim(layout)),
+    );
+    solo.step(4 / STEP);
+    assert.equal(first.state, "spinning", layout);
+    assert(first.events.landings > 0 && Math.abs(rpm(first)) > 100);
+    if (layout === "standard") assert(first.events.rails > 0);
+    for (const aim of ["inside", "bank", "drop"]) {
+      const pair = new World(court);
+      const one = pair.launch(rod, launchOptions(4800, 3, false, aim));
+      const two = pair.launch(sword, launchOptions(4800, 3, true, aim));
+      const initial = energy(one) + energy(two);
+      for (let i = 0; i < 2 / STEP; i++) {
+        pair.step();
+        assert(energy(one) + energy(two) <= initial * 1.01);
+      }
+      assert.equal(one.events.hits, two.events.hits);
+      if (aim === "bank" && layout === "standard") assert(one.events.hits > 0);
+      if (aim === "bank" && layout === "double")
+        assert.equal(one.state, "over");
+    }
+  }
+  assert.throws(() => launchOptions(5000, 3, false, "unknown"), /Choose/);
+});

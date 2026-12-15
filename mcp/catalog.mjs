@@ -14,8 +14,8 @@ import mounting from "../studio/parts.json" with { type: "json" };
 import releases from "../studio/stock.json" with { type: "json" };
 
 export const revisions = {
-  huggingFace: "86d18711018e032c975110d4417fd1abcfc9c31d",
-  github: "ab85d05d458b4aa18b220e80f2cfcdcaf7d720d5",
+  huggingFace: "99a72e40e11b63a0ed9664aec0c5d23fa239605b",
+  github: "a663c282e154d5014b3c145cbcabcc6270a3cea8",
 };
 export const credit = {
   author: "outsmartchad/beyblade-x-open-3d (321GoShoot Open 3D Initiative)",
@@ -36,6 +36,9 @@ const roots = [
     revisions.github +
     "/",
 ];
+export function sourceLinks(path) {
+  return { url: roots[0] + path + "?download=true", mirror: roots[1] + path };
+}
 const folders = {
   "blade-clean": "blades-clean",
   ratchet: "ratchets",
@@ -88,8 +91,7 @@ for (const part of manifest.assets) {
     files[fmt] = {
       bytes,
       sha256,
-      url: roots[0] + path + "?download=true",
-      mirror: roots[1] + path,
+      ...sourceLinks(path),
     };
   }
   const summary = {
@@ -245,7 +247,12 @@ async function directory() {
 
 export async function receiveVerified(slug, format, signal, fetchFile = fetch) {
   if (!["glb", "usdz"].includes(format)) throw new Error("Choose glb or usdz.");
-  const file = details(slug).files[format];
+  return receiveFile(details(slug).files[format], signal, fetchFile);
+}
+
+export async function receiveFile(file, signal, fetchFile = fetch) {
+  if (!file.url.startsWith(roots[0]) || !file.mirror.startsWith(roots[1]))
+    throw new Error("Unrecognized catalog source.");
   for (const url of [file.url, file.mirror]) {
     signal?.throwIfAborted();
     try {
@@ -260,7 +267,10 @@ export async function receiveVerified(slug, format, signal, fetchFile = fetch) {
 }
 
 export async function saveVerified(slug, format, file, load, signal) {
-  if (!/^[a-z0-9_-]{1,234}$/.test(slug) || !["glb", "usdz"].includes(format))
+  if (
+    !/^[a-z0-9_-]{1,234}$/.test(slug) ||
+    !["glb", "usdz", "json"].includes(format)
+  )
     throw new Error("Invalid model filename.");
   const dir = await directory();
   const path = join(dir, slug + "." + format);

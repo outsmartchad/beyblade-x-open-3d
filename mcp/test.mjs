@@ -158,10 +158,103 @@ test(
     assert.deepEqual(tools.tools.map((tool) => tool.name).sort(), [
       "build_combo",
       "download_combo",
+      "download_equipment",
       "download_model",
+      "get_equipment",
       "get_model",
+      "search_equipment",
       "search_models",
+      "simulate_spin",
     ]);
+    const list = async (args) =>
+      (await call("search_equipment", args)).structuredContent;
+    const gear = await list({ limit: 5 });
+    assert.equal(gear.total, 113);
+    assert.equal(gear.nextOffset, 5);
+    assert.equal((await list({ offset: 110 })).equipment.length, 3);
+    assert.equal((await list({ query: "G2951" })).total, 2);
+    assert.equal((await list({ query: "ＢＸ－４６" })).total, 3);
+    assert.equal((await list({ query: "BX46", category: "stadium" })).total, 1);
+    assert.equal((await list({ query: "戰鬥盤" })).total, 17);
+    assert.equal(
+      (await list({ query: "发射器", category: "launcher" })).total,
+      77,
+    );
+    assert.equal(
+      (await list({ query: "ベイバトルパス" })).equipment[0].slug,
+      "bx-09-battle-pass",
+    );
+    assert.equal((await list({ query: "??" })).total, 0);
+    const stadium = "bx-10-xtreme";
+    const court = (await call("get_equipment", { slug: stadium }))
+      .structuredContent;
+    assert.equal(court.layout, "standard");
+    assert(
+      court.files.court.url.includes("/courts/standard.json?download=true"),
+    );
+    assert.equal(court.credit.license, "CC BY 4.0");
+    const spin = (await call("simulate_spin", {})).structuredContent;
+    assert.equal(spin.stadium, stadium);
+    assert.equal(spin.stepHz, 960);
+    assert(spin.events.rails > 0);
+    assert.equal(spin.aim, "bank");
+    const raised = (await call("simulate_spin", { stadium: "bx-37-double" }))
+      .structuredContent;
+    assert.equal(raised.aim, "inside");
+    assert.equal(raised.state, "spinning");
+    const pocket = (
+      await call("simulate_spin", { stadium: "bx-37-double", aim: "bank" })
+    ).structuredContent;
+    assert.equal(pocket.state, "over");
+    assert(pocket.samples.at(-1).seconds < 1);
+    const duel = (
+      await call("simulate_spin", {
+        second: {
+          blade: "blade-bx-01-01-dransword-edb8d4-clean",
+          ratchet: "3-60",
+          bit: "F",
+        },
+      })
+    ).structuredContent;
+    assert(duel.events.hits > 0);
+    assert.equal(duel.events.hits, duel.second.events.hits);
+    assert.equal(duel.launch.vz, -duel.second.launch.vz);
+    assert(spin.events.landings > 0 && spin.samples.length > 1);
+    assert.deepEqual((await call("simulate_spin", {})).structuredContent, spin);
+    for (const { slug, layout } of (
+      await list({ category: "stadium", limit: 50 })
+    ).equipment) {
+      const run = await call("simulate_spin", {
+        stadium: slug,
+        combo: { stock: "CX-13" },
+        seconds: 2,
+        tilt: 5,
+        launchRpm: 6200,
+      });
+      assert(!run.isError, run.content[0].text);
+      assert.equal(run.structuredContent.layout, layout);
+      for (const row of run.structuredContent.samples)
+        assert([...row.tipMm, row.rpm].every(Number.isFinite));
+    }
+    for (const [tool, params] of [
+      ["simulate_spin", { stadium: "bx-09-battle-pass" }],
+      ["simulate_spin", { seconds: 16 }],
+      ["simulate_spin", { seconds: 0 }],
+      ["simulate_spin", { combo: { bad: 42 } }],
+      ["simulate_spin", { combo: { bit: "B" } }],
+      ["simulate_spin", { launchRpm: 99999 }],
+      ["get_equipment", { slug: "unknown" }],
+      ["download_equipment", { slug: "bx-09-battle-pass", format: "court" }],
+      ["download_equipment", { slug: "../file", format: "glb" }],
+      ["download_equipment", { slug: stadium, format: "json" }],
+      ["download_model", { slug: glb, format: "court" }],
+      ["download_model", { slug: glb, format: "json" }],
+    ])
+      assert.equal(
+        (await call(tool, params)).isError,
+        true,
+        JSON.stringify(params),
+      );
     const response = await call("search_models", {
       query: "1-60",
       category: "ratchet",
@@ -328,6 +421,37 @@ test(
         JSON.stringify(args),
       );
     if (process.env.GOSHOOT_TEST_LIVE !== "1") return;
+    for (const [slug, format] of [
+      [stadium, "court"],
+      ["bx-32-wide", "glb"],
+      ["bx-09-battle-pass", "usdz"],
+    ]) {
+      const file = await call("download_equipment", { slug, format });
+      assert(!file.isError, file.content[0].text);
+      const target = file.structuredContent;
+      assert.equal(
+        target.path,
+        join(dir, slug + (format === "court" ? "-court.json" : "." + format)),
+      );
+      assert.equal(target.status, "downloaded");
+      const data = await readFile(target.path);
+      assert.equal(
+        createHash("sha256").update(data).digest("hex"),
+        target.sha256,
+      );
+      if (format === "court") assert.equal(JSON.parse(data).layout, "standard");
+      assert.equal(
+        (await call("download_equipment", { slug, format })).structuredContent
+          .status,
+        "already_verified",
+      );
+      await writeFile(target.path, "untouched");
+      assert.equal(
+        (await call("download_equipment", { slug, format })).isError,
+        true,
+      );
+      assert.equal(await readFile(target.path, "utf8"), "untouched");
+    }
     const saved = await call("download_combo", wizard);
     assert(!saved.isError, saved.content[0].text);
     const assembled = saved.structuredContent;
@@ -429,7 +553,7 @@ test("local assets assemble into two to six independent layers and reject damage
     if (input === wizard)
       assert.equal(
         out.sha256,
-        "fd12af8497760d2406045c9e119044fe77178274f7cd0b9f977b8023abf94f58",
+        "1d9996ff3e6a21520a4cd33ee32947e1bb5524ea32ecade6e6f4159c8bfa84e4",
       );
     assert.equal(json.asset.extras.license, out.credit.url);
     assert.equal(json.images, undefined);
@@ -469,4 +593,68 @@ test("local assets assemble into two to six independent layers and reject damage
     name: "AbortError",
   });
   assert.deepEqual(await readdir(dir), before);
+});
+
+test("all equipment assets match the index, fallback verifies and corrupt files never publish", async (t) => {
+  const { build } = await import("esbuild");
+  const dir = await folder(t);
+  const bundled = join(dir, "gear.mjs");
+  await build({
+    entryPoints: [fileURLToPath(new URL("equipment.mjs", import.meta.url))],
+    bundle: true,
+    write: true,
+    outfile: bundled,
+    format: "esm",
+    platform: "node",
+    target: "node20.11",
+  });
+  const { pathToFileURL } = await import("node:url");
+  const { downloadEquipment, getEquipment, searchEquipment } = await import(
+    pathToFileURL(bundled).href
+  );
+  const seen = new Set();
+  const gear = searchEquipment({ limit: 150 }).equipment;
+  assert.equal(gear.length, 113);
+  for (const { slug } of gear) {
+    const { files } = getEquipment(slug);
+    for (const file of Object.values(files)) {
+      const path = new URL(file.url).pathname.match(
+        /\/(equipment\/(?:models|courts)\/[a-z0-9-]+\.(?:json|glb|usdz))$/,
+      )?.[1];
+      assert(path && file.mirror.endsWith("/" + path));
+      const bytes = await readFile(new URL("../" + path, import.meta.url));
+      assert.equal(bytes.length, file.bytes);
+      assert.equal(
+        createHash("sha256").update(bytes).digest("hex"),
+        file.sha256,
+      );
+      seen.add(path);
+    }
+  }
+  assert.equal(seen.size, 235);
+  const stadium = "bx-10-xtreme";
+  const sample = await readFile(
+    new URL("../equipment/courts/standard.json", import.meta.url),
+  );
+  const bad = Buffer.from(sample);
+  bad[10] ^= 1;
+  await assert.rejects(
+    downloadEquipment(
+      stadium,
+      "court",
+      undefined,
+      async () => new Response(bad),
+    ),
+    /verified/,
+  );
+  assert.deepEqual(await readdir(dir), ["gear.mjs"]);
+  const saved = await downloadEquipment(
+    stadium,
+    "court",
+    undefined,
+    async (url) =>
+      new Response(url.startsWith("https://huggingface.co") ? bad : sample),
+  );
+  assert.equal(saved.path, join(dir, "bx-10-xtreme-court.json"));
+  assert.deepEqual(await readFile(saved.path), sample);
 });

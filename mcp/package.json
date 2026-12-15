@@ -1,7 +1,7 @@
 {
   "name": "@outsmartchad/321goshoot-mcp",
-  "version": "1.2.0",
-  "description": "Find parts, share a build and export a verified, assembled 321GoShoot GLB with a local MCP agent.",
+  "version": "1.3.0",
+  "description": "Find and download parts and equipment, assemble combos and simulate top contact in nine stadium layouts.",
   "type": "module",
   "private": true,
   "license": "MIT",

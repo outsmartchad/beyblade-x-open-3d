@@ -15,6 +15,8 @@ The 113 equipment editions are separate from the 783 interchangeable parts. Use 
 
 This snapshot covers the 92 equipment listings in the app catalogue and the equipment found on 86 [Japanese lineup](https://beyblade.takaratomy.co.jp/beyblade-x/lineup/) pages. Eleven other sets in the review contained parts only. The index includes announced products where marked. Regional releases and color variants can be missing. Please [contribute measurements or flag an omission](../CONTRIBUTING.md).
 
+The [Spin Lab source and rebuild guide](viewer/) include the browser controls, six assembled examples, launch conditions and asset checks.
+
 ## A court you can launch into
 
 [BX-10](models/bx-10-xtreme.glb) is the initial example. It is documented at a [Hong Kong venue](https://www.littlestepsasia.com/hong-kong/play/indoor-activities/bbxhk-hong-kong/), in a [Taiwan tournament listing](https://luma.com/rhsrwb4c?locale=zh) and at the [GP Final](https://beyblade.takaratomy.co.jp/gpfinal/en/). These are examples of local use. The library makes no claim about market share or event approval.

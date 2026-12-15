@@ -1,6 +1,6 @@
 # 321GoShoot 3D for MCP
 
-A local Model Context Protocol server for finding 783 open 3D part editions and assembling them into a single GLB. Search and combo calculations work offline. Downloads use a pinned [Hugging Face snapshot](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d/tree/86d18711018e032c975110d4417fd1abcfc9c31d) with a [GitHub mirror](https://github.com/outsmartchad/beyblade-x-open-3d/tree/ab85d05d458b4aa18b220e80f2cfcdcaf7d720d5). No API key or account is needed.
+Find 783 part editions and 113 equipment editions in one local Model Context Protocol server. Assemble a GLB or test a release on a stadium. Search, assembly calculations and spin simulations work offline. Downloads use a pinned [Hugging Face snapshot](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d/tree/99a72e40e11b63a0ed9664aec0c5d23fa239605b) with a [GitHub mirror](https://github.com/outsmartchad/beyblade-x-open-3d/tree/a663c282e154d5014b3c145cbcabcc6270a3cea8). No API key or account is needed.
 
 ## Install
 
@@ -46,6 +46,29 @@ Use a single stock code such as `{"stock":"CX-13"}` or `{"stock":"G2750"}` to as
 For five layers, replace the Over and Metal fields with `"mainBlade":"main-cx-13-b-blitz"`. For a Classic build, replace the entire CX top with a single `blade`. Never combine stock codes with explicit part selections.
 
 Omit `ratchet` for an integrated part, such as `{"blade":"CX-11-01R","bit":"OP"}`. The optional `grams` object accepts any selected layer from 0.1 to 150 grams, for instance `"grams":{"blade":35.2}`. Supplied masses are included in the share URL. [How the estimates work](../studio).
+
+## Explore equipment
+
+> Find the BX-46 stadium, save its GLB and court JSON, then simulate a stock CX-13 for four seconds at 4,800 RPM.
+
+Search with `{"query":"BX-46","category":"stadium"}`. Call `download_equipment` once per requested format. Use the returned slug when calling `simulate_spin`.
+
+```json
+{"stadium":"bx-46-infinity","combo":{"stock":"CX-13"},"seconds":4,"launchRpm":4800,"tilt":3}
+```
+
+Pass a second `build_combo` object as `second` for a mirrored two-top launch. The two bodies share a contact count, so count the first result’s `events.hits` only once.
+
+Read the [contact model and limitations](../equipment). The [Spin Lab](https://321goshoot.app/3d/equipment/) and agent share a fixed-step solver. Positions and contact counts are approximate. The model has no physical calibration.
+
+| Tool | Inputs | Result |
+| --- | --- | --- |
+| `search_equipment` | Optional `query`, `category` (stadium, launcher, pass, grip, case, sticker), `offset`, `limit` | Equipment including all matching set components |
+| `get_equipment` | `slug` | GLB and USDZ links, checksums, references and available court data |
+| `download_equipment` | `slug`, `format` (glb, usdz or court) | Verified model or stadium profile JSON |
+| `simulate_spin` | Optional `stadium`, `combo`, `second` (another build), `aim` (bank, inside or drop), `seconds` (1–15), `launchRpm` (100–18,000), `tilt` (−30 to 30 degrees) | One sample per second and at exit or stop, plus total contact counts |
+
+### Part and combo tools
 
 | Tool | Inputs | Result |
 | --- | --- | --- |

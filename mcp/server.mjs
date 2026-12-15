@@ -4,12 +4,19 @@ import { z } from "zod";
 import { details, download, search } from "./catalog.mjs";
 import { buildCombo, downloadCombo } from "./combo.mjs";
 import { allLayers } from "../studio/assembly.ts";
+import { categories } from "../equipment/catalog/search.mjs";
+import {
+  getEquipment,
+  searchEquipment,
+  downloadEquipment,
+  simulateSpin,
+} from "./equipment.mjs";
 
 const server = new McpServer(
-  { name: "321goshoot-3d", version: "1.2.0" },
+  { name: "321goshoot-3d", version: "1.3.0" },
   {
     instructions:
-      "Find open 321GoShoot geometry with search_models. Multiple variants may share a product code. Use an exact slug when inspecting or downloading. Download only when requested. Include CC BY 4.0 credit when sharing.",
+      "Use search_models for parts and search_equipment for stadiums, launchers and accessories. simulate_spin runs an offline, uncalibrated contact model. Multiple variants may share a product code. Use an exact slug when inspecting or downloading. Download only when requested. Include CC BY 4.0 credit when sharing.",
   },
 );
 
@@ -161,6 +168,91 @@ server.registerTool(
     },
   },
   async (args, { signal }) => result(await downloadCombo(args, signal)),
+);
+
+const gearSlug = slug.describe("Exact slug from search_equipment");
+server.registerTool(
+  "search_equipment",
+  {
+    title: "Find equipment and stadiums",
+    description:
+      "Search free equipment by product code, slug, name, color or keyword. Try BX-10, BX-46, G2951, 戰鬥盤 or Bey Battle Pass. A set can include several items.",
+    inputSchema: {
+      query: z.string().max(160).optional(),
+      category: z.enum(categories).optional(),
+      limit: z.number().int().min(1).max(50).optional(),
+      offset: z.number().int().min(0).max(100000).optional(),
+    },
+    annotations: readOnly,
+  },
+  (args) => result(searchEquipment(args)),
+);
+server.registerTool(
+  "get_equipment",
+  {
+    title: "Inspect equipment and court files",
+    description:
+      "Show approximate size, references, GLB, USDZ, and stadium court JSON links with checksums and reuse credit. No download.",
+    inputSchema: { slug: gearSlug },
+    annotations: readOnly,
+  },
+  ({ slug }) => result(getEquipment(slug)),
+);
+server.registerTool(
+  "download_equipment",
+  {
+    title: "Save a verified equipment model or court",
+    description:
+      "When requested, save a GLB, USDZ or stadium contact profile (format court for JSON). Verifies the digest and never replaces a different file.",
+    inputSchema: { slug: gearSlug, format: z.enum(["glb", "usdz", "court"]) },
+    annotations: {
+      readOnlyHint: false,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
+  },
+  async ({ slug, format }, { signal }) =>
+    result(await downloadEquipment(slug, format, signal)),
+);
+server.registerTool(
+  "simulate_spin",
+  {
+    title: "Run a local stadium contact simulation",
+    description:
+      "Try a combo on a stadium at 960 Hz offline. Returns tip positions, spin rates and contact counts. Defaults to Wizard Rod 9-60 Ball on BX-10. Uncalibrated estimates for development only.",
+    inputSchema: {
+      stadium: gearSlug
+        .optional()
+        .describe("A stadium slug such as bx-32-wide"),
+      combo: z
+        .strictObject(comboInputs)
+        .optional()
+        .describe("One build_combo input, such as a stock CX-13."),
+      second: z
+        .strictObject(comboInputs)
+        .optional()
+        .describe(
+          "Optional second build for top-to-top contacts. It launches from the opposite side.",
+        ),
+      aim: z
+        .enum(["bank", "inside", "drop"])
+        .optional()
+        .describe(
+          "Release towards the outer bank, towards the centre, or with zero sideways velocity. Defaults to inside for Double and folding, bank elsewhere.",
+        ),
+      seconds: z.number().int().min(1).max(15).optional(),
+      launchRpm: z.number().min(100).max(18000).optional(),
+      tilt: z
+        .number()
+        .min(-30)
+        .max(30)
+        .optional()
+        .describe("Initial tilt in degrees"),
+    },
+    annotations: readOnly,
+  },
+  (args) => result(simulateSpin(args)),
 );
 
 await server.connect(new StdioServerTransport());
