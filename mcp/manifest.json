@@ -1,0 +1,60 @@
+{
+  "manifest_version": "0.3",
+  "name": "321goshoot-3d",
+  "display_name": "321GoShoot 3D",
+  "version": "1.1.0",
+  "description": "Search 414 free models. Preview builds, download individual parts or assemble one GLB.",
+  "long_description": "Browse the local 321GoShoot Open 3D catalog of 320 blade chassis, 38 ratchets and 56 bits. Downloads come from the public Hugging Face dataset or GitHub and are checked against bundled SHA-256 digests. Files go into Downloads/321GoShoot. No account or API key required. Combo Studio supports two or three layers and shows estimated dimensions and mass.",
+  "author": {
+    "name": "Vincent So",
+    "url": "https://github.com/outsmartchad"
+  },
+  "homepage": "https://321goshoot.app/3d/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/outsmartchad/beyblade-x-open-3d"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "321goshoot.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/321goshoot.mjs"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "search_models",
+      "description": "Search by product code, part type or name."
+    },
+    {
+      "name": "get_model",
+      "description": "Get download links, metadata and attribution."
+    },
+    {
+      "name": "download_model",
+      "description": "Save a verified GLB or USDZ to your Downloads folder."
+    },
+    {
+      "name": "build_combo",
+      "description": "Prepare a shareable preview and estimated measurements without downloading."
+    },
+    {
+      "name": "download_combo",
+      "description": "Save a verified, assembled multi-part GLB in your downloads folder."
+    }
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=20.11.0"
+    }
+  }
+}

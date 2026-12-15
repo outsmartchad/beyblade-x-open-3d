@@ -1,0 +1,1745 @@
+{
+  "bit-a": {
+    "code": "A",
+    "name": "Accel"
+  },
+  "bit-b": {
+    "code": "B",
+    "name": "Ball"
+  },
+  "bit-bs": {
+    "code": "BS",
+    "name": "Bound Spike"
+  },
+  "bit-c": {
+    "code": "C",
+    "name": "Cyclone"
+  },
+  "bit-d": {
+    "code": "D",
+    "name": "Dot"
+  },
+  "bit-db": {
+    "code": "DB",
+    "name": "Disc Ball"
+  },
+  "bit-ds": {
+    "code": "DS",
+    "name": "Bit"
+  },
+  "bit-e": {
+    "code": "E",
+    "name": "Elevate"
+  },
+  "bit-f": {
+    "code": "F",
+    "name": "Flat"
+  },
+  "bit-fb": {
+    "code": "FB",
+    "name": "Free Ball"
+  },
+  "bit-ff": {
+    "code": "FF",
+    "name": "Free Flat"
+  },
+  "bit-g": {
+    "code": "G",
+    "name": "Glide"
+  },
+  "bit-gb": {
+    "code": "GB",
+    "name": "Gear Ball"
+  },
+  "bit-gf": {
+    "code": "GF",
+    "name": "Gear Flat"
+  },
+  "bit-gn": {
+    "code": "GN",
+    "name": "Gear Needle"
+  },
+  "bit-gp": {
+    "code": "GP",
+    "name": "Gear Point"
+  },
+  "bit-gr": {
+    "code": "GR",
+    "name": "Bit"
+  },
+  "bit-gu": {
+    "code": "GU",
+    "name": "Bit"
+  },
+  "bit-h": {
+    "code": "H",
+    "name": "Hexa"
+  },
+  "bit-hn": {
+    "code": "HN",
+    "name": "High Needle"
+  },
+  "bit-ht": {
+    "code": "HT",
+    "name": "High Taper"
+  },
+  "bit-i": {
+    "code": "I",
+    "name": "Bit"
+  },
+  "bit-j": {
+    "code": "J",
+    "name": "Bit"
+  },
+  "bit-k": {
+    "code": "K",
+    "name": "Bit"
+  },
+  "bit-l": {
+    "code": "L",
+    "name": "Level"
+  },
+  "bit-lc": {
+    "code": "LC",
+    "name": "Bit"
+  },
+  "bit-lf": {
+    "code": "LF",
+    "name": "Low Flat"
+  },
+  "bit-lo": {
+    "code": "LO",
+    "name": "Low Orb"
+  },
+  "bit-lp": {
+    "code": "LP",
+    "name": "Bit"
+  },
+  "bit-lr": {
+    "code": "LR",
+    "name": "Low Rush"
+  },
+  "bit-m": {
+    "code": "M",
+    "name": "Bit"
+  },
+  "bit-mn": {
+    "code": "MN",
+    "name": "Metal Needle"
+  },
+  "bit-mo": {
+    "code": "MO",
+    "name": "Bit"
+  },
+  "bit-mt": {
+    "code": "MT",
+    "name": "Bit"
+  },
+  "bit-n": {
+    "code": "N",
+    "name": "Needle"
+  },
+  "bit-nr": {
+    "code": "NR",
+    "name": "Bit"
+  },
+  "bit-o": {
+    "code": "O",
+    "name": "Orb"
+  },
+  "bit-op": {
+    "code": "OP",
+    "name": "Bit"
+  },
+  "bit-p": {
+    "code": "P",
+    "name": "Point"
+  },
+  "bit-q": {
+    "code": "Q",
+    "name": "Quake"
+  },
+  "bit-r": {
+    "code": "R",
+    "name": "Rush"
+  },
+  "bit-ra": {
+    "code": "RA",
+    "name": "Bit"
+  },
+  "bit-s": {
+    "code": "S",
+    "name": "Spike"
+  },
+  "bit-t": {
+    "code": "T",
+    "name": "Taper"
+  },
+  "bit-tk": {
+    "code": "TK",
+    "name": "Bit"
+  },
+  "bit-tp": {
+    "code": "TP",
+    "name": "Trans Point"
+  },
+  "bit-tr": {
+    "code": "TR",
+    "name": "Bit"
+  },
+  "bit-u": {
+    "code": "U",
+    "name": "Unite"
+  },
+  "bit-uf": {
+    "code": "UF",
+    "name": "Under Flat"
+  },
+  "bit-un": {
+    "code": "UN",
+    "name": "Under Needle"
+  },
+  "bit-v": {
+    "code": "V",
+    "name": "Vortex"
+  },
+  "bit-w": {
+    "code": "W",
+    "name": "Wedge"
+  },
+  "bit-wb": {
+    "code": "WB",
+    "name": "Bit"
+  },
+  "bit-ww": {
+    "code": "WW",
+    "name": "Bit"
+  },
+  "bit-y": {
+    "code": "Y",
+    "name": "Bit"
+  },
+  "bit-z": {
+    "code": "Z",
+    "name": "Zap"
+  },
+  "blade-bx-00-01-bx-00-01-general-grievous-73a86f-clean": {
+    "code": "BX-00-01",
+    "name": "General Grievous"
+  },
+  "blade-bx-00-01-bx-00-01-obi-wan-kenobi-5a0652-clean": {
+    "code": "BX-00-01",
+    "name": "Obi-Wan Kenobi"
+  },
+  "blade-bx-00-02-bx-00-02-chewbacca-56973d-clean": {
+    "code": "BX-00-02",
+    "name": "Chewbacca"
+  },
+  "blade-bx-00-02-bx-00-02-stormtrooper-7fe72e-clean": {
+    "code": "BX-00-02",
+    "name": "Stormtrooper"
+  },
+  "blade-bx-00-03-bx-00-03-captain-america-9fcde9-clean": {
+    "code": "BX-00-03",
+    "name": "Captain America"
+  },
+  "blade-bx-00-03-bx-00-03-red-hulk-6508e1-clean": {
+    "code": "BX-00-03",
+    "name": "Red Hulk"
+  },
+  "blade-bx-00-04-bx-00-04-green-goblin-6af4d9-clean": {
+    "code": "BX-00-04",
+    "name": "Green Goblin"
+  },
+  "blade-bx-00-04-bx-00-04-miles-morales-7bd09b-clean": {
+    "code": "BX-00-04",
+    "name": "Miles Morales"
+  },
+  "blade-bx-01-01-dransword-edb8d4-clean": {
+    "code": "BX-01-01",
+    "name": "Dran Sword"
+  },
+  "blade-bx-02-02-hellsscythe-b8c984-clean": {
+    "code": "BX-02-02",
+    "name": "Hells Scythe"
+  },
+  "blade-bx-03-03-wizardarrow-fc0e7c-clean": {
+    "code": "BX-03-03",
+    "name": "Wizard Arrow"
+  },
+  "blade-bx-04-04-knightshield-8efeef-clean": {
+    "code": "BX-04-04",
+    "name": "Knight Shield"
+  },
+  "blade-bx-04-knightshield-a60246-clean": {
+    "code": "BX-04",
+    "name": "Knight Shield",
+    "aliases": [
+      "BLADE-BX-04-KNIGHTSHIELD-A60246"
+    ]
+  },
+  "blade-bx-05-wizardarrow-b8e593-clean": {
+    "code": "BX-05",
+    "name": "Wizard Arrow"
+  },
+  "blade-bx-06-knightshield-a68525-clean": {
+    "code": "BX-06",
+    "name": "Knight Shield"
+  },
+  "blade-bx-07-dransword-853bdf-clean": {
+    "code": "BX-07",
+    "name": "Dran Sword"
+  },
+  "blade-bx-08-01-hellsscythe-9d15ef-clean": {
+    "code": "BX-08-01",
+    "name": "Hells Scythe"
+  },
+  "blade-bx-08-02-knightshield-ac17e0-clean": {
+    "code": "BX-08-02",
+    "name": "Knight Shield"
+  },
+  "blade-bx-08-03-wizardarrow-0f5603-clean": {
+    "code": "BX-08-03",
+    "name": "Wizard Arrow"
+  },
+  "blade-bx-13-knightlance-a4189d-clean": {
+    "code": "BX-13",
+    "name": "Knight Lance"
+  },
+  "blade-bx-14-01-sharkedge-3595ac-clean": {
+    "code": "BX-14-01",
+    "name": "Shark Edge",
+    "aliases": [
+      "BLADE-BX-14-01-SHARKEDGE-3595AC"
+    ]
+  },
+  "blade-bx-14-02-sharkedge-0fb9ef-clean": {
+    "code": "BX-14-02",
+    "name": "Shark Edge"
+  },
+  "blade-bx-14-03-dransword-effc1d-clean": {
+    "code": "BX-14-03",
+    "name": "Dran Sword"
+  },
+  "blade-bx-14-04-hellsscythe-0ad3e8-clean": {
+    "code": "BX-14-04",
+    "name": "Hells Scythe"
+  },
+  "blade-bx-14-05-knightshield-760c46-clean": {
+    "code": "BX-14-05",
+    "name": "Knight Shield"
+  },
+  "blade-bx-14-06-wizardarrow-25235d-clean": {
+    "code": "BX-14-06",
+    "name": "Wizard Arrow"
+  },
+  "blade-bx-15-leonclaw-74631f-clean": {
+    "code": "BX-15",
+    "name": "Leon Claw",
+    "aliases": [
+      "BLADE-BX-15-LEONCLAW-74631F"
+    ]
+  },
+  "blade-bx-16-01-vipertail-c043d1-clean": {
+    "code": "BX-16-01",
+    "name": "Viper Tail"
+  },
+  "blade-bx-16-02-vipertail-f65992-clean": {
+    "code": "BX-16-02",
+    "name": "Viper Tail"
+  },
+  "blade-bx-16-03-vipertail-97f5f5-clean": {
+    "code": "BX-16-03",
+    "name": "Viper Tail"
+  },
+  "blade-bx-17-01-dransword-937e86-clean": {
+    "code": "BX-17-01",
+    "name": "Dran Sword"
+  },
+  "blade-bx-17-02-wizardarrow-d51f96-clean": {
+    "code": "BX-17-02",
+    "name": "Wizard Arrow"
+  },
+  "blade-bx-19-rhinohorn-880507-clean": {
+    "code": "BX-19",
+    "name": "Rhino Horn"
+  },
+  "blade-bx-20-01-drandagger-03be38-clean": {
+    "code": "BX-20-01",
+    "name": "Dran Dagger",
+    "aliases": [
+      "BLADE-BX-20-01-DRANDAGGER-03BE38"
+    ]
+  },
+  "blade-bx-20-02-sharkedge-2b5c0e-clean": {
+    "code": "BX-20-02",
+    "name": "Shark Edge"
+  },
+  "blade-bx-20-03-knightshield-ae35c4-clean": {
+    "code": "BX-20-03",
+    "name": "Knight Shield"
+  },
+  "blade-bx-21-01-hellschain-c75861-clean": {
+    "code": "BX-21-01",
+    "name": "Hells Chain",
+    "aliases": [
+      "BLADE-BX-21-01-HELLSCHAIN-C75861"
+    ]
+  },
+  "blade-bx-21-02-knightlance-37e020-clean": {
+    "code": "BX-21-02",
+    "name": "Knight Lance"
+  },
+  "blade-bx-21-03-wizardarrow-7e2672-clean": {
+    "code": "BX-21-03",
+    "name": "Wizard Arrow"
+  },
+  "blade-bx-22-dransword-0075f8-clean": {
+    "code": "BX-22",
+    "name": "Dran Sword"
+  },
+  "blade-bx-24-01-wyverngale-274ced-clean": {
+    "code": "BX-24-01",
+    "name": "Wyvern Gale",
+    "aliases": [
+      "BLADE-BX-24-01-WYVERNGALE-274CED"
+    ]
+  },
+  "blade-bx-24-02-wyverngale-b1fd32-clean": {
+    "code": "BX-24-02",
+    "name": "Wyvern Gale"
+  },
+  "blade-bx-24-03-knightlance-0e8484-clean": {
+    "code": "BX-24-03",
+    "name": "Knight Lance"
+  },
+  "blade-bx-24-04-vipertail-bd57d3-clean": {
+    "code": "BX-24-04",
+    "name": "Viper Tail"
+  },
+  "blade-bx-24-05-leonclaw-063cb8-clean": {
+    "code": "BX-24-05",
+    "name": "Leon Claw"
+  },
+  "blade-bx-24-06-wizardarrow-eb5ef4-clean": {
+    "code": "BX-24-06",
+    "name": "Wizard Arrow"
+  },
+  "blade-bx-26-unicornsting-e63ece-clean": {
+    "code": "BX-26",
+    "name": "Unicorn Sting",
+    "aliases": [
+      "BLADE-BX-26-UNICORNSTING-E63ECE"
+    ]
+  },
+  "blade-bx-27-01-sphinxcowl-386a27-clean": {
+    "code": "BX-27-01",
+    "name": "Sphinx Cowl"
+  },
+  "blade-bx-27-02-sphinxcowl-857428-clean": {
+    "code": "BX-27-02",
+    "name": "Sphinx Cowl"
+  },
+  "blade-bx-27-03-sphinxcowl-2c0f3f-clean": {
+    "code": "BX-27-03",
+    "name": "Sphinx Cowl"
+  },
+  "blade-bx-31-01-tyrannobeat-b63773-clean": {
+    "code": "BX-31-01",
+    "name": "Tyranno Beat",
+    "aliases": [
+      "BLADE-BX-31-01-TYRANNOBEAT-B63773"
+    ]
+  },
+  "blade-bx-31-02-tyrannobeat-0bd1bd-clean": {
+    "code": "BX-31-02",
+    "name": "Tyranno Beat"
+  },
+  "blade-bx-31-03-hellschain-bf1c51-clean": {
+    "code": "BX-31-03",
+    "name": "Hells Chain"
+  },
+  "blade-bx-31-04-drandagger-14d342-clean": {
+    "code": "BX-31-04",
+    "name": "Dran Dagger"
+  },
+  "blade-bx-31-05-sharkedge-63727a-clean": {
+    "code": "BX-31-05",
+    "name": "Shark Edge"
+  },
+  "blade-bx-31-06-rhinohorn-91c2cc-clean": {
+    "code": "BX-31-06",
+    "name": "Rhino Horn"
+  },
+  "blade-bx-33-weisstiger-7a0a82-clean": {
+    "code": "BX-33",
+    "name": "Weiss Tiger"
+  },
+  "blade-bx-34-cobaltdragoon-8bd253-clean": {
+    "code": "BX-34",
+    "name": "Cobalt Dragoon",
+    "aliases": [
+      "BLADE-BX-34-COBALTDRAGOON-8BD253"
+    ]
+  },
+  "blade-bx-35-01-blackshell-c05389-clean": {
+    "code": "BX-35-01",
+    "name": "Black Shell",
+    "aliases": [
+      "BLADE-BX-35-01-BLACKSHELL-C05389"
+    ]
+  },
+  "blade-bx-35-02-blackshell-59a6da-clean": {
+    "code": "BX-35-02",
+    "name": "Black Shell"
+  },
+  "blade-bx-35-03-unicornsting-e93dd1-clean": {
+    "code": "BX-35-03",
+    "name": "Unicorn Sting"
+  },
+  "blade-bx-35-04-wizardrod-d4eee0-clean": {
+    "code": "BX-35-04",
+    "name": "Wizard Rod"
+  },
+  "blade-bx-35-05-phoenixwing-d37594-clean": {
+    "code": "BX-35-05",
+    "name": "Phoenix Wing"
+  },
+  "blade-bx-35-06-vipertail-ddaf64-clean": {
+    "code": "BX-35-06",
+    "name": "Viper Tail"
+  },
+  "blade-bx-36-01-whalewave-5bf468-clean": {
+    "code": "BX-36-01",
+    "name": "Whale Wave"
+  },
+  "blade-bx-36-02-whalewave-02ee17-clean": {
+    "code": "BX-36-02",
+    "name": "Whale Wave"
+  },
+  "blade-bx-36-03-whalewave-35b876-clean": {
+    "code": "BX-36-03",
+    "name": "Whale Wave"
+  },
+  "blade-bx-37-bearscratch-4da4b0-clean": {
+    "code": "BX-37",
+    "name": "Bear Scratch"
+  },
+  "blade-bx-38-01-crimsongaruda-31c650-clean": {
+    "code": "BX-38-01",
+    "name": "Crimson Garuda"
+  },
+  "blade-bx-38-crimsongaruda-2d019f-clean": {
+    "code": "BX-38",
+    "name": "Crimson Garuda"
+  },
+  "blade-bx-39-01-shelterdrake-58ad77-clean": {
+    "code": "BX-39-01",
+    "name": "Shelter Drake"
+  },
+  "blade-bx-39-02-shelterdrake-2deeed-clean": {
+    "code": "BX-39-02",
+    "name": "Shelter Drake"
+  },
+  "blade-bx-39-03-shelterdrake-e66c01-clean": {
+    "code": "BX-39-03",
+    "name": "Shelter Drake"
+  },
+  "blade-bx-44-tricerapress-a10912-clean": {
+    "code": "BX-44",
+    "name": "Tricera Press"
+  },
+  "blade-bx-45-samuraicalibur-2b595d-clean": {
+    "code": "BX-45",
+    "name": "Samurai Calibur"
+  },
+  "blade-bx-46-01-cobaltdrake-2813e4-clean": {
+    "code": "BX-46-01",
+    "name": "Cobalt Drake"
+  },
+  "blade-bx-46-02-goattackle-846e34-clean": {
+    "code": "BX-46-02",
+    "name": "Goat Tackle"
+  },
+  "blade-bx-48-01-cobaltdragoon-7466ea-clean": {
+    "code": "BX-48-01",
+    "name": "Cobalt Dragoon"
+  },
+  "blade-bx-48-02-sharkedge-087dbe-clean": {
+    "code": "BX-48-02",
+    "name": "Shark Edge"
+  },
+  "blade-bx-48-03-mammothtusk-c36fcd-clean": {
+    "code": "BX-48-03",
+    "name": "Mammoth Tusk"
+  },
+  "blade-bx-48-04-hellsscythe-a550a6-clean": {
+    "code": "BX-48-04",
+    "name": "Hells Scythe"
+  },
+  "blade-bx-48-05-dranbuster-b93e64-clean": {
+    "code": "BX-48-05",
+    "name": "Dran Buster"
+  },
+  "blade-bx-50-02-bx-50-02-heavenring-49fde8-clean": {
+    "code": "BX-50-02",
+    "name": "Heaven Ring"
+  },
+  "blade-bx-50-03-bx-50-03-impactdrake-8ac044-clean": {
+    "code": "BX-50-03",
+    "name": "Impact Drake"
+  },
+  "blade-bx-50-03-impactdrake-0b55bc-clean": {
+    "code": "BX-50-03",
+    "name": "Impact Drake"
+  },
+  "blade-bx-50-04-bx-50-04-cerberusreaper-c2fc94-clean": {
+    "code": "BX-50-04",
+    "name": "Cerberus Reaper"
+  },
+  "blade-bx-50-04-ghostcircle-7b9d07-clean": {
+    "code": "BX-50-04",
+    "name": "Ghost Circle"
+  },
+  "blade-bx-50-05-bx-50-05-ghostcircle-db1ac0-clean": {
+    "code": "BX-50-05",
+    "name": "Ghost Circle"
+  },
+  "blade-bx-50-05-wolfflamed-155753-clean": {
+    "code": "BX-50-05",
+    "name": "Wolf Flame"
+  },
+  "blade-bx-50-06-bx-50-06-wolfflame-570a6b-clean": {
+    "code": "BX-50-06",
+    "name": "Wolf Flame"
+  },
+  "blade-bx-50-06-cerberusreaperb-f7cc9a-clean": {
+    "code": "BX-50-06",
+    "name": "Cerberus Reaper"
+  },
+  "blade-bx-52-lusterdragoon-d77871-clean": {
+    "code": "BX-52",
+    "name": "Luster Dragoon"
+  },
+  "blade-bx-53-01-aeropegasus-8af26b-clean": {
+    "code": "BX-53-01",
+    "name": "Aero Pegasus"
+  },
+  "blade-bx-53-02-arrowwizardversion2-0-5222de-clean": {
+    "code": "BX-53-02",
+    "name": "Arrow Wizard Version 2.0"
+  },
+  "blade-bx-53-03-helmknightversion2-0-acab02-clean": {
+    "code": "BX-53-03",
+    "name": "Helm Knight Version 2.0"
+  },
+  "blade-bx-54-suppresssuperion-3af6f6-clean": {
+    "code": "BX-54",
+    "name": "Suppress Superion"
+  },
+  "blade-bx-55-01-shatterhorus-100827-clean": {
+    "code": "BX-55-01",
+    "name": "Shatter Horus"
+  },
+  "blade-bx-55-02-shatterhorus-a498b2-clean": {
+    "code": "BX-55-02",
+    "name": "Shatter Horus"
+  },
+  "blade-bx-55-03-fangleont-e6b1ac-clean": {
+    "code": "BX-55-03",
+    "name": "Fang Leon T"
+  },
+  "blade-bx-55-04-foxblastr-e4efc2-clean": {
+    "code": "BX-55-04",
+    "name": "Fox Blast R"
+  },
+  "blade-bx-55-05-bracetriceratops-c99786-clean": {
+    "code": "BX-55-05",
+    "name": "Brace Triceratops"
+  },
+  "blade-bx-55-06-mirageclock-434911-clean": {
+    "code": "BX-55-06",
+    "name": "Mirage Clock"
+  },
+  "blade-bxa-01-dransword-4fd02b-clean": {
+    "code": "BXA-01",
+    "name": "Dran Sword"
+  },
+  "blade-bxc-00-01-dransword-ce2145-clean": {
+    "code": "BXC-00-01",
+    "name": "Dran Sword"
+  },
+  "blade-bxc-00-02-dransword-ba4edc-clean": {
+    "code": "BXC-00-02",
+    "name": "Dran Sword"
+  },
+  "blade-bxc-00-03-dransword-baa813-clean": {
+    "code": "BXC-00-03",
+    "name": "Dran Sword"
+  },
+  "blade-bxc-01-phoenixfeather-1c27ea-clean": {
+    "code": "BXC-01",
+    "name": "Phoenix Feather"
+  },
+  "blade-bxc-02-specialcrossbeyhellsscythe-4d58b5-clean": {
+    "code": "BXC-02",
+    "name": "Special Cross Bey Hells Scythe"
+  },
+  "blade-bxc-03-dranbuster-7bd11c-clean": {
+    "code": "BXC-03",
+    "name": "Dran Buster"
+  },
+  "blade-bxc-04-dransword-4d2f49-clean": {
+    "code": "BXC-04",
+    "name": "Dran Sword"
+  },
+  "blade-bxc-05-phoenixwing-ff5b82-clean": {
+    "code": "BXC-05",
+    "name": "Phoenix Wing"
+  },
+  "blade-bxc-07-crococrunch-59b6ce-clean": {
+    "code": "BXC-07",
+    "name": "Croco Crunch"
+  },
+  "blade-bxc-08-phoenixfeather-799bdc-clean": {
+    "code": "BXC-08",
+    "name": "Phoenix Feather"
+  },
+  "blade-bxc-11-samuraisteel-e2b2d5-clean": {
+    "code": "BXC-11",
+    "name": "Samurai Steel"
+  },
+  "blade-bxc-12-warriorsaber-9051ac-clean": {
+    "code": "BXC-12",
+    "name": "Warrior Saber"
+  },
+  "blade-bxc-13-dranarcs-d721eb-clean": {
+    "code": "BXC-13",
+    "name": "Dran Arc S"
+  },
+  "blade-bxc-15-orochicluster-347179-clean": {
+    "code": "BXC-15",
+    "name": "Orochi Cluster"
+  },
+  "blade-bxc-18-dransword-01f875-clean": {
+    "code": "BXC-18",
+    "name": "Dran Sword"
+  },
+  "blade-bxc-19-bahamutblitzbk-de243d-clean": {
+    "code": "BXC-19",
+    "name": "Bahamut Blitz BK"
+  },
+  "blade-bxc-20-mirageclock-896547-clean": {
+    "code": "BXC-20",
+    "name": "Mirage Clock"
+  },
+  "blade-bxc-21-kidhuntk-c0118c-clean": {
+    "code": "BXC-21",
+    "name": "Kid Hunt K"
+  },
+  "blade-bxg-01-dranzerspiral-405362-clean": {
+    "code": "BXG-01",
+    "name": "Dranzer Spiral"
+  },
+  "blade-bxg-03-hellsscythe-7ef6e8-clean": {
+    "code": "BXG-03",
+    "name": "Hells Scythe"
+  },
+  "blade-bxg-04-drigerslash-0ea7fe-clean": {
+    "code": "BXG-04",
+    "name": "Driger Slash"
+  },
+  "blade-bxg-05-leonclaw-ba257f-clean": {
+    "code": "BXG-05",
+    "name": "Leon Claw"
+  },
+  "blade-bxg-06-sharkedge-e32c53-clean": {
+    "code": "BXG-06",
+    "name": "Shark Edge"
+  },
+  "blade-bxg-07-00-lightning-l-drago-d552da-clean": {
+    "code": "BXG-07-00",
+    "name": "Lightning L-Drago"
+  },
+  "blade-bxg-07-01-lightning-l-drago-9f1c43-clean": {
+    "code": "BXG-07-01",
+    "name": "Lightning L-Drago"
+  },
+  "blade-bxg-08-hellschain-45eb78-clean": {
+    "code": "BXG-08",
+    "name": "Hells Chain"
+  },
+  "blade-bxg-09-cobaltdragoon-f37610-clean": {
+    "code": "BXG-09",
+    "name": "Cobalt Dragoon"
+  },
+  "blade-bxg-11-dracielshield-5bdd42-clean": {
+    "code": "BXG-11",
+    "name": "Draciel Shield"
+  },
+  "blade-bxg-12-01-dragoonstorm-6cdc99-clean": {
+    "code": "BXG-12-01",
+    "name": "Dragoon Storm"
+  },
+  "blade-bxg-12-02-stormpegasis-fb2c25-clean": {
+    "code": "BXG-12-02",
+    "name": "Storm Pegasis"
+  },
+  "blade-bxg-12-03-victoryvalkyrie-8c7619-clean": {
+    "code": "BXG-12-03",
+    "name": "Victory Valkyrie"
+  },
+  "blade-bxg-12-04-dransword-5799dc-clean": {
+    "code": "BXG-12-04",
+    "name": "Dran Sword"
+  },
+  "blade-bxg-13-xenoxcalibur-a28e78-clean": {
+    "code": "BXG-13",
+    "name": "Xeno Xcalibur"
+  },
+  "blade-bxg-14-drandagger-4f23e5-clean": {
+    "code": "BXG-14",
+    "name": "Dran Dagger"
+  },
+  "blade-bxg-15-dranzerspiral-a49117-clean": {
+    "code": "BXG-15",
+    "name": "Dranzer Spiral"
+  },
+  "blade-bxg-16-shinobiknife-b9ae7b-clean": {
+    "code": "BXG-16",
+    "name": "Shinobi Knife"
+  },
+  "blade-bxg-18-dranbuster-08d473-clean": {
+    "code": "BXG-18",
+    "name": "Dran Buster"
+  },
+  "blade-bxg-19-hellshammer-3f472b-clean": {
+    "code": "BXG-19",
+    "name": "Hells Hammer"
+  },
+  "blade-bxg-20-rockleone-b11ba9-clean": {
+    "code": "BXG-20",
+    "name": "Rock Leone"
+  },
+  "blade-bxg-21-stormspriggan-62d9bd-clean": {
+    "code": "BXG-21",
+    "name": "Storm Spriggan"
+  },
+  "blade-bxg-22-dragoonstorm-44efff-clean": {
+    "code": "BXG-22",
+    "name": "Dragoon Storm"
+  },
+  "blade-bxg-23-cobaltdrake-522f81-clean": {
+    "code": "BXG-23",
+    "name": "Cobalt Drake"
+  },
+  "blade-bxg-24-aeropegasus-7f39e7-clean": {
+    "code": "BXG-24",
+    "name": "Aero Pegasus"
+  },
+  "blade-bxg-25-01-dransword-291919-clean": {
+    "code": "BXG-25-01",
+    "name": "Dran Sword"
+  },
+  "blade-bxg-25-02-dranbuster-cc3daa-clean": {
+    "code": "BXG-25-02",
+    "name": "Dran Buster"
+  },
+  "blade-bxg-25-03-drandagger-92474c-clean": {
+    "code": "BXG-25-03",
+    "name": "Dran Dagger"
+  },
+  "blade-bxg-29-01-bxg-29-01-spider-man-93de17-clean": {
+    "code": "BXG-29-01",
+    "name": "Spider-Man"
+  },
+  "blade-bxg-29-02-bxg-29-02-venom-c9191f-clean": {
+    "code": "BXG-29-02",
+    "name": "Venom"
+  },
+  "blade-bxg-30-01-bxg-30-01-iron-man-fb6e06-clean": {
+    "code": "BXG-30-01",
+    "name": "Iron Man"
+  },
+  "blade-bxg-30-02-bxg-30-02-thanos-ad7ac9-clean": {
+    "code": "BXG-30-02",
+    "name": "Thanos"
+  },
+  "blade-bxg-31-01-dranbuster-46f492-clean": {
+    "code": "BXG-31-01",
+    "name": "Dran Buster"
+  },
+  "blade-bxg-31-02-dranbuster-51b8d6-clean": {
+    "code": "BXG-31-02",
+    "name": "Dran Buster"
+  },
+  "blade-bxg-31-03-dranbuster-e35071-clean": {
+    "code": "BXG-31-03",
+    "name": "Dran Buster"
+  },
+  "blade-bxg-31-11-dranbuster-6e5826-clean": {
+    "code": "BXG-31-11",
+    "name": "Dran Buster"
+  },
+  "blade-bxg-31-22-dranbuster-b2a2d6-clean": {
+    "code": "BXG-31-22",
+    "name": "Dran Buster"
+  },
+  "blade-bxg-32-mammothtusk-c9de4c-clean": {
+    "code": "BXG-32",
+    "name": "Mammoth Tusk"
+  },
+  "blade-bxg-33-01-bxg-33-01-luke-skywalker-19eb5f-clean": {
+    "code": "BXG-33-01",
+    "name": "Luke Skywalker"
+  },
+  "blade-bxg-33-02-bxg-33-02-darth-vader-6cbefb-clean": {
+    "code": "BXG-33-02",
+    "name": "Darth Vader"
+  },
+  "blade-bxg-34-01-bxg-34-01-the-mandalorian-3c0fcd-clean": {
+    "code": "BXG-34-01",
+    "name": "The Mandalorian"
+  },
+  "blade-bxg-34-02-bxg-34-02-moff-gideon-5bdbd8-clean": {
+    "code": "BXG-34-02",
+    "name": "Moff Gideon"
+  },
+  "blade-bxg-35-phoenixwing-dca278-clean": {
+    "code": "BXG-35",
+    "name": "Phoenix Wing"
+  },
+  "blade-bxg-36-01-bxg-36-01-optimus-prime-dda736-clean": {
+    "code": "BXG-36-01",
+    "name": "Optimus Prime"
+  },
+  "blade-bxg-36-02-bxg-36-02-megatron-2cf69c-clean": {
+    "code": "BXG-36-02",
+    "name": "Megatron"
+  },
+  "blade-bxg-37-01-bxg-37-01-optimus-primal-27bf0f-clean": {
+    "code": "BXG-37-01",
+    "name": "Optimus Primal"
+  },
+  "blade-bxg-37-02-bxg-37-02-starscream-d7e8ec-clean": {
+    "code": "BXG-37-02",
+    "name": "Starscream"
+  },
+  "blade-bxg-38-leonfangt-d0d3bb-clean": {
+    "code": "BXG-38",
+    "name": "Leon Fang T"
+  },
+  "blade-bxg-39-wyvernhover-34e08c-clean": {
+    "code": "BXG-39",
+    "name": "Wyvern Hover"
+  },
+  "blade-bxg-39-wyvernhover-8b28d4-clean": {
+    "code": "BXG-39",
+    "name": "Wyvern Hover"
+  },
+  "blade-bxg-40-01-bxg-40-01-jurassic-world-t-rex-155997-clean": {
+    "code": "BXG-40-01",
+    "name": "Jurassic World T-Rex"
+  },
+  "blade-bxg-40-02-bxg-40-02-jurassic-world-mosasau-c4bc23-clean": {
+    "code": "BXG-40-02",
+    "name": "Jurassic World Mosasaurus"
+  },
+  "blade-bxg-41-01-bxg-41-01-jurassic-world-spinosa-b43d41-clean": {
+    "code": "BXG-41-01",
+    "name": "Jurassic World Spinosaurus"
+  },
+  "blade-bxg-41-02-bxg-41-02-jurassic-world-quetzal-2277d9-clean": {
+    "code": "BXG-41-02",
+    "name": "Jurassic World Quetzalcoatlus"
+  },
+  "blade-bxg-42-knightmail-33bc81-clean": {
+    "code": "BXG-42",
+    "name": "Knight Mail"
+  },
+  "blade-bxg-43-wizardarcr-48422e-clean": {
+    "code": "BXG-43",
+    "name": "Wizard Arc R"
+  },
+  "blade-bxg-45-pegasusblasta-134a7c-clean": {
+    "code": "BXG-45",
+    "name": "Pegasus Blast A"
+  },
+  "blade-bxg-47-stormpegasis-db94c8-clean": {
+    "code": "BXG-47",
+    "name": "Storm Pegasis"
+  },
+  "blade-bxg-49-dranswordversion2-0-2b292a-clean": {
+    "code": "BXG-49",
+    "name": "Dran Sword Version 2.0"
+  },
+  "blade-bxg-49-dranswordversion2-0-8fb2f3-clean": {
+    "code": "BXG-49",
+    "name": "Dran Sword Version 2.0"
+  },
+  "blade-bxg-51-dranbrave-s-metallic-coat-92e2d2-clean": {
+    "code": "BXG-51",
+    "name": "Dran Brave S Metallic Coat"
+  },
+  "blade-bxg-52-dransword-502722-clean": {
+    "code": "BXG-52",
+    "name": "Dran Sword"
+  },
+  "blade-bxg-53-cobaltdragoon-f5ae3f-clean": {
+    "code": "BXG-53",
+    "name": "Cobalt Dragoon"
+  },
+  "blade-bxg-54-warriorsaber-68c55f-clean": {
+    "code": "BXG-54",
+    "name": "Warrior Saber"
+  },
+  "blade-bxg-55-sharkedge-946a08-clean": {
+    "code": "BXG-55",
+    "name": "Shark Edge"
+  },
+  "blade-bxg-56-whalewave-dd81cb-clean": {
+    "code": "BXG-56",
+    "name": "Whale Wave"
+  },
+  "blade-bxg-57-01-evaarc-b-unit-00-ver-d4ffc7-clean": {
+    "code": "BXG-57-01",
+    "name": "Eva Arc B Unit-00 Ver."
+  },
+  "blade-bxg-57-02-evabrave-a-unit-01-ver-1fa196-clean": {
+    "code": "BXG-57-02",
+    "name": "Eva Brave A Unit-01 Ver."
+  },
+  "blade-bxg-57-03-evabrush-t-unit-02-ver-ad1fcf-clean": {
+    "code": "BXG-57-03",
+    "name": "Eva Brush T Unit-02 Ver."
+  },
+  "blade-bxg-61-scorpiospear-3ebdbf-clean": {
+    "code": "BXG-61",
+    "name": "Scorpio Spear"
+  },
+  "blade-bxg-63-gloryvalkyrie-571db2-clean": {
+    "code": "BXG-63",
+    "name": "Glory Valkyrie"
+  },
+  "blade-bxg-63-gloryvalkyrie-bfe793-clean": {
+    "code": "BXG-63",
+    "name": "Glory Valkyrie"
+  },
+  "blade-bxg-64-blitzbahamutbk-f94cc5-clean": {
+    "code": "BXG-64",
+    "name": "Blitz Bahamut BK"
+  },
+  "blade-bxg-65-valkyrievoltsgunmetalver-b45533-clean": {
+    "code": "BXG-65",
+    "name": "Valkyrie Volt S Gunmetal Ver."
+  },
+  "blade-bxg-70-01-tigarageft-3c6989-clean": {
+    "code": "BXG-70-01",
+    "name": "Tiga Rage FT"
+  },
+  "blade-bxg-70-11-tigarageft-d6e9c4-clean": {
+    "code": "BXG-70-11",
+    "name": "Tiga Rage FT"
+  },
+  "blade-bxg-70-21-tigarageft-d7db0e-clean": {
+    "code": "BXG-70-21",
+    "name": "Tiga Rage FT"
+  },
+  "blade-bxg-70-tigarageft-0daa94-clean": {
+    "code": "BXG-70",
+    "name": "Tiga Rage FT"
+  },
+  "blade-bxg-70-tigarageft-223e26-clean": {
+    "code": "BXG-70",
+    "name": "Tiga Rage FT"
+  },
+  "blade-bxg-70-tigarageft-858835-clean": {
+    "code": "BXG-70",
+    "name": "Tiga Rage FT"
+  },
+  "blade-bxg-71-01-valorbison-a1af65-clean": {
+    "code": "BXG-71-01",
+    "name": "Valor Bison"
+  },
+  "blade-bxg-71-02-valorbison-f55aff-clean": {
+    "code": "BXG-71-02",
+    "name": "Valor Bison"
+  },
+  "blade-bxg-79-hornet-fort-16164d-clean": {
+    "code": "BXG-79",
+    "name": "Hornet Fort"
+  },
+  "blade-bxg-79-hornetfortr-8755d9-clean": {
+    "code": "BXG-79",
+    "name": "Hornet Fort R"
+  },
+  "blade-bxg-80-kraken-wriggle-ce4921-clean": {
+    "code": "BXG-80",
+    "name": "Kraken Wriggle"
+  },
+  "blade-bxg-80-krakenwriggles-57470c-clean": {
+    "code": "BXG-80",
+    "name": "Kraken Wriggle S"
+  },
+  "blade-bxg-81-bucks-antlers-348999-clean": {
+    "code": "BXG-81",
+    "name": "Bucks Antlers"
+  },
+  "blade-bxg-81-bucksantlersb-f6c879-clean": {
+    "code": "BXG-81",
+    "name": "Bucks Antlers B"
+  },
+  "blade-bxh-00-01-bxh-00-01-drake-brave-cf4b12-clean": {
+    "code": "BXH-00-01",
+    "name": "Drake Brave"
+  },
+  "blade-bxh-00-01-dranbustergoldplated-011985-clean": {
+    "code": "BXH-00-01",
+    "name": "Dran Buster Gold Plated"
+  },
+  "blade-bxh-00-02-dranbustersilverplated-74e1ad-clean": {
+    "code": "BXH-00-02",
+    "name": "Dran Buster Silver Plated"
+  },
+  "blade-bxh-00-03-dranbusterbronzeplated-657ac1-clean": {
+    "code": "BXH-00-03",
+    "name": "Dran Buster Bronze Plated"
+  },
+  "blade-bxh-01-cobaltdrake-ded957-clean": {
+    "code": "BXH-01",
+    "name": "Cobalt Drake"
+  },
+  "blade-bxh-02-knightshield-c66852-clean": {
+    "code": "BXH-02",
+    "name": "Knight Shield"
+  },
+  "blade-bxh-09-wizardrod-44c937-clean": {
+    "code": "BXH-09",
+    "name": "Wizard Rod"
+  },
+  "blade-bxh-10-aeropegasus-135955-clean": {
+    "code": "BXH-10",
+    "name": "Aero Pegasus"
+  },
+  "blade-bxh-14-valkyrievolts-643527-clean": {
+    "code": "BXH-14",
+    "name": "Valkyrie Volt S"
+  },
+  "blade-bxh-15-perseusdarkb-8bfe70-clean": {
+    "code": "BXH-15",
+    "name": "Perseus Dark B"
+  },
+  "blade-bxh-16-01-dranbraves-e0848d-clean": {
+    "code": "BXH-16-01",
+    "name": "Dran Brave S"
+  },
+  "blade-bxh-16-02-dranbraves-5781bc-clean": {
+    "code": "BXH-16-02",
+    "name": "Dran Brave S"
+  },
+  "blade-bxh-16-03-dranbraves-3e768c-clean": {
+    "code": "BXH-16-03",
+    "name": "Dran Brave S"
+  },
+  "blade-bxh-22-ragnaragefe-6c3b9a-clean": {
+    "code": "BXH-22",
+    "name": "Ragna Rage FE"
+  },
+  "blade-bxh-23-drake-brave-5ca3d9-clean": {
+    "code": "BXH-23",
+    "name": "Drake Brave"
+  },
+  "blade-bxh-23-drakebraveg-268241-clean": {
+    "code": "BXH-23",
+    "name": "Drake Brave G"
+  },
+  "blade-bxh-23-drakebraveg-74f659-clean": {
+    "code": "BXH-23",
+    "name": "Drake Brave G"
+  },
+  "blade-bxh-25-01-dranstrike-edcfff-clean": {
+    "code": "BXH-25-01",
+    "name": "Dran Strike"
+  },
+  "blade-bxh-25-02-dranstrike-e151ca-clean": {
+    "code": "BXH-25-02",
+    "name": "Dran Strike"
+  },
+  "blade-bxh-25-03-dranstrike-a93ce9-clean": {
+    "code": "BXH-25-03",
+    "name": "Dran Strike"
+  },
+  "blade-cx-02-cx-02-wizardarcr-8e35cc-clean": {
+    "code": "CX-02",
+    "name": "Wizard Arc R",
+    "aliases": [
+      "BLADE-CX-02-CX-02-WIZARDARCR-8E35CC"
+    ]
+  },
+  "blade-cx-03-cx-03-perseusdarkb-5972a7-clean": {
+    "code": "CX-03",
+    "name": "Perseus Dark B",
+    "aliases": [
+      "BLADE-CX-03-CX-03-PERSEUSDARKB-5972A7"
+    ]
+  },
+  "blade-cx-04-01-cx-04-01-dranbraves-special-ver-c2a83e-clean": {
+    "code": "CX-04-01",
+    "name": "Dran Brave S Special Ver."
+  },
+  "blade-cx-04-02-cx-04-02-perseusdarkb-special-ver-c1b789-clean": {
+    "code": "CX-04-02",
+    "name": "Perseus Dark B Special Ver."
+  },
+  "blade-cx-05-01-cx-05-01-hellsreapert-345644-clean": {
+    "code": "CX-05-01",
+    "name": "Hells Reaper T",
+    "aliases": [
+      "BLADE-CX-05-01-CX-05-01-HELLSREAPERT-345644"
+    ]
+  },
+  "blade-cx-05-02-cx-05-02-rhinoreaperc-975fef-clean": {
+    "code": "CX-05-02",
+    "name": "Rhino Reaper C"
+  },
+  "blade-cx-05-03-cx-05-03-hellsarct-88f9cf-clean": {
+    "code": "CX-05-03",
+    "name": "Hells Arc T"
+  },
+  "blade-cx-05-04-cx-05-04-leoncrest-321c9f-clean": {
+    "code": "CX-05-04",
+    "name": "Leon Crest"
+  },
+  "blade-cx-05-05-cx-05-05-phoenixrudder-057ce9-clean": {
+    "code": "CX-05-05",
+    "name": "Phoenix Rudder"
+  },
+  "blade-cx-05-06-cx-05-06-whalewave-b2ec3b-clean": {
+    "code": "CX-05-06",
+    "name": "Whale Wave"
+  },
+  "blade-cx-06-01-cx-06-01-foxbrushj-da131b-clean": {
+    "code": "CX-06-01",
+    "name": "Fox Brush J",
+    "aliases": [
+      "BLADE-CX-06-01-CX-06-01-FOXBRUSHJ-DA131B"
+    ]
+  },
+  "blade-cx-06-02-cx-06-02-foxbrushj-a088a1-clean": {
+    "code": "CX-06-02",
+    "name": "Fox Brush J"
+  },
+  "blade-cx-06-03-cx-06-03-foxbrushj-6c6bfe-clean": {
+    "code": "CX-06-03",
+    "name": "Fox Brush J"
+  },
+  "blade-cx-07-cx-07-pegasusblasta-metallic-coat-gr-ea8bcc-clean": {
+    "code": "CX-07",
+    "name": "Pegasus Blast A Metallic Coat · Green"
+  },
+  "blade-cx-08-01-cx-08-01-cerberusflamew-c9be76-clean": {
+    "code": "CX-08-01",
+    "name": "Cerberus Flame W",
+    "aliases": [
+      "BLADE-CX-08-01-CX-08-01-CERBERUSFLAMEW-C9BE76"
+    ]
+  },
+  "blade-cx-08-02-cx-08-02-whaleflamem-0a0b42-clean": {
+    "code": "CX-08-02",
+    "name": "Whale Flame M"
+  },
+  "blade-cx-08-03-cx-08-03-cerberusdarkw-732544-clean": {
+    "code": "CX-08-03",
+    "name": "Cerberus Dark W"
+  },
+  "blade-cx-08-04-cx-08-04-dranbuster-83b897-clean": {
+    "code": "CX-08-04",
+    "name": "Dran Buster"
+  },
+  "blade-cx-08-05-cx-08-05-blackshell-d8cdab-clean": {
+    "code": "CX-08-05",
+    "name": "Black Shell"
+  },
+  "blade-cx-08-06-cx-08-06-cobaltdragoon-4c238a-clean": {
+    "code": "CX-08-06",
+    "name": "Cobalt Dragoon"
+  },
+  "blade-cx-09-cx-09-soleclipsed-45f556-clean": {
+    "code": "CX-09",
+    "name": "Sol Eclipse D"
+  },
+  "blade-cx-10-cx-10-wolfhuntf-bdd1ad-clean": {
+    "code": "CX-10",
+    "name": "Wolf Hunt F"
+  },
+  "blade-cx-11-01-cx-11-01-emperormighth-metallic-c-ebf252-clean": {
+    "code": "CX-11-01",
+    "name": "Emperor Might"
+  },
+  "blade-cx-11-01r-emperormighth-clean": {
+    "code": "CX-11-01R",
+    "name": "Emperor Might H"
+  },
+  "blade-cx-11-02-cx-11-02-golemrock-metallic-coat-12058a-clean": {
+    "code": "CX-11-02",
+    "name": "Golem Rock Metallic Coat · Green"
+  },
+  "blade-cx-11-03-cx-11-03-sharkgill-49fdd4-clean": {
+    "code": "CX-11-03",
+    "name": "Shark Gill"
+  },
+  "blade-cx-12-cx-12-phoenixflarez-metallic-coat-re-583983-clean": {
+    "code": "CX-12",
+    "name": "Phoenix Flare Z Metallic Coat · Red"
+  },
+  "blade-cx-13-cx-13-bahamutblitzbk-00a960-clean": {
+    "code": "CX-13",
+    "name": "Bahamut Blitz BK"
+  },
+  "blade-cx-14-cx-14-knightfortressgv-7bbb5c-clean": {
+    "code": "CX-14",
+    "name": "Knight Fortress GV"
+  },
+  "blade-cx-15-cx-15-ragnaragefe-7f95c5-clean": {
+    "code": "CX-15",
+    "name": "Ragna Rage FE"
+  },
+  "blade-cx-16-cx-16-bahamutblitzbk-special-ver-c5fed1-clean": {
+    "code": "CX-16",
+    "name": "Bahamut Blitz BK Special Ver."
+  },
+  "blade-cx-17-01-cx-17-01-unicorndeltapo-4437e0-clean": {
+    "code": "CX-17-01",
+    "name": "Unicorn Delta PO"
+  },
+  "blade-cx-17-02-cx-17-02-unicorndeltapo-01b33d-clean": {
+    "code": "CX-17-02",
+    "name": "Unicorn Delta PO"
+  },
+  "blade-cx-17-03-cx-17-03-warriorsaber-cbaa3f-clean": {
+    "code": "CX-17-03",
+    "name": "Warrior Saber"
+  },
+  "blade-cx-17-04-cx-17-04-hellshammer-d64661-clean": {
+    "code": "CX-17-04",
+    "name": "Hells Hammer"
+  },
+  "blade-cx-17-05-cx-17-05-tyrannobeat-9ed530-clean": {
+    "code": "CX-17-05",
+    "name": "Tyranno Beat"
+  },
+  "blade-cx-17-06-cx-17-06-crimsongaruda-d3eeb4-clean": {
+    "code": "CX-17-06",
+    "name": "Crimson Garuda"
+  },
+  "blade-cx-18-01-cx-18-01-brachiowhip-7afdc7-clean": {
+    "code": "CX-18-01",
+    "name": "Brachio Whip"
+  },
+  "blade-cx-18-02-cx-18-02-brachiowhip-51775f-clean": {
+    "code": "CX-18-02",
+    "name": "Brachio Whip"
+  },
+  "blade-cx-18-03-cx-18-03-brachiowhip-456fb6-clean": {
+    "code": "CX-18-03",
+    "name": "Brachio Whip"
+  },
+  "blade-cx-19-01-crocotreadtq-5d336f-clean": {
+    "code": "CX-19-01",
+    "name": "Croco Tread TQ"
+  },
+  "blade-cx-19-02-crocotreadtq-32631c-clean": {
+    "code": "CX-19-02",
+    "name": "Croco Tread TQ"
+  },
+  "blade-cx-19-03-crocotreadtq-e0376c-clean": {
+    "code": "CX-19-03",
+    "name": "Croco Tread TQ"
+  },
+  "blade-cx-20-01-phoenixforcewh-01d564-clean": {
+    "code": "CX-20-01",
+    "name": "Phoenix Force WH"
+  },
+  "blade-cx-20-02-scaleshark-8d77f4-clean": {
+    "code": "CX-20-02",
+    "name": "Scale Shark"
+  },
+  "blade-cx-20-03-wandwizard-e143c5-clean": {
+    "code": "CX-20-03",
+    "name": "Wand Wizard"
+  },
+  "blade-cx-20-04-scytheincendioversion2-0-958650-clean": {
+    "code": "CX-20-04",
+    "name": "Scythe Incendio Version 2.0"
+  },
+  "blade-ux-04-01-ux-04-01-dranbuster-special-ver-0e682b-clean": {
+    "code": "UX-04-01",
+    "name": "Dran Buster Special Ver.",
+    "aliases": [
+      "BLADE-UX-04-01-UX-04-01-DRANBUSTER-SPECIAL-VER-0E682B"
+    ]
+  },
+  "blade-ux-04-02-ux-04-02-wizardrod-special-ver-6375d6-clean": {
+    "code": "UX-04-02",
+    "name": "Wizard Rod Special Ver."
+  },
+  "blade-ux-05-01-ux-05-01-shinobishadow-56adb7-clean": {
+    "code": "UX-05-01",
+    "name": "Shinobi Shadow",
+    "aliases": [
+      "BLADE-UX-05-01-UX-05-01-SHINOBISHADOW-56ADB7"
+    ]
+  },
+  "blade-ux-05-02-ux-05-02-shinobishadow-719b1e-clean": {
+    "code": "UX-05-02",
+    "name": "Shinobi Shadow"
+  },
+  "blade-ux-05-03-ux-05-03-shinobishadow-5465ff-clean": {
+    "code": "UX-05-03",
+    "name": "Shinobi Shadow"
+  },
+  "blade-ux-06-ux-06-leoncrest-c7a8a1-clean": {
+    "code": "UX-06",
+    "name": "Leon Crest",
+    "aliases": [
+      "BLADE-UX-06-UX-06-LEONCREST-C7A8A1"
+    ]
+  },
+  "blade-ux-07-01-ux-07-01-phoenixrudder-metallic-c-0873d2-clean": {
+    "code": "UX-07-01",
+    "name": "Phoenix Rudder Metallic Coat · Red"
+  },
+  "blade-ux-07-02-ux-07-02-wyverngale-4c4bf2-clean": {
+    "code": "UX-07-02",
+    "name": "Wyvern Gale"
+  },
+  "blade-ux-07-03-ux-07-03-sphinxcowl-cd6c66-clean": {
+    "code": "UX-07-03",
+    "name": "Sphinx Cowl"
+  },
+  "blade-ux-08-ux-08-silverwolf-b0ebee-clean": {
+    "code": "UX-08",
+    "name": "Silver Wolf",
+    "aliases": [
+      "BLADE-UX-08-UX-08-SILVERWOLF-B0EBEE"
+    ]
+  },
+  "blade-ux-09-ux-09-warriorsaber-feeb58-clean": {
+    "code": "UX-09",
+    "name": "Warrior Saber",
+    "aliases": [
+      "BLADE-UX-09-UX-09-WARRIORSABER-FEEB58"
+    ]
+  },
+  "blade-ux-10-01-ux-10-01-knightmail-08fb19-clean": {
+    "code": "UX-10-01",
+    "name": "Knight Mail",
+    "aliases": [
+      "BLADE-UX-10-01-UX-10-01-KNIGHTMAIL-08FB19"
+    ]
+  },
+  "blade-ux-10-02-ux-10-02-tyrannobeat-metallic-coa-86e0f4-clean": {
+    "code": "UX-10-02",
+    "name": "Tyranno Beat Metallic Coat · Red"
+  },
+  "blade-ux-10-03-ux-10-03-pteraswing-78648e-clean": {
+    "code": "UX-10-03",
+    "name": "Ptera Swing"
+  },
+  "blade-ux-10-04-ux-10-04-hellshammer-metallic-coa-9b4774-clean": {
+    "code": "UX-10-04",
+    "name": "Hells Hammer Metallic Coat · Blue"
+  },
+  "blade-ux-11-ux-11-impactdrake-b49c0c-clean": {
+    "code": "UX-11",
+    "name": "Impact Drake",
+    "aliases": [
+      "BLADE-UX-11-UX-11-IMPACTDRAKE-B49C0C"
+    ]
+  },
+  "blade-ux-12-01-ux-12-01-ghostcircle-215a32-clean": {
+    "code": "UX-12-01",
+    "name": "Ghost Circle",
+    "aliases": [
+      "BLADE-UX-12-01-UX-12-01-GHOSTCIRCLE-215A32"
+    ]
+  },
+  "blade-ux-12-02-ux-12-02-ghostcircle-1986dc-clean": {
+    "code": "UX-12-02",
+    "name": "Ghost Circle"
+  },
+  "blade-ux-12-03-ux-12-03-shinobishadow-764c4a-clean": {
+    "code": "UX-12-03",
+    "name": "Shinobi Shadow"
+  },
+  "blade-ux-12-04-ux-12-04-leonclaw-2e4b6e-clean": {
+    "code": "UX-12-04",
+    "name": "Leon Claw"
+  },
+  "blade-ux-12-05-ux-12-05-phoenixfeather-e836ae-clean": {
+    "code": "UX-12-05",
+    "name": "Phoenix Feather"
+  },
+  "blade-ux-12-06-ux-12-06-wyverngale-fad0c1-clean": {
+    "code": "UX-12-06",
+    "name": "Wyvern Gale"
+  },
+  "blade-ux-13-ux-13-golemrock-397b37-clean": {
+    "code": "UX-13",
+    "name": "Golem Rock"
+  },
+  "blade-ux-14-01-ux-14-01-scorpiospear-dfb1a8-clean": {
+    "code": "UX-14-01",
+    "name": "Scorpio Spear"
+  },
+  "blade-ux-14-ux-14-scorpiospear-c7c4e9-clean": {
+    "code": "UX-14",
+    "name": "Scorpio Spear"
+  },
+  "blade-ux-15-02-ux-15-02-tyrannoroar-c2c3f0-clean": {
+    "code": "UX-15-02",
+    "name": "Tyranno Roar"
+  },
+  "blade-ux-15-03-ux-15-03-hellsbravej-c19af4-clean": {
+    "code": "UX-15-03",
+    "name": "Hells Brave J"
+  },
+  "blade-ux-16-01-ux-16-01-clockmirage-5bc1b4-clean": {
+    "code": "UX-16-01",
+    "name": "Clock Mirage"
+  },
+  "blade-ux-16-02-ux-16-02-clockmirage-3244c4-clean": {
+    "code": "UX-16-02",
+    "name": "Clock Mirage"
+  },
+  "blade-ux-16-03-ux-16-03-clockmirage-990883-clean": {
+    "code": "UX-16-03",
+    "name": "Clock Mirage"
+  },
+  "blade-ux-18-01-ux-18-01-mummycurse-ccb833-clean": {
+    "code": "UX-18-01",
+    "name": "Mummy Curse"
+  },
+  "blade-ux-18-02-ux-18-02-mummycurse-4c6fd3-clean": {
+    "code": "UX-18-02",
+    "name": "Mummy Curse"
+  },
+  "blade-ux-18-03-ux-18-03-pegasusbrushm-9bd109-clean": {
+    "code": "UX-18-03",
+    "name": "Pegasus Brush M"
+  },
+  "blade-ux-18-04-ux-18-04-solbravec-1b6b4b-clean": {
+    "code": "UX-18-04",
+    "name": "Sol Brave C"
+  },
+  "blade-ux-18-05-ux-18-05-drandagger-3b3cad-clean": {
+    "code": "UX-18-05",
+    "name": "Dran Dagger"
+  },
+  "blade-ux-18-06-ux-18-06-weisstiger-ce6c62-clean": {
+    "code": "UX-18-06",
+    "name": "Weiss Tiger"
+  },
+  "blade-ux-21-03-wyvernhover-c5f9ea-clean": {
+    "code": "UX-21-03",
+    "name": "Wyvern Hover"
+  },
+  "blade-ux-22-vanishlucifer-7b0737-clean": {
+    "code": "UX-22",
+    "name": "Vanish Lucifer"
+  },
+  "bx01-dran-sword-clean": {
+    "code": "BX-01",
+    "name": "Dran Sword",
+    "aliases": [
+      "BX01-DRAN-SWORD"
+    ]
+  },
+  "bx02-hells-scythe-clean": {
+    "code": "BX-02",
+    "name": "Hells Scythe",
+    "aliases": [
+      "BX02-HELLS-SCYTHE"
+    ]
+  },
+  "bx03-wizard-arrow-clean": {
+    "code": "BX-03",
+    "name": "Wizard Arrow",
+    "aliases": [
+      "BX03-WIZARD-ARROW"
+    ]
+  },
+  "cx01-dran-brave-clean": {
+    "code": "CX-01",
+    "name": "Dran Brave S",
+    "aliases": [
+      "CX01-DRAN-BRAVE"
+    ]
+  },
+  "ratchet-0-60": {
+    "code": "0-60",
+    "name": "Ratchet"
+  },
+  "ratchet-0-70": {
+    "code": "0-70",
+    "name": "Ratchet"
+  },
+  "ratchet-0-80": {
+    "code": "0-80",
+    "name": "Ratchet"
+  },
+  "ratchet-1-50": {
+    "code": "1-50",
+    "name": "Ratchet"
+  },
+  "ratchet-1-60": {
+    "code": "1-60",
+    "name": "Ratchet"
+  },
+  "ratchet-1-70": {
+    "code": "1-70",
+    "name": "Ratchet"
+  },
+  "ratchet-1-80": {
+    "code": "1-80",
+    "name": "Ratchet"
+  },
+  "ratchet-2-60": {
+    "code": "2-60",
+    "name": "Ratchet"
+  },
+  "ratchet-2-70": {
+    "code": "2-70",
+    "name": "Ratchet"
+  },
+  "ratchet-2-80": {
+    "code": "2-80",
+    "name": "Ratchet"
+  },
+  "ratchet-3-60": {
+    "code": "3-60",
+    "name": "Ratchet"
+  },
+  "ratchet-3-70": {
+    "code": "3-70",
+    "name": "Ratchet"
+  },
+  "ratchet-3-80": {
+    "code": "3-80",
+    "name": "Ratchet"
+  },
+  "ratchet-3-85": {
+    "code": "3-85",
+    "name": "Ratchet"
+  },
+  "ratchet-4-50": {
+    "code": "4-50",
+    "name": "Ratchet"
+  },
+  "ratchet-4-55": {
+    "code": "4-55",
+    "name": "Ratchet"
+  },
+  "ratchet-4-60": {
+    "code": "4-60",
+    "name": "Ratchet"
+  },
+  "ratchet-4-70": {
+    "code": "4-70",
+    "name": "Ratchet"
+  },
+  "ratchet-4-80": {
+    "code": "4-80",
+    "name": "Ratchet"
+  },
+  "ratchet-5-50": {
+    "code": "5-50",
+    "name": "Ratchet"
+  },
+  "ratchet-5-60": {
+    "code": "5-60",
+    "name": "Ratchet"
+  },
+  "ratchet-5-70": {
+    "code": "5-70",
+    "name": "Ratchet"
+  },
+  "ratchet-5-80": {
+    "code": "5-80",
+    "name": "Ratchet"
+  },
+  "ratchet-6-60": {
+    "code": "6-60",
+    "name": "Ratchet"
+  },
+  "ratchet-6-70": {
+    "code": "6-70",
+    "name": "Ratchet"
+  },
+  "ratchet-6-80": {
+    "code": "6-80",
+    "name": "Ratchet"
+  },
+  "ratchet-7-55": {
+    "code": "7-55",
+    "name": "Ratchet"
+  },
+  "ratchet-7-60": {
+    "code": "7-60",
+    "name": "Ratchet"
+  },
+  "ratchet-7-70": {
+    "code": "7-70",
+    "name": "Ratchet"
+  },
+  "ratchet-7-80": {
+    "code": "7-80",
+    "name": "Ratchet"
+  },
+  "ratchet-8-70": {
+    "code": "8-70",
+    "name": "Ratchet"
+  },
+  "ratchet-8-80": {
+    "code": "8-80",
+    "name": "Ratchet"
+  },
+  "ratchet-9-60": {
+    "code": "9-60",
+    "name": "Ratchet"
+  },
+  "ratchet-9-65": {
+    "code": "9-65",
+    "name": "Ratchet"
+  },
+  "ratchet-9-70": {
+    "code": "9-70",
+    "name": "Ratchet"
+  },
+  "ratchet-9-80": {
+    "code": "9-80",
+    "name": "Ratchet"
+  },
+  "ratchet-m-65": {
+    "code": "M-65",
+    "name": "Ratchet"
+  },
+  "ratchet-m-85": {
+    "code": "M-85",
+    "name": "Ratchet"
+  },
+  "ux01-dran-buster-clean": {
+    "code": "UX-01",
+    "name": "Dran Buster",
+    "aliases": [
+      "UX01-DRAN-BUSTER"
+    ]
+  },
+  "ux02-hells-hammer-clean": {
+    "code": "UX-02",
+    "name": "Hells Hammer",
+    "aliases": [
+      "UX02-HELLS-HAMMER"
+    ]
+  }
+}
