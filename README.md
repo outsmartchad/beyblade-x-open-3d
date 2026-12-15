@@ -6,20 +6,20 @@ Built to power the 3D encyclopedia in **[321GoShoot](https://321goshoot.app/)** 
 
 ---
 
-## What's Inside (100 Clean-Room 3D Parts = 200 `.glb` + `.usdz` Files)
+## What's Inside (123 Clean-Room 3D Parts = 246 `.glb` + `.usdz` Files)
 
 | Layer | Coverage | Method | License |
 |---|---|---|---|
 | **`models/ratchets/`** | **38 Ratchets** (`0-60` through `M-85`) | Parametric Blender CAD (`generators/tier1_parametric.py`) | CC-BY-4.0 |
 | **`models/bits/`** | **56 Bits** (`A` through `Z`, incl. `DB`, `E`, `H`, `MN`, `Q`, `GU`, `GR`, `OP`, `TR`) | Parametric Blender CAD (`generators/tier1_parametric.py`) | CC-BY-4.0 |
-| **`models/blades-clean/`** | **6 Flagship Blade Chassis** (`BX-01`, `BX-02`, `BX-03`, `UX-01`, `UX-02`, `CX-01`) | Multi-Layer Vector-CAD (`generators/tier2_vector_cad_blade.py`, neutral-emblem clean-room) | CC-BY-4.0 |
+| **`models/blades-clean/`** | **29 Iconic Blade Chassis** (`BX-01`..`BX-35`, `UX-01`..`UX-12`, `CX-01`..`CX-08`) | Multi-Layer Vector-CAD (`generators/tier2_vector_cad_blade.py`, neutral-emblem clean-room) | CC-BY-4.0 |
 | **`generators/`** | Parametric CAD Ratchet/Bit builder + Automated Multi-Layer Vector-CAD Blade builder | Python + Blender `bmesh` + SciPy | MIT |
 | **`pipeline/`** | Optional NVIDIA DGX Spark (GB10) TRELLIS.2 INT8 + Blender hybrid CAD scripts | Python + ComfyUI + Docker | MIT |
 | **`viewer/`** | Standalone interactive 3D part browser + iOS AR Quick Look | `<model-viewer>` + `manifest.json` | MIT |
 | **`scripts/validate.py`** | glTF 2.0 + Apple ARKit `usdchecker` + clean-room (`0` images) hygiene validator | Python 3 (stdlib only) | MIT |
 
 > **Clean-Room IP Policy**
-> All 100 models (200 `.glb` + `.usdz` files) in `models/` are strictly clean-room geometry: procedural CAD Ratchets/Bits and untextured neutral-emblem Blade chassis (`0` embedded images, verified automatically by `scripts/validate.py`). Zero third-party artwork, Gear Chip illustrations, trademarks, or catalog photos are distributed here.
+> All 123 models (246 `.glb` + `.usdz` files) in `models/` are strictly clean-room geometry: procedural CAD Ratchets/Bits and untextured neutral-emblem Blade chassis (`0` embedded images, verified automatically by `scripts/validate.py`). Zero third-party artwork, Gear Chip illustrations, trademarks, or catalog photos are distributed here.
 
 ---
 

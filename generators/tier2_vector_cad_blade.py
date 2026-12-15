@@ -809,14 +809,15 @@ def export_pair(out_glb: Path, out_usdz: Path):
     )
 
 
-def render_4view_qa(out_png: Path, ref_png: Path):
+def render_4view_qa(out_png: Path, ref_png: Path, fast: bool = False):
     scene = bpy.context.scene
     scene.render.engine = "CYCLES"
     scene.cycles.device = "CPU"
-    scene.cycles.samples = 28
+    scene.cycles.samples = 12 if fast else 28
     scene.cycles.use_denoising = True
-    scene.render.resolution_x = 460
-    scene.render.resolution_y = 460
+    res = 240 if fast else 460
+    scene.render.resolution_x = res
+    scene.render.resolution_y = res
 
     world = bpy.data.worlds.new("CADQAWorld")
     scene.world = world
@@ -849,12 +850,15 @@ def render_4view_qa(out_png: Path, ref_png: Path):
     scene.collection.objects.link(cam_o)
     scene.camera = cam_o
 
-    views = [
-        ("TOP",       Vector((0.0, -0.002, 0.112))),
-        ("OBLIQUE",   Vector((0.064, -0.064, 0.064))),
-        ("SIDE",      Vector((0.0, -0.112, 0.008))),
-        ("UNDERSIDE", Vector((0.044, -0.044, -0.090))),
-    ]
+    if fast:
+        views = [("OBLIQUE", Vector((0.064, -0.064, 0.064)))]
+    else:
+        views = [
+            ("TOP",       Vector((0.0, -0.002, 0.112))),
+            ("OBLIQUE",   Vector((0.064, -0.064, 0.064))),
+            ("SIDE",      Vector((0.0, -0.112, 0.008))),
+            ("UNDERSIDE", Vector((0.044, -0.044, -0.090))),
+        ]
     tmp_dir = out_png.parent / f"_tmp_cadqa_{out_png.stem}"
     tmp_dir.mkdir(parents=True, exist_ok=True)
     rendered = []
@@ -867,25 +871,27 @@ def render_4view_qa(out_png: Path, ref_png: Path):
         rendered.append((label, str(vp)))
 
     stitch = """
-import json, sys
+import json, shutil, sys
 from pathlib import Path
 from PIL import Image, ImageDraw
-ref_png, out_png, items_json = sys.argv[1], sys.argv[2], sys.argv[3]
+ref_png, out_png, items_json, res = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
 items = json.loads(items_json)
 ref_im = Image.open(ref_png).convert("RGBA")
-ref_bg = Image.new("RGB", (460, 460), (20, 23, 28))
-ref_im.thumbnail((420, 420), Image.Resampling.LANCZOS)
-ref_bg.paste(ref_im, ((460 - ref_im.width)//2, (460 - ref_im.height)//2), ref_im)
-tiles = [("SOURCE 2D", ref_bg)] + [(lbl, Image.open(vp).convert("RGB")) for lbl, vp in items]
-sheet = Image.new("RGB", (460 * len(tiles), 492), (14, 16, 20))
+ref_bg = Image.new("RGB", (res, res), (20, 23, 28))
+pad = int(res * 0.90)
+ref_im.thumbnail((pad, pad), Image.Resampling.LANCZOS)
+ref_bg.paste(ref_im, ((res - ref_im.width)//2, (res - ref_im.height)//2), ref_im)
+tiles = [("2D", ref_bg)] + [(lbl, Image.open(vp).convert("RGB")) for lbl, vp in items]
+sheet = Image.new("RGB", (res * len(tiles), res + 24), (14, 16, 20))
 draw = ImageDraw.Draw(sheet)
 for i, (lbl, im) in enumerate(tiles):
-    sheet.paste(im, (i * 460, 0))
-    draw.text((i * 460 + 14, 468), lbl, fill=(230, 236, 244))
+    sheet.paste(im, (i * res, 0))
+    draw.text((i * res + 10, res + 5), lbl, fill=(230, 236, 244))
 Path(out_png).parent.mkdir(parents=True, exist_ok=True)
 sheet.save(out_png)
+shutil.rmtree(Path(items[0][1]).parent, ignore_errors=True)
 """
-    subprocess.run(["python3", "-c", stitch, str(ref_png), str(out_png), json.dumps(rendered)], check=True)
+    subprocess.run(["python3", "-c", stitch, str(ref_png), str(out_png), json.dumps(rendered), str(res)], check=True)
     bpy.data.objects.remove(cam_o, do_unlink=True)
     for lo in lights:
         bpy.data.objects.remove(lo, do_unlink=True)
@@ -898,14 +904,13 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--series", default="BX")
     ap.add_argument("--out-dir", required=True)
-    ap.add_argument("--clean-dir", required=True)
-    ap.add_argument("--qa-png", required=True)
+    ap.add_argument("--clean-dir", default=None)
+    ap.add_argument("--qa-png", default=None)
+    ap.add_argument("--fast-qa", action="store_true")
     args = ap.parse_args(argv)
 
     out_dir = Path(args.out_dir)
-    clean_dir = Path(args.clean_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    clean_dir.mkdir(parents=True, exist_ok=True)
 
     diam_mm = 52.0 if args.series.upper() == "CX" else 50.0
     emblem_png = out_dir / f"{args.slug}-emblem.png"
@@ -918,25 +923,32 @@ def main():
     prod_glb = out_dir / f"{args.slug}.glb"
     prod_usdz = out_dir / f"{args.slug}.usdz"
     export_pair(prod_glb, prod_usdz)
-    render_4view_qa(Path(args.qa_png), Path(args.ref_png))
+    if args.qa_png:
+        render_4view_qa(Path(args.qa_png), Path(args.ref_png), fast=args.fast_qa)
     prod_tris = sum(len(o.data.polygons) for o in parts)
 
-    # 2. Clean-Room Open-Source Blade (ZERO copyrighted artwork, ZERO embedded images)
-    clear_scene()
-    mat_neutral_lens = make_mat(f"{args.slug}_NeutralCrest", [0.12, 0.15, 0.20], rough=0.18, metal=0.25, coat=0.65)
-    parts_c, _, _ = build_blade_assembly(spec, args.slug, args.series, mat_neutral_lens, is_clean_room=True)
-    for mat in bpy.data.materials:
-        if mat.use_nodes:
-            nt = mat.node_tree
-            bsdf = nt.nodes.get("Principled BSDF")
-            if bsdf and bsdf.inputs.get("Normal") and bsdf.inputs["Normal"].is_linked:
-                for l in list(bsdf.inputs["Normal"].links):
-                    nt.links.remove(l)
-    for img in list(bpy.data.images):
-        bpy.data.images.remove(img, do_unlink=True)
-    clean_glb = clean_dir / f"{args.slug}-clean.glb"
-    clean_usdz = clean_dir / f"{args.slug}-clean.usdz"
-    export_pair(clean_glb, clean_usdz)
+    clean_glb_kb = 0
+    clean_usdz_kb = 0
+    if args.clean_dir:
+        clean_dir = Path(args.clean_dir)
+        clean_dir.mkdir(parents=True, exist_ok=True)
+        clear_scene()
+        mat_neutral_lens = make_mat(f"{args.slug}_NeutralCrest", [0.12, 0.15, 0.20], rough=0.18, metal=0.25, coat=0.65)
+        build_blade_assembly(spec, args.slug, args.series, mat_neutral_lens, is_clean_room=True)
+        for mat in bpy.data.materials:
+            if mat.use_nodes:
+                nt = mat.node_tree
+                bsdf = nt.nodes.get("Principled BSDF")
+                if bsdf and bsdf.inputs.get("Normal") and bsdf.inputs["Normal"].is_linked:
+                    for l in list(bsdf.inputs["Normal"].links):
+                        nt.links.remove(l)
+        for img in list(bpy.data.images):
+            bpy.data.images.remove(img, do_unlink=True)
+        clean_glb = clean_dir / f"{args.slug}-clean.glb"
+        clean_usdz = clean_dir / f"{args.slug}-clean.usdz"
+        export_pair(clean_glb, clean_usdz)
+        clean_glb_kb = clean_glb.stat().st_size // 1024
+        clean_usdz_kb = clean_usdz.stat().st_size // 1024
 
     summary = {
         "slug": args.slug,
@@ -947,8 +959,8 @@ def main():
         "dims_mm": [round((maxs.x - mins.x) * 1000, 2), round((maxs.y - mins.y) * 1000, 2), round((maxs.z - mins.z) * 1000, 2)],
         "prod_glb_kb": prod_glb.stat().st_size // 1024,
         "prod_usdz_kb": prod_usdz.stat().st_size // 1024,
-        "clean_glb_kb": clean_glb.stat().st_size // 1024,
-        "clean_usdz_kb": clean_usdz.stat().st_size // 1024,
+        "clean_glb_kb": clean_glb_kb,
+        "clean_usdz_kb": clean_usdz_kb,
     }
     print("VECTOR_CAD_OK", json.dumps(summary))
 
