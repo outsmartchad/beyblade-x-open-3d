@@ -1,8 +1,8 @@
 # Beyblade X Open 3D
 
-**783 freely downloadable part editions, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
+**783 parts and 113 equipment editions, each in GLB and USDZ.** Find a model by code, compare its shape in the viewer or bring its mesh into a project. The 321GoShoot Open 3D Initiative maintains the collection.
 
-[Combo Studio](https://321goshoot.app/3d/studio/) · [3D archive](https://321goshoot.app/3d/) · [MCP for agents](mcp) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS) · [Contribute](CONTRIBUTING.md)
+[Equipment and Spin Lab](https://321goshoot.app/3d/equipment/) · [Combo Studio](https://321goshoot.app/3d/studio/) · [3D archive](https://321goshoot.app/3d/) · [MCP for agents](mcp) · [Hugging Face dataset](https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d) · [Machine-readable manifest](manifest.json) · [Asset license](LICENSE-ASSETS) · [Contribute](CONTRIBUTING.md)
 
 | Folder | Models | Contents |
 | --- | ---: | --- |
@@ -14,8 +14,13 @@
 | [Over Blades](models/over-blades) | 25 | Outer profiles for CX Expand |
 | [Metal Blades](models/metal-blades) | 24 | Inner carriers for CX Expand |
 | [Assist Blades](models/assist-blades) | 90 | Lower rings with distinct contact surfaces |
+| [Equipment](equipment) | 113 | Stadiums, launchers, grips, cases, Battle Pass and blank sticker sheets |
 
-All 1,566 files are self-contained. Geometry is in meters with Y up. Dimensions and finishes are approximate reconstructions for visualization. The collection excludes catalog photographs, printed artwork and separately reconstructed photo editions.
+All 1,792 model files are self-contained. Geometry is in meters with Y up. Dimensions and finishes are approximate reconstructions for visualization. The collection excludes catalog photographs, printed artwork and separately reconstructed photo editions.
+
+## Start with a stadium
+
+Open [BX-10](https://321goshoot.app/3d/equipment/?model=bx-10-xtreme), rotate the court and launch a top. The [equipment manifest](equipment/manifest.json) includes checksum-pinned model pairs and nine [court profiles](equipment/courts). The [fixed-step solver](equipment/physics/spin.mjs) and [Blender generators](equipment/generators) share the same floor samples. Geometry and motion are estimates. Read the [physics assumptions and tests](equipment) before using them in a simulator.
 
 ## Assemble a combo
 

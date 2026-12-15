@@ -1,0 +1,2507 @@
+[
+  {
+    "slug": "bx-10-xtreme",
+    "code": "BX-10",
+    "name": "Xtreme Stadium",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "mist",
+      "green",
+      "gunmetal"
+    ],
+    "layout": "standard",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx10.html"
+    ]
+  },
+  {
+    "slug": "bx-32-wide",
+    "code": "BX-32",
+    "name": "Wide Xtreme Stadium",
+    "category": "stadium",
+    "family": "wide",
+    "colors": [
+      "mist",
+      "indigo",
+      "black"
+    ],
+    "layout": "wide",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx32.html"
+    ]
+  },
+  {
+    "slug": "bx-46-infinity",
+    "code": "BX-46",
+    "name": "Infinity Stadium",
+    "category": "stadium",
+    "family": "infinity",
+    "colors": [
+      "carbon",
+      "pink",
+      "black"
+    ],
+    "layout": "infinity",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx46.html"
+    ]
+  },
+  {
+    "slug": "bx-37-double",
+    "code": "BX-37",
+    "name": "Double Xtreme Stadium",
+    "category": "stadium",
+    "family": "double",
+    "colors": [
+      "black",
+      "sky",
+      "slate"
+    ],
+    "layout": "double",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx37.html"
+    ]
+  },
+  {
+    "slug": "bx-07-dash",
+    "code": "BX-07",
+    "name": "Start Dash Stadium",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "satin",
+      "smoke",
+      "black"
+    ],
+    "layout": "standard",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx07.html"
+    ]
+  },
+  {
+    "slug": "bx-17-battle",
+    "code": "BX-17",
+    "name": "Battle Entry Stadium",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "gunmetal",
+      "lime",
+      "black"
+    ],
+    "layout": "standard",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx17.html"
+    ]
+  },
+  {
+    "slug": "ux-04-battle",
+    "code": "UX-04",
+    "name": "Battle Entry Stadium",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "white",
+      "orange",
+      "pearl"
+    ],
+    "layout": "standard",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux04.html"
+    ]
+  },
+  {
+    "slug": "cx-04-battle",
+    "code": "CX-04",
+    "name": "Battle Entry Stadium",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "pearl",
+      "magenta",
+      "white"
+    ],
+    "layout": "standard",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx04.html"
+    ]
+  },
+  {
+    "slug": "cx-16-dash",
+    "code": "CX-16",
+    "name": "Start Dash Stadium",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "white",
+      "jade",
+      "pearl"
+    ],
+    "layout": "standard",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx16.html"
+    ]
+  },
+  {
+    "slug": "bx-53-all-in-one",
+    "code": "BX-53",
+    "name": "All-in-One Stadium",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "slate",
+      "green",
+      "black"
+    ],
+    "layout": "standard",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx53.html"
+    ]
+  },
+  {
+    "slug": "bxg-02-light",
+    "code": "BXG-02",
+    "name": "Xtreme Stadium · Light Package",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "mist",
+      "red",
+      "red"
+    ],
+    "layout": "standard",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-es.html"
+    ]
+  },
+  {
+    "slug": "bxg-19-kick-off",
+    "code": "BXG-19",
+    "name": "Kick-Off Stadium · Green",
+    "category": "stadium",
+    "family": "standard",
+    "colors": [
+      "moss",
+      "pearl",
+      "black"
+    ],
+    "layout": "standard",
+    "aliases": [
+      "UX-00"
+    ],
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-hs_bc.html"
+    ]
+  },
+  {
+    "slug": "f9588-xtreme",
+    "code": "F9588",
+    "name": "Xtreme Battle Stadium",
+    "category": "stadium",
+    "family": "compact",
+    "colors": [
+      "black",
+      "lime",
+      "slate"
+    ],
+    "layout": "compact",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "references": [
+      "https://instructions.hasbro.com/en-us/instruction/beyblade-x-xtreme-battle-set-with-beystadium-2-right-spinning-top-toys-and-2-launchers"
+    ]
+  },
+  {
+    "slug": "f9578-bucket",
+    "code": "F9578",
+    "name": "Battle Arena · Bucket",
+    "category": "stadium",
+    "family": "bucket",
+    "colors": [
+      "lime",
+      "green",
+      "lime"
+    ],
+    "layout": "bucket",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g0841-clash-carry",
+    "code": "G0841",
+    "name": "Clash and Carry Stadium",
+    "category": "stadium",
+    "family": "folding",
+    "colors": [
+      "carbon",
+      "red",
+      "slate"
+    ],
+    "layout": "folding",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g0842-drop",
+    "code": "G0842",
+    "name": "Drop Attack Stadium",
+    "category": "stadium",
+    "family": "drop",
+    "colors": [
+      "royal",
+      "cyan",
+      "navy"
+    ],
+    "layout": "drop",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g1940-sneak",
+    "code": "G1940",
+    "name": "Sneak Attack Stadium",
+    "category": "stadium",
+    "family": "sneak",
+    "colors": [
+      "lime",
+      "black",
+      "carbon"
+    ],
+    "layout": "sneak",
+    "keywords": [
+      "arena",
+      "beystadium",
+      "stadium",
+      "戰鬥盤",
+      "对战盘",
+      "スタジアム"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "bx-09-battle-pass",
+    "code": "BX-09",
+    "name": "Bey Battle Pass",
+    "category": "pass",
+    "family": "reader",
+    "colors": [
+      "carbon",
+      "pearl",
+      "yellow"
+    ],
+    "keywords": [
+      "beybattle pass",
+      "battlepass",
+      "ベイバトルパス",
+      "戰鬥通行證",
+      "戰鬥護照"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx09.html"
+    ]
+  },
+  {
+    "slug": "bx-11-launcher-grip",
+    "code": "BX-11",
+    "name": "Launcher Grip · Black",
+    "category": "grip",
+    "family": "rigid",
+    "colors": [
+      "black",
+      "carbon",
+      "gunmetal"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx11.html"
+    ]
+  },
+  {
+    "slug": "bx-07-launcher-grip",
+    "code": "BX-07",
+    "name": "Launcher Grip · Blue",
+    "category": "grip",
+    "family": "rigid",
+    "colors": [
+      "blue",
+      "navy",
+      "black"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx07.html"
+    ]
+  },
+  {
+    "slug": "cx-16-launcher-grip",
+    "code": "CX-16",
+    "name": "Launcher Grip · Cobalt",
+    "category": "grip",
+    "family": "rigid",
+    "colors": [
+      "royal",
+      "blue",
+      "navy"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx16.html"
+    ]
+  },
+  {
+    "slug": "bx-29-custom-white",
+    "code": "BX-29",
+    "name": "Custom Grip · White",
+    "category": "grip",
+    "family": "custom",
+    "colors": [
+      "white",
+      "navy",
+      "carbon"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx29.html"
+    ]
+  },
+  {
+    "slug": "bx-30-custom-red",
+    "code": "BX-30",
+    "name": "Custom Grip · Red",
+    "category": "grip",
+    "family": "custom",
+    "colors": [
+      "red",
+      "black",
+      "soft"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx30.html"
+    ]
+  },
+  {
+    "slug": "bx-41-rubber-gunmetal",
+    "code": "BX-41",
+    "name": "Rubber Custom Grip · Gunmetal",
+    "category": "grip",
+    "family": "rubber",
+    "colors": [
+      "slate",
+      "red:resin",
+      "black"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx41.html"
+    ]
+  },
+  {
+    "slug": "bx-42-rubber-blue",
+    "code": "BX-42",
+    "name": "Rubber Custom Grip · Blue",
+    "category": "grip",
+    "family": "rubber",
+    "colors": [
+      "blue",
+      "ice:tinted",
+      "navy"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx42.html"
+    ]
+  },
+  {
+    "slug": "bxg-07-clear-black",
+    "code": "BXG-07",
+    "name": "Custom Grip · Clear Black",
+    "category": "grip",
+    "family": "custom",
+    "colors": [
+      "smoke:resin",
+      "green:resin",
+      "black"
+    ],
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-cg.html"
+    ]
+  },
+  {
+    "slug": "g3083-grip",
+    "code": "G3083",
+    "name": "Custom Grip · Green",
+    "category": "grip",
+    "family": "custom",
+    "colors": [
+      "carbon",
+      "lime:resin",
+      "black"
+    ],
+    "keywords": [
+      "handle",
+      "グリップ",
+      "握把"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "bx-12-deck",
+    "code": "BX-12",
+    "name": "3on3 Deck Case · Lime",
+    "category": "case",
+    "family": "deck",
+    "colors": [
+      "white",
+      "acid",
+      "ink"
+    ],
+    "keywords": [
+      "storage",
+      "收納盒",
+      "ケース"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx12.html"
+    ]
+  },
+  {
+    "slug": "bx-57-deck",
+    "code": "BX-57",
+    "name": "3on3 Deck Case · Black",
+    "category": "case",
+    "family": "deck",
+    "colors": [
+      "black",
+      "white",
+      "carbon"
+    ],
+    "keywords": [
+      "storage",
+      "收納盒",
+      "ケース"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx57.html"
+    ]
+  },
+  {
+    "slug": "bx-25-gear",
+    "code": "BX-25",
+    "name": "Gear Case · Black",
+    "category": "case",
+    "family": "zip",
+    "colors": [
+      "black",
+      "carbon",
+      "slate"
+    ],
+    "keywords": [
+      "storage",
+      "收納盒",
+      "ケース"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx25.html"
+    ]
+  },
+  {
+    "slug": "bx-43-gear",
+    "code": "BX-43",
+    "name": "Gear Case · White",
+    "category": "case",
+    "family": "zip",
+    "colors": [
+      "white",
+      "mist",
+      "silver"
+    ],
+    "keywords": [
+      "storage",
+      "收納盒",
+      "ケース"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx43.html"
+    ]
+  },
+  {
+    "slug": "cx-00-storage",
+    "code": "CX-00",
+    "name": "Storage Box · Sage",
+    "category": "case",
+    "family": "sleeve",
+    "colors": [
+      "moss",
+      "carbon",
+      "orange"
+    ],
+    "aliases": [
+      "BXG-57"
+    ],
+    "keywords": [
+      "storage",
+      "收納盒",
+      "ケース"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx00-eva.html"
+    ]
+  },
+  {
+    "slug": "bxg-emb01-sheet",
+    "code": "BXG-EMB01",
+    "name": "Sticker Sheet · Emblem · Blank",
+    "category": "sticker",
+    "family": "emblems",
+    "colors": [
+      "pearl",
+      "mist",
+      "satin"
+    ],
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "sticker",
+      "貼紙",
+      "ステッカー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-emb.html"
+    ],
+    "treatment": "blank-layout"
+  },
+  {
+    "slug": "bxg-st01-sheet",
+    "code": "BXG-ST01",
+    "name": "Sticker Sheet · 01 · Blank",
+    "category": "sticker",
+    "family": "labels",
+    "colors": [
+      "pearl",
+      "mist",
+      "satin"
+    ],
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "sticker",
+      "貼紙",
+      "ステッカー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-st01.html"
+    ],
+    "treatment": "blank-layout"
+  },
+  {
+    "slug": "bxg-st02-sheet",
+    "code": "BXG-ST02",
+    "name": "Sticker Sheet · 02 · Blank",
+    "category": "sticker",
+    "family": "cards",
+    "colors": [
+      "pearl",
+      "mist",
+      "satin"
+    ],
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "sticker",
+      "貼紙",
+      "ステッカー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-st02.html"
+    ],
+    "treatment": "blank-layout"
+  },
+  {
+    "slug": "bxg-st03-sheet",
+    "code": "BXG-ST03",
+    "name": "Sticker Sheet · 03 · Blank",
+    "category": "sticker",
+    "family": "marks",
+    "colors": [
+      "pearl",
+      "mist",
+      "satin"
+    ],
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "sticker",
+      "貼紙",
+      "ステッカー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-st03.html"
+    ],
+    "treatment": "blank-layout"
+  },
+  {
+    "slug": "bx-18-string",
+    "code": "BX-18",
+    "name": "String Launcher · Black / Carbon",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "black",
+      "carbon",
+      "gunmetal"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx18.html"
+    ]
+  },
+  {
+    "slug": "bx-28-string",
+    "code": "BX-28",
+    "name": "String Launcher · Pearl / White",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "pearl",
+      "white",
+      "slate"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx28.html"
+    ]
+  },
+  {
+    "slug": "bx-40-winder-l",
+    "code": "BX-40",
+    "name": "Winder Launcher L · Carbon / Magenta",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "magenta",
+      "slate"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx40.html"
+    ]
+  },
+  {
+    "slug": "bx-47-string-l",
+    "code": "BX-47",
+    "name": "String Launcher L · Red",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "red",
+      "red",
+      "black"
+    ],
+    "spin": "left",
+    "aliases": [
+      "G3491"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx47.html"
+    ]
+  },
+  {
+    "slug": "bx-51-string",
+    "code": "BX-51",
+    "name": "String Launcher · Black / Green",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "black",
+      "lime",
+      "gunmetal"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx51.html"
+    ]
+  },
+  {
+    "slug": "bxg-62-green",
+    "code": "BXG-62",
+    "name": "String Launcher · B4 Green",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "jade:resin",
+      "jade",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-sl.html"
+    ]
+  },
+  {
+    "slug": "bxg-62-orange",
+    "code": "BXG-62",
+    "name": "String Launcher · B4 Orange",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "orange:resin",
+      "orange",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00",
+      "G2951"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-sl.html"
+    ]
+  },
+  {
+    "slug": "bxg-62-magenta",
+    "code": "BXG-62",
+    "name": "String Launcher · B4 Magenta",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "magenta:resin",
+      "magenta",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-sl.html"
+    ]
+  },
+  {
+    "slug": "bx-23-string",
+    "code": "BX-23",
+    "name": "String Launcher · Phoenix Red",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "red:resin",
+      "red",
+      "black"
+    ],
+    "spin": "right",
+    "aliases": [
+      "F9324"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx23.html"
+    ]
+  },
+  {
+    "slug": "g0440-winder",
+    "code": "G0440",
+    "name": "Winder Launcher · Black",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "carbon",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g1491-string-l",
+    "code": "G1491",
+    "name": "String Launcher L · Cyan",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "cyan",
+      "sky",
+      "carbon"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g1862-hold",
+    "code": "G1862",
+    "name": "Hold Launcher · Victory Grip · Violet",
+    "category": "launcher",
+    "family": "hold",
+    "colors": [
+      "carbon",
+      "acid",
+      "violet"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g2350-clip",
+    "code": "G2350",
+    "name": "Clip & Rip Launcher · Lime",
+    "category": "launcher",
+    "family": "clip",
+    "colors": [
+      "acid",
+      "black",
+      "soft"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g2951-string-l",
+    "code": "G2951",
+    "name": "String Launcher L · Indigo",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "indigo:resin",
+      "royal",
+      "carbon"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "g3083-string",
+    "code": "G3083",
+    "name": "String Launcher · Green",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "green:resin",
+      "moss",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "bx-07-string",
+    "code": "BX-07",
+    "name": "String Launcher · Start Dash Blue",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "blue",
+      "navy",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx07.html"
+    ]
+  },
+  {
+    "slug": "bx-17-winder-blue",
+    "code": "BX-17",
+    "name": "Winder Launcher · Blue / Black",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "blue",
+      "black",
+      "navy"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx17.html"
+    ]
+  },
+  {
+    "slug": "bx-17-winder-red",
+    "code": "BX-17",
+    "name": "Winder Launcher · Red / Black",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "red",
+      "black",
+      "cyan"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx17.html"
+    ]
+  },
+  {
+    "slug": "bx-46-winder-green",
+    "code": "BX-46",
+    "name": "Winder Launcher · Black / Green",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "turquoise",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx46.html"
+    ]
+  },
+  {
+    "slug": "bx-46-winder-red",
+    "code": "BX-46",
+    "name": "Winder Launcher · Red / White",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "red",
+      "white",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx46.html"
+    ]
+  },
+  {
+    "slug": "bxg-53-winder-l",
+    "code": "BXG-53",
+    "name": "Winder Launcher L · J.League · Black",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "silver",
+      "carbon"
+    ],
+    "spin": "left",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-cd_white.html"
+    ]
+  },
+  {
+    "slug": "bxg-52-winder",
+    "code": "BXG-52",
+    "name": "Winder Launcher · J.League · White",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "mist",
+      "black",
+      "slate"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-ds_black.html"
+    ]
+  },
+  {
+    "slug": "bxg-47-string",
+    "code": "BXG-47",
+    "name": "String Launcher · Storm Blue",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "sky",
+      "cyan",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-sp.html"
+    ]
+  },
+  {
+    "slug": "bxg-13-hold",
+    "code": "BXG-13",
+    "name": "Hold Launcher · Red",
+    "category": "launcher",
+    "family": "hold",
+    "colors": [
+      "red",
+      "black",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-xc.html"
+    ]
+  },
+  {
+    "slug": "bx-01-winder",
+    "code": "BX-01",
+    "name": "Winder Launcher · Original Black",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "black",
+      "slate"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-02",
+      "BX-03",
+      "BX-04",
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx01.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx02.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx03.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx04.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-25set.html"
+    ]
+  },
+  {
+    "slug": "bx-15-winder",
+    "code": "BX-15",
+    "name": "Winder Launcher · White / Gold",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "mist",
+      "gold",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx15.html"
+    ]
+  },
+  {
+    "slug": "bx-22-entry",
+    "code": "BX-22",
+    "name": "Entry Launcher · White / Black",
+    "category": "launcher",
+    "family": "entry",
+    "colors": [
+      "white",
+      "black",
+      "slate"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx22.html"
+    ]
+  },
+  {
+    "slug": "bx-34-string-l",
+    "code": "BX-34",
+    "name": "String Launcher L · Cobalt Blue",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "sky",
+      "blue",
+      "carbon"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx34.html"
+    ]
+  },
+  {
+    "slug": "bx-49-winder",
+    "code": "BX-49",
+    "name": "Winder Launcher · Carbon / Blue",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "blue",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx49.html"
+    ]
+  },
+  {
+    "slug": "bxg-19-winder",
+    "code": "BXG-19",
+    "name": "Winder Launcher · Red / Blue",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "red",
+      "blue",
+      "navy"
+    ],
+    "spin": "right",
+    "aliases": [
+      "UX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-hs_bc.html"
+    ]
+  },
+  {
+    "slug": "bxg-21-winder",
+    "code": "BXG-21",
+    "name": "Winder Launcher · Carbon / White",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "white",
+      "black"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-ss.html"
+    ]
+  },
+  {
+    "slug": "bxg-25-string",
+    "code": "BXG-25",
+    "name": "String Launcher · Asia · White / Gold",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "white",
+      "gold",
+      "black"
+    ],
+    "spin": "right",
+    "aliases": [
+      "UX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bxa02.html"
+    ]
+  },
+  {
+    "slug": "bxg-29-entry",
+    "code": "BXG-29",
+    "name": "Entry Launcher · Navy / Black",
+    "category": "launcher",
+    "family": "entry",
+    "colors": [
+      "navy",
+      "black",
+      "red"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BXG-30",
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-mit.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-msv.html"
+    ]
+  },
+  {
+    "slug": "bxg-33-entry",
+    "code": "BXG-33",
+    "name": "Entry Launcher · Black",
+    "category": "launcher",
+    "family": "entry",
+    "colors": [
+      "black",
+      "carbon",
+      "gunmetal"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BXG-34",
+      "BX-00",
+      "F9588",
+      "G0842",
+      "G1940"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-sld.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-smm.html"
+    ]
+  },
+  {
+    "slug": "bxg-35-winder",
+    "code": "BXG-35",
+    "name": "Winder Launcher · Carbon / Orange",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "orange",
+      "black"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-pw.html"
+    ]
+  },
+  {
+    "slug": "bxg-36-entry",
+    "code": "BXG-36",
+    "name": "Entry Launcher · White / Satin",
+    "category": "launcher",
+    "family": "entry",
+    "colors": [
+      "white",
+      "satin",
+      "red"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BXG-37",
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-tom.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-tos.html"
+    ]
+  },
+  {
+    "slug": "bxg-40-entry",
+    "code": "BXG-40",
+    "name": "Entry Launcher · Orange / Black",
+    "category": "launcher",
+    "family": "entry",
+    "colors": [
+      "orange",
+      "black",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BXG-41",
+      "BX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-jtm.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-jsq.html"
+    ]
+  },
+  {
+    "slug": "bxg-45-long",
+    "code": "BXG-45",
+    "name": "Long Winder Launcher · White / Crimson",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "pearl",
+      "red",
+      "black"
+    ],
+    "spin": "right",
+    "aliases": [
+      "CX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx00-pb.html"
+    ]
+  },
+  {
+    "slug": "cx-04-winder-pink",
+    "code": "CX-04",
+    "name": "Winder Launcher · Black / Pink",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "pink",
+      "soft"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx04.html"
+    ]
+  },
+  {
+    "slug": "cx-04-winder-blue",
+    "code": "CX-04",
+    "name": "Winder Launcher · White / Blue",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "white",
+      "blue",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx04.html"
+    ]
+  },
+  {
+    "slug": "cx-16-winder",
+    "code": "CX-16",
+    "name": "Winder Launcher · Blue / White",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "blue",
+      "white",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx16.html"
+    ]
+  },
+  {
+    "slug": "cx-01-winder",
+    "code": "CX-01",
+    "name": "Winder Launcher · Black / Mist",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "mist",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "CX-02"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx01.html",
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx02.html"
+    ]
+  },
+  {
+    "slug": "cx-07-long",
+    "code": "CX-07",
+    "name": "Long Winder Launcher · Green / White",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "teal",
+      "white",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx07.html"
+    ]
+  },
+  {
+    "slug": "cx-09-long",
+    "code": "CX-09",
+    "name": "Long Winder Launcher · Black / Violet",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "black",
+      "violet",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx09.html"
+    ]
+  },
+  {
+    "slug": "cx-13-winder",
+    "code": "CX-13",
+    "name": "Winder Launcher · Carbon / Magenta",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "magenta",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx13.html"
+    ]
+  },
+  {
+    "slug": "cx-14-winder",
+    "code": "CX-14",
+    "name": "Winder Launcher · Black / Lime",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "lime",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx14.html"
+    ]
+  },
+  {
+    "slug": "bxg-dmm-string",
+    "code": "BXG-DMM",
+    "name": "String Launcher · DMM Violet",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "violet:resin",
+      "violet",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "referenceType": "catalogue"
+  },
+  {
+    "slug": "ux-04-winder-yellow",
+    "code": "UX-04",
+    "name": "Winder Launcher · Black / Yellow",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "yellow",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux04.html"
+    ]
+  },
+  {
+    "slug": "ux-04-winder-white",
+    "code": "UX-04",
+    "name": "Winder Launcher · White / Black",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "white",
+      "black",
+      "slate"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux04.html"
+    ]
+  },
+  {
+    "slug": "ux-11-string",
+    "code": "UX-11",
+    "name": "String Launcher · Gunmetal / Red",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "gunmetal",
+      "red",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux11.html"
+    ]
+  },
+  {
+    "slug": "ux-20-string",
+    "code": "UX-20",
+    "name": "String Launcher · Blue / Gold",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "royal",
+      "blue",
+      "gold"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux20.html"
+    ]
+  },
+  {
+    "slug": "bxg-18-winder",
+    "code": "BXG-18",
+    "name": "Winder Launcher · Navy / Red",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "navy",
+      "red",
+      "black"
+    ],
+    "spin": "right",
+    "aliases": [
+      "UX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-db_bc.html"
+    ]
+  },
+  {
+    "slug": "bxg-54-winder",
+    "code": "BXG-54",
+    "name": "Winder Launcher · Samurai Blue",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "navy",
+      "black",
+      "blue"
+    ],
+    "spin": "right",
+    "aliases": [
+      "UX-00"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-samurai.html"
+    ]
+  },
+  {
+    "slug": "ux-01-winder",
+    "code": "UX-01",
+    "name": "Winder Launcher · Black / Blue",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "navy",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux01.html"
+    ]
+  },
+  {
+    "slug": "ux-02-winder",
+    "code": "UX-02",
+    "name": "Winder Launcher · Black / Red",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "black",
+      "red",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux02.html"
+    ]
+  },
+  {
+    "slug": "ux-08-winder",
+    "code": "UX-08",
+    "name": "Winder Launcher · Black / Silver",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "carbon",
+      "satin",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux08.html"
+    ]
+  },
+  {
+    "slug": "ux-09-hold",
+    "code": "UX-09",
+    "name": "Hold Launcher · Black / Violet",
+    "category": "launcher",
+    "family": "hold",
+    "colors": [
+      "carbon",
+      "lime",
+      "violet"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux09.html"
+    ]
+  },
+  {
+    "slug": "ux-14-long",
+    "code": "UX-14",
+    "name": "Long Winder Launcher · Black / Yellow",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "black",
+      "yellow",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux14.html"
+    ]
+  },
+  {
+    "slug": "ux-17-dragon-l",
+    "code": "UX-17",
+    "name": "Dragon Winder Launcher L · White / Violet",
+    "category": "launcher",
+    "family": "dragon",
+    "colors": [
+      "white",
+      "violet",
+      "black"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux17.html"
+    ]
+  },
+  {
+    "slug": "ux-19-long",
+    "code": "UX-19",
+    "name": "Long Winder Launcher · Black / Red",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "carbon",
+      "red",
+      "smoke"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux19.html"
+    ]
+  },
+  {
+    "slug": "bx-56-string-l",
+    "code": "BX-56",
+    "name": "String Launcher L · White / Violet",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "white",
+      "violet",
+      "black"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx56.html"
+    ]
+  },
+  {
+    "slug": "bx-00-string-gold",
+    "code": "BX-00",
+    "name": "String Launcher · White / Gold",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "white",
+      "gold:resin",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-stringlauncher_white_gold.html"
+    ]
+  },
+  {
+    "slug": "bx-00-winder-orange",
+    "code": "BX-00",
+    "name": "Winder Launcher · Orange / Black",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "orange",
+      "black",
+      "navy"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-dd.html"
+    ]
+  },
+  {
+    "slug": "bx-00-string-black-l",
+    "code": "BX-00",
+    "name": "String Launcher L · Black / Red",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "black",
+      "red",
+      "carbon"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-cd.html"
+    ]
+  },
+  {
+    "slug": "ux-00-string-white-blue",
+    "code": "UX-00",
+    "name": "String Launcher · White / Blue / Gold",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "white",
+      "blue",
+      "gold"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-gv.html"
+    ]
+  },
+  {
+    "slug": "cx-00-winder-amber",
+    "code": "CX-00",
+    "name": "Winder Launcher · White / Amber",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "white",
+      "amber",
+      "mist"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx00-tiga.html"
+    ]
+  },
+  {
+    "slug": "cx-00-winder-yellow",
+    "code": "CX-00",
+    "name": "Winder Launcher · Pearl / Yellow",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "pearl",
+      "yellow",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx00-bb.html"
+    ],
+    "status": "announced"
+  },
+  {
+    "slug": "bx-52-long-l",
+    "code": "BX-52",
+    "name": "Long Winder Launcher L · Violet / Royal",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "violet",
+      "royal",
+      "black"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx52.html"
+    ]
+  },
+  {
+    "slug": "ux-22-long",
+    "code": "UX-22",
+    "name": "Long Winder Launcher · Black / Turquoise",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "black",
+      "turquoise",
+      "slate"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux22.html"
+    ],
+    "status": "announced"
+  },
+  {
+    "slug": "bx-00-anniversary-left",
+    "code": "BX-00",
+    "name": "Winder Launcher L · 25th · Navy / Red",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "navy",
+      "red",
+      "black"
+    ],
+    "spin": "left",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-25set.html"
+    ]
+  },
+  {
+    "slug": "bx-00-anniversary-sky",
+    "code": "BX-00",
+    "name": "String Launcher · 25th · Ice Blue",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "cyan:resin",
+      "sky",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-25set.html"
+    ]
+  },
+  {
+    "slug": "bx-00-anniversary-blue",
+    "code": "BX-00",
+    "name": "String Launcher · 25th · Blue",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "blue:resin",
+      "blue",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-25set.html"
+    ]
+  },
+  {
+    "slug": "bx-37-winder",
+    "code": "BX-37",
+    "name": "Winder Launcher · Black / Yellow",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "slate",
+      "amber",
+      "black"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx37.html"
+    ]
+  },
+  {
+    "slug": "bx-53-winder",
+    "code": "BX-53",
+    "name": "Winder Launcher · Sky / Navy",
+    "category": "launcher",
+    "family": "winder",
+    "colors": [
+      "sky",
+      "navy",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx53.html"
+    ]
+  },
+  {
+    "slug": "bx-53-string",
+    "code": "BX-53",
+    "name": "String Launcher · Yellow / Lime",
+    "category": "launcher",
+    "family": "string",
+    "colors": [
+      "yellow",
+      "lime",
+      "carbon"
+    ],
+    "spin": "right",
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx53.html"
+    ]
+  },
+  {
+    "slug": "cx-00-storage-white",
+    "code": "CX-00",
+    "name": "Long Winder Launcher · White / Orange",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "white",
+      "orange",
+      "carbon"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BXG-57"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx00-eva.html"
+    ]
+  },
+  {
+    "slug": "cx-00-storage-black",
+    "code": "CX-00",
+    "name": "Long Winder Launcher · Black / Red",
+    "category": "launcher",
+    "family": "long",
+    "colors": [
+      "black",
+      "red",
+      "soft"
+    ],
+    "spin": "right",
+    "aliases": [
+      "BXG-57"
+    ],
+    "keywords": [
+      "發射器",
+      "发射器",
+      "ランチャー"
+    ],
+    "references": [
+      "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/cx00-eva.html"
+    ]
+  }
+]

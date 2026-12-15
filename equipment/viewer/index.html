@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0f1012" />
+    <title>Spin Lab &amp; equipment — 321GoShoot</title>
+    <meta
+      name="description"
+      content="Explore 113 free Beyblade X equipment models. Launch a top on nine stadium layouts, inspect contact data and download GLB, USDZ or JSON files."
+    />
+    <link rel="canonical" href="https://321goshoot.app/3d/equipment/" />
+    <meta property="og:title" content="Spin Lab — 321GoShoot Open 3D" />
+    <meta
+      property="og:image"
+      content="https://321goshoot.app/3d/equipment/images/bx-46-infinity.webp"
+    />
+    <meta
+      property="og:description"
+      content="Try nine stadium layouts. See where the tip lands, how the top meets the rail and how much spin it keeps."
+    />
+    <link rel="icon" href="/assets/favicon-32.png" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/3d/vendor/inter-tight.woff2"
+      crossorigin
+    />
+    <link rel="preload" as="fetch" href="./gear.json" crossorigin />
+    <link rel="stylesheet" href="./lab.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 3v12l-5-5m10 0-5 5M4 16v4h16v-4" />
+      </symbol>
+      <symbol id="right" viewBox="0 0 24 24">
+        <path d="M4 12h16m-7-7 7 7-7 7" />
+      </symbol>
+      <symbol id="reset" viewBox="0 0 24 24">
+        <path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6" />
+      </symbol>
+      <symbol id="chain" viewBox="0 0 24 24">
+        <path
+          d="m9 15 6-6m-5-1 3-3a4.2 4.2 0 0 1 6 6l-3 3m-2 2-3 3a4.2 4.2 0 0 1-6-6l3-3"
+        />
+      </symbol>
+      <symbol id="magnify" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15 15 6 6" />
+      </symbol>
+      <symbol id="cube" viewBox="0 0 24 24">
+        <path d="m12 2 9 5v10l-9 5-9-5V7Zm-9 5 9 5 9-5m-9 5v10M7.5 4.5l9 5" />
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M6 4v16l14-8z" />
+      </symbol>
+      <symbol id="pause" viewBox="0 0 24 24">
+        <path d="M8 5v14M16 5v14" stroke-width="4" />
+      </symbol>
+      <symbol id="fast" viewBox="0 0 24 24">
+        <path d="M2 10h7M2 14h4m4 3 3-5H9l5-8h6l-6 6h6l-10 10z" />
+      </symbol>
+      <symbol id="mcp" viewBox="0 0 24 24">
+        <path
+          d="m2.5 12.2 8.2-8.1a3.4 3.4 0 0 1 4.8 4.8l-6.3 6.3m-3.5.6 8.4-8.4a3.4 3.4 0 1 1 4.8 4.8l-6.6 6.6c-.5.5-.5 1.6 0 2.1l1.6 1.6M8.7 8.1l2.7-2.7"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#library" data-t="library">Equipment library</a>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="/" aria-label="321GoShoot"
+          ><img src="/assets/favicon-48.png" width="26" height="26" alt="" /><b
+            >321GOSHOOT</b
+          ></a
+        >
+        <div class="tabs">
+          <a id="archive" href="/3d/" data-t="archive">3D Archive</a>
+          <a id="studio" href="/3d/studio/" data-t="studio">Combo Studio</a>
+          <a href="#lab" aria-current="page">Spin Lab</a>
+        </div>
+        <div class="lang" role="group" aria-label="Language">
+          <button data-lang="en" lang="en">EN</button
+          ><button data-lang="zh-Hant" lang="zh-Hant">繁</button
+          ><button data-lang="zh-Hans" lang="zh-Hans">简</button
+          ><button data-lang="yue" lang="yue">粵</button>
+        </div>
+        <button class="connect" data-agent>
+          <svg><use href="#mcp" /></svg>MCP
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section id="lab" class="wrap">
+        <div class="deck">
+          <div class="eyeline">
+            <span><i></i><b id="code">BX-10</b><span id="kind"></span></span
+            ><a href="#library"
+              ><span data-t="browse">Browse equipment</span> ↓</a
+            >
+          </div>
+          <div class="title">
+            <h1 id="name" tabindex="-1">Xtreme Stadium</h1>
+            <button id="share" class="round" data-label="share">
+              <svg><use href="#chain" /></svg>
+            </button>
+          </div>
+          <div id="stage">
+            <div class="grid" aria-hidden="true"></div>
+            <div class="dial" aria-hidden="true"></div>
+            <img
+              id="poster"
+              alt=""
+              width="484"
+              height="484"
+              src="./images/bx-10-xtreme.webp"
+            />
+            <canvas id="view" tabindex="0" data-label="rotate"></canvas>
+            <div id="loading" role="status">
+              <span data-t="loading">Loading model</span>
+            </div>
+            <button id="retry" hidden data-t="retry">Retry 3D</button>
+            <div id="tools" hidden>
+              <button id="plus" data-label="zoomIn">+</button
+              ><button id="minus" data-label="zoomOut">−</button>
+              <button id="camera" data-label="resetCam">
+                <svg><use href="#cube" /></svg>
+              </button>
+              <button id="top" data-label="above">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="7" />
+                  <path d="M12 2v6m0 8v6M2 12h6m8 0h6" />
+                </svg>
+              </button>
+            </div>
+            <div id="status" aria-live="polite" hidden></div>
+          </div>
+          <div id="metrics">
+            <div>
+              <label data-t="elapsed">Time</label
+              ><strong id="clock">0.00</strong> <small>s</small>
+            </div>
+            <div>
+              <label id="speedLabel">RPM</label><strong id="rpm">4,800</strong>
+            </div>
+            <div id="secondMeter" hidden>
+              <label>B · RPM</label><strong id="rpm2"></strong>
+            </div>
+            <div>
+              <label data-t="rail">Rail contacts</label
+              ><strong id="rail">0</strong>
+            </div>
+            <div id="hitsMeter">
+              <label data-t="hits">Top collisions</label
+              ><strong id="hits">0</strong>
+            </div>
+          </div>
+          <div id="measure" hidden></div>
+        </div>
+        <aside>
+          <div class="panelTabs">
+            <button id="simTab" aria-controls="sim" aria-pressed="true">
+              <svg><use href="#fast" /></svg>Spin Lab
+            </button>
+            <button id="fileTab" aria-controls="files" aria-pressed="false">
+              <svg><use href="#down" /></svg
+              ><span data-t="files">Downloads</span>
+            </button>
+          </div>
+          <section id="sim">
+            <div class="field">
+              <div>
+                <label for="choice" data-t="combo">Combo</label>
+                <span class="small" id="mass"></span>
+              </div>
+              <a id="edit" href="/3d/studio/"
+                ><span data-t="edit">View in Studio</span> ↗</a
+              >
+            </div>
+            <select id="choice"></select>
+            <div class="field">
+              <label for="rival" data-t="second">Second top</label
+              ><span class="small" id="mass2"></span>
+            </div>
+            <select id="rival">
+              <option value="" data-t="solo">Solo launch</option>
+            </select>
+            <div class="aimRow">
+              <span data-t="aim">Aim</span>
+              <div class="rates" role="group" data-label="aim">
+                <button data-aim="bank" data-t="bank">Bank</button
+                ><button data-aim="inside" data-t="inside">Inside</button
+                ><button data-aim="drop" data-t="drop">Drop</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="power" data-t="power">Launch speed</label
+              ><output for="power" id="powerValue">4,800 RPM</output>
+            </div>
+            <input
+              id="power"
+              type="range"
+              min="1000"
+              max="14000"
+              step="100"
+              value="4800"
+            />
+            <div class="field">
+              <label for="tilt" data-t="tilt">Tilt</label
+              ><output for="tilt" id="angle">3°</output>
+            </div>
+            <input
+              id="tilt"
+              type="range"
+              min="-20"
+              max="20"
+              step="1"
+              value="3"
+            />
+            <div class="options">
+              <div class="rates" role="group" data-label="rate">
+                <button data-rate="0.25">¼×</button
+                ><button data-rate="0.5">½×</button
+                ><button data-rate="1" aria-pressed="true">1×</button>
+              </div>
+              <label
+                ><input type="checkbox" id="trail" checked /><span
+                  data-t="trail"
+                  >Trail</span
+                ></label
+              >
+              <label
+                ><input type="checkbox" id="cover" checked /><span
+                  data-t="cover"
+                  >Cover</span
+                ></label
+              >
+            </div>
+            <div class="actions">
+              <button id="launch" disabled class="hot">
+                <svg><use id="launchIcon" href="#play" /></svg
+                ><span data-t="launch" id="launchText">Launch</span>
+              </button>
+              <button id="restart" class="square" disabled data-label="reset">
+                <svg><use href="#reset" /></svg>
+              </button>
+            </div>
+            <p class="note">
+              <span data-t="estimate">Approximate simulation.</span>
+              <a href="#method" data-t="how">How it works</a>
+            </p>
+          </section>
+          <section id="files" hidden>
+            <div id="format"></div>
+            <p id="verification" role="status"></p>
+            <div id="spec"></div>
+            <p class="note" data-t="credit">
+              Credit 321GoShoot and mark changes.
+            </p>
+            <div class="links">
+              <a href="https://creativecommons.org/licenses/by/4.0/"
+                >CC BY 4.0 ↗</a
+              ><a
+                id="refs"
+                href="https://github.com/outsmartchad/beyblade-x-open-3d/tree/main/equipment"
+                data-t="source"
+                >Source ↗</a
+              >
+            </div>
+          </section>
+          <button class="ask" data-agent>
+            <svg><use href="#mcp" /></svg
+            ><span data-t="ask">Use with an agent</span
+            ><span aria-hidden="true">↗</span>
+          </button>
+        </aside>
+        <div class="quick" id="quick"></div>
+      </section>
+      <section class="paper" id="library">
+        <div class="wrap">
+          <div class="bar">
+            <h2 data-t="library">Equipment library</h2>
+            <label class="find"
+              ><svg><use href="#magnify" /></svg
+              ><input
+                type="search"
+                autocomplete="off"
+                id="search"
+                data-label="search"
+                placeholder="Name or product code"
+            /></label>
+          </div>
+          <div
+            class="filters"
+            id="filters"
+            role="group"
+            data-label="category"
+          ></div>
+          <p id="result" aria-live="polite"></p>
+          <div id="collection"></div>
+          <button hidden id="more" data-t="more">Show more</button>
+          <div id="method">
+            <div>
+              <small>01 / 960 HZ</small>
+              <h3 data-t="physics">How it spins</h3>
+              <p data-t="model"></p>
+            </div>
+            <div>
+              <small>02 / 9 LAYOUTS</small>
+              <h3 data-t="limits">What is approximate</h3>
+              <p data-t="caveat"></p>
+            </div>
+            <div>
+              <small>03 / CC BY 4.0</small>
+              <h3 data-t="open">Build on it</h3>
+              <p data-t="license"></p>
+              <div class="links">
+                <a
+                  href="https://github.com/outsmartchad/beyblade-x-open-3d/tree/main/equipment"
+                  >GitHub ↗</a
+                ><a
+                  href="https://huggingface.co/datasets/Vincentso/beyblade-x-open-3d"
+                  >Hugging Face ↗</a
+                ><a href="./licenses.txt" data-t="licenses">Licenses</a>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <a href="/#opensource">321GoShoot · Open 3D</a
+            ><a href="#lab" data-t="back">Back to viewer ↑</a>
+          </footer>
+        </div>
+      </section>
+    </main>
+    <dialog id="agent" aria-labelledby="atitle">
+      <form method="dialog">
+        <button class="round" data-label="close">×</button>
+      </form>
+      <div class="eyeline">
+        <span
+          ><svg><use href="#mcp" /></svg>MCP / 1.3.0</span
+        >
+      </div>
+      <h2 id="atitle" data-t="ask">Use with an agent</h2>
+      <p data-t="installHelp"></p>
+      <a class="hot" download href="/3d/agent/321goshoot.mcpb"
+        ><svg><use href="#down" /></svg
+        ><span data-t="install">Get desktop bundle</span> · .mcpb</a
+      >
+      <div class="links">
+        <a href="/3d/agent/321goshoot.mjs" download>Node.js ↧</a
+        ><a href="/3d/agent/SHA256SUMS.txt">SHA-256</a
+        ><a
+          href="https://github.com/outsmartchad/beyblade-x-open-3d/tree/main/mcp"
+          data-t="setup"
+          >Setup ↗</a
+        >
+      </div>
+      <pre id="prompt"></pre>
+      <button class="ask" data-t="copy" id="copy">Copy prompt</button>
+    </dialog>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <noscript
+      >JavaScript is required for the interactive viewer.
+      <a
+        href="https://github.com/outsmartchad/beyblade-x-open-3d/tree/main/equipment"
+        >Open the catalog on GitHub.</a
+      ></noscript
+    >
+  </body>
+</html>

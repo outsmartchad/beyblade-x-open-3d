@@ -1,0 +1,145 @@
+/* Links on 321GoShoot's 3D archive and Combo Studio. */
+nav .lab-nav {
+  font: 500 12px var(--mono);
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  color: #ff855a;
+  white-space: nowrap;
+}
+nav .lab-nav:hover {
+  color: #fff;
+}
+nav.shell .combo-nav {
+  margin-right: 0;
+}
+nav.shell .lab-nav {
+  margin-right: auto;
+}
+@media (max-width: 1160px) {
+  nav.shell .nav-browse {
+    display: none;
+  }
+}
+@media (max-width: 919px) {
+  nav.shell {
+    gap: 14px;
+  }
+  nav.shell .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  nav.shell .divider {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  nav .lab-nav,
+  nav .combo-nav,
+  nav .archive-id {
+    font-size: 11px;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+}
+@media (max-width: 719px) {
+  nav.wide .navMcp {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  :root {
+    --nav: 86px;
+  }
+  header nav.shell,
+  header nav.wide {
+    display: grid;
+    height: 86px;
+    grid-template-columns: 1fr auto auto;
+    grid-template-rows: 48px 38px;
+    gap: 0 12px;
+  }
+  header nav.shell .brand,
+  header nav.wide .brand {
+    grid-area: 1/1;
+    display: flex;
+    gap: 7px;
+    font-size: 13px;
+    letter-spacing: 0.07em;
+    margin-right: 0;
+  }
+  header nav.wide .brand b {
+    display: block;
+  }
+  header nav .languages {
+    grid-area: 1/2;
+  }
+  header nav .nav-agent,
+  header nav.wide .navMcp {
+    grid-area: 1/3;
+    display: flex;
+    padding: 0 10px;
+    height: 32px;
+    font-size: 12px;
+  }
+  header nav .nav-agent b {
+    display: inline;
+  }
+  header nav .archive,
+  header nav .archive-id {
+    grid-area: 2/1;
+    display: flex;
+    justify-self: start;
+  }
+  header nav .combo-nav,
+  header nav .studio {
+    grid-area: 2/1/3/4;
+    justify-self: center;
+  }
+  header nav .lab-nav {
+    grid-area: 2/3;
+    justify-self: end;
+  }
+  header nav.shell .lab-nav {
+    margin-right: 0;
+  }
+  header nav .archive,
+  header nav .archive-id,
+  header nav .combo-nav,
+  header nav .studio,
+  header nav .lab-nav {
+    font-size: 12px;
+    text-transform: none;
+    letter-spacing: 0;
+    color: #c7cacf;
+  }
+  header nav .archive-id[aria-current],
+  header nav .studio[aria-current] {
+    color: #fff;
+  }
+  header nav .archive-id[aria-current] {
+    height: 100%;
+    border-bottom: 2px solid #ff7144;
+  }
+  header nav .brand img {
+    width: 22px;
+    height: 22px;
+  }
+}
+@media (max-width: 380px) {
+  header nav.shell,
+  header nav.wide {
+    gap: 0 6px;
+  }
+  header nav.wide .brand,
+  header nav.shell .brand {
+    font-size: 11px;
+    gap: 5px;
+  }
+  header nav .languages button {
+    width: 22px;
+  }
+  header nav .nav-agent,
+  header nav.wide .navMcp {
+    padding: 0 7px;
+  }
+}
