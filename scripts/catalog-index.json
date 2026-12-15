@@ -1,4 +1,364 @@
 {
+  "assist-bx-50-05-d": {
+    "code": "BX-50-05",
+    "name": "Dual (D)"
+  },
+  "assist-bx-50-06-b": {
+    "code": "BX-50-06",
+    "name": "Bumper (B)"
+  },
+  "assist-bx-55-03-t": {
+    "code": "BX-55-03",
+    "name": "Turn (T)"
+  },
+  "assist-bx-55-04-r": {
+    "code": "BX-55-04",
+    "name": "Round (R)"
+  },
+  "assist-bxc-13-s": {
+    "code": "BXC-13",
+    "name": "Slash (S)"
+  },
+  "assist-bxc-14-j": {
+    "code": "BXC-14",
+    "name": "Jaggy (J)"
+  },
+  "assist-bxc-19-k": {
+    "code": "BXC-19",
+    "name": "Knuckle (K)"
+  },
+  "assist-bxc-21-k": {
+    "code": "BXC-21",
+    "name": "Knuckle (K)"
+  },
+  "assist-bxg-38-t": {
+    "code": "BXG-38",
+    "name": "Turn (T)"
+  },
+  "assist-bxg-43-r": {
+    "code": "BXG-43",
+    "name": "Round (R)"
+  },
+  "assist-bxg-45-a": {
+    "code": "BXG-45",
+    "name": "Assault (A)"
+  },
+  "assist-bxg-51-s": {
+    "code": "BXG-51",
+    "name": "Slash (S)"
+  },
+  "assist-bxg-57-01-b": {
+    "code": "BXG-57-01",
+    "name": "Bumper (B)"
+  },
+  "assist-bxg-57-02-a": {
+    "code": "BXG-57-02",
+    "name": "Assault (A)"
+  },
+  "assist-bxg-57-03-t": {
+    "code": "BXG-57-03",
+    "name": "Turn (T)"
+  },
+  "assist-bxg-64-k": {
+    "code": "BXG-64",
+    "name": "Knuckle (K)"
+  },
+  "assist-bxg-65-s": {
+    "code": "BXG-65",
+    "name": "Slash (S)"
+  },
+  "assist-bxg-70-01-t": {
+    "code": "BXG-70-01",
+    "name": "Turn (T)"
+  },
+  "assist-bxg-70-11-t": {
+    "code": "BXG-70-11",
+    "name": "Turn (T)"
+  },
+  "assist-bxg-79-r": {
+    "code": "BXG-79",
+    "name": "Round (R)"
+  },
+  "assist-bxg-80-s": {
+    "code": "BXG-80",
+    "name": "Slash (S)"
+  },
+  "assist-bxg-81-b": {
+    "code": "BXG-81",
+    "name": "Bumper (B)"
+  },
+  "assist-bxh-00-01-g": {
+    "code": "BXH-00-01",
+    "name": "Gravity (G)"
+  },
+  "assist-bxh-14-s": {
+    "code": "BXH-14",
+    "name": "Slash (S)"
+  },
+  "assist-bxh-15-b": {
+    "code": "BXH-15",
+    "name": "Bumper (B)"
+  },
+  "assist-bxh-16-01-s": {
+    "code": "BXH-16-01",
+    "name": "Slash (S)"
+  },
+  "assist-bxh-16-02-s": {
+    "code": "BXH-16-02",
+    "name": "Slash (S)"
+  },
+  "assist-bxh-16-03-s": {
+    "code": "BXH-16-03",
+    "name": "Slash (S)"
+  },
+  "assist-bxh-22-e": {
+    "code": "BXH-22",
+    "name": "Erase (E)"
+  },
+  "assist-bxh-23-g": {
+    "code": "BXH-23",
+    "name": "Gravity (G)"
+  },
+  "assist-cx-01-s": {
+    "code": "CX-01",
+    "name": "Slash (S)"
+  },
+  "assist-cx-02-r": {
+    "code": "CX-02",
+    "name": "Round (R)"
+  },
+  "assist-cx-03-b": {
+    "code": "CX-03",
+    "name": "Bumper (B)"
+  },
+  "assist-cx-04-01-s": {
+    "code": "CX-04-01",
+    "name": "Slash (S)"
+  },
+  "assist-cx-04-02-b": {
+    "code": "CX-04-02",
+    "name": "Bumper (B)"
+  },
+  "assist-cx-05-01-t": {
+    "code": "CX-05-01",
+    "name": "Turn (T)"
+  },
+  "assist-cx-05-02-c": {
+    "code": "CX-05-02",
+    "name": "Charge (C)"
+  },
+  "assist-cx-05-03-t": {
+    "code": "CX-05-03",
+    "name": "Turn (T)"
+  },
+  "assist-cx-06-01-j": {
+    "code": "CX-06-01",
+    "name": "Jaggy (J)"
+  },
+  "assist-cx-06-02-j": {
+    "code": "CX-06-02",
+    "name": "Jaggy (J)"
+  },
+  "assist-cx-06-03-j": {
+    "code": "CX-06-03",
+    "name": "Jaggy (J)"
+  },
+  "assist-cx-07-a": {
+    "code": "CX-07",
+    "name": "Assault (A)"
+  },
+  "assist-cx-08-01-w": {
+    "code": "CX-08-01",
+    "name": "Wheel (W)"
+  },
+  "assist-cx-08-02-m": {
+    "code": "CX-08-02",
+    "name": "Massive (M)"
+  },
+  "assist-cx-08-03-w": {
+    "code": "CX-08-03",
+    "name": "Wheel (W)"
+  },
+  "assist-cx-09-d": {
+    "code": "CX-09",
+    "name": "Dual (D)"
+  },
+  "assist-cx-10-f": {
+    "code": "CX-10",
+    "name": "Free (F)"
+  },
+  "assist-cx-11-01-h": {
+    "code": "CX-11-01",
+    "name": "Heavy (H)"
+  },
+  "assist-cx-12-z": {
+    "code": "CX-12",
+    "name": "Zillion (Z)"
+  },
+  "assist-cx-13-k": {
+    "code": "CX-13",
+    "name": "Knuckle (K)"
+  },
+  "assist-cx-14-v": {
+    "code": "CX-14",
+    "name": "Vertical (V)"
+  },
+  "assist-cx-15-e": {
+    "code": "CX-15",
+    "name": "Erase (E)"
+  },
+  "assist-cx-16-k": {
+    "code": "CX-16",
+    "name": "Knuckle (K)"
+  },
+  "assist-cx-17-01-o": {
+    "code": "CX-17-01",
+    "name": "Odd (O)"
+  },
+  "assist-cx-17-02-o": {
+    "code": "CX-17-02",
+    "name": "Odd (O)"
+  },
+  "assist-cx-18-01-w": {
+    "code": "CX-18-01",
+    "name": "Wheel (W)"
+  },
+  "assist-cx-18-02-w": {
+    "code": "CX-18-02",
+    "name": "Wheel (W)"
+  },
+  "assist-cx-18-03-w": {
+    "code": "CX-18-03",
+    "name": "Wheel (W)"
+  },
+  "assist-cx-19-01-q": {
+    "code": "CX-19-01",
+    "name": "Quell (Q)"
+  },
+  "assist-cx-19-02-q": {
+    "code": "CX-19-02",
+    "name": "Quell (Q)"
+  },
+  "assist-cx-19-03-q": {
+    "code": "CX-19-03",
+    "name": "Quell (Q)"
+  },
+  "assist-cx-20-01-h": {
+    "code": "CX-20-01",
+    "name": "Heavy (H)"
+  },
+  "assist-g1677-s": {
+    "code": "G1677",
+    "name": "Slash (S)"
+  },
+  "assist-g1678-t": {
+    "code": "G1678",
+    "name": "Turn (T)"
+  },
+  "assist-g1679-r": {
+    "code": "G1679",
+    "name": "Round (R)"
+  },
+  "assist-g1680-b": {
+    "code": "G1680",
+    "name": "Bumper (B)"
+  },
+  "assist-g1681-j": {
+    "code": "G1681",
+    "name": "Jaggy (J)"
+  },
+  "assist-g1682-r": {
+    "code": "G1682",
+    "name": "Round (R)"
+  },
+  "assist-g1683-s": {
+    "code": "G1683",
+    "name": "Slash (S)"
+  },
+  "assist-g1684-b": {
+    "code": "G1684",
+    "name": "Bumper (B)"
+  },
+  "assist-g2350-a": {
+    "code": "G2350",
+    "name": "Assault (A)"
+  },
+  "assist-g2746-c": {
+    "code": "G2746",
+    "name": "Charge (C)"
+  },
+  "assist-g2747-w": {
+    "code": "G2747",
+    "name": "Wheel (W)"
+  },
+  "assist-g2748-t": {
+    "code": "G2748",
+    "name": "Turn (T)"
+  },
+  "assist-g2750-s": {
+    "code": "G2750",
+    "name": "Slash (S)"
+  },
+  "assist-g2752-o": {
+    "code": "G2752",
+    "name": "Odd (O)"
+  },
+  "assist-g3028-03-h": {
+    "code": "G3028-03",
+    "name": "Heavy (H)"
+  },
+  "assist-g3084-05-r": {
+    "code": "G3084-05",
+    "name": "Round (R)"
+  },
+  "assist-g3084-06-s": {
+    "code": "G3084-06",
+    "name": "Slash (S)"
+  },
+  "assist-g3607-01-s": {
+    "code": "G3607-01",
+    "name": "Slash (S)"
+  },
+  "assist-g3607-02-r": {
+    "code": "G3607-02",
+    "name": "Round (R)"
+  },
+  "assist-g4562-e": {
+    "code": "G4562",
+    "name": "Erase (E)"
+  },
+  "assist-g4563-v": {
+    "code": "G4563",
+    "name": "Vertical (V)"
+  },
+  "assist-g4565-q": {
+    "code": "G4565",
+    "name": "Quell (Q)"
+  },
+  "assist-g4566-w": {
+    "code": "G4566",
+    "name": "Wheel (W)"
+  },
+  "assist-g4572-k": {
+    "code": "G4572",
+    "name": "Knuckle (K)"
+  },
+  "assist-g4706-01-f": {
+    "code": "G4706-01",
+    "name": "Free (F)"
+  },
+  "assist-ux-15-03-j": {
+    "code": "UX-15-03",
+    "name": "Jaggy (J)"
+  },
+  "assist-ux-18-03-m": {
+    "code": "UX-18-03",
+    "name": "Massive (M)"
+  },
+  "assist-ux-18-04-c": {
+    "code": "UX-18-04",
+    "name": "Charge (C)"
+  },
   "bit-a": {
     "code": "A",
     "name": "Accel"
@@ -1575,6 +1935,1122 @@
     "aliases": [
       "CX01-DRAN-BRAVE"
     ]
+  },
+  "hasbro-f9584-dranzer-spiral": {
+    "code": "F9584",
+    "name": "Dranzer Spiral"
+  },
+  "hasbro-f9585-dranzer-spiral": {
+    "code": "F9585",
+    "name": "Dranzer Spiral"
+  },
+  "hasbro-f9588-02-tusk-mammoth": {
+    "code": "F9588-02",
+    "name": "Tusk Mammoth"
+  },
+  "hasbro-g0188-steel-samurai": {
+    "code": "G0188",
+    "name": "Steel Samurai"
+  },
+  "hasbro-g0190-01-knife-shinobi": {
+    "code": "G0190-01",
+    "name": "Knife Shinobi"
+  },
+  "hasbro-g0195-talon-ptera": {
+    "code": "G0195",
+    "name": "Talon Ptera"
+  },
+  "hasbro-g0198-01-yell-kong": {
+    "code": "G0198-01",
+    "name": "Yell Kong"
+  },
+  "hasbro-g0199-01-bite-croc": {
+    "code": "G0199-01",
+    "name": "Bite Croc"
+  },
+  "hasbro-g0199-02-sting-unicorn": {
+    "code": "G0199-02",
+    "name": "Sting Unicorn"
+  },
+  "hasbro-g0284-roar-tyranno": {
+    "code": "G0284",
+    "name": "Roar Tyranno"
+  },
+  "hasbro-g0286-savage-bear": {
+    "code": "G0286",
+    "name": "Savage Bear"
+  },
+  "hasbro-g1542-02-knife-shinobi": {
+    "code": "G1542-02",
+    "name": "Knife Shinobi"
+  },
+  "hasbro-g1682-fort-hornet-r": {
+    "code": "G1682",
+    "name": "Fort Hornet R"
+  },
+  "hasbro-g1683-wriggle-kraken-s": {
+    "code": "G1683",
+    "name": "Wriggle Kraken S"
+  },
+  "hasbro-g1684-antler-stag-b": {
+    "code": "G1684",
+    "name": "Antler Stag B"
+  },
+  "hasbro-g1686-01-pearl-tiger": {
+    "code": "G1686-01",
+    "name": "Pearl Tiger"
+  },
+  "hasbro-g1686-02-gill-shark": {
+    "code": "G1686-02",
+    "name": "Gill Shark"
+  },
+  "hasbro-g1688-01-tackle-goat": {
+    "code": "G1688-01",
+    "name": "Tackle Goat"
+  },
+  "hasbro-g1692-01-bumblebee": {
+    "code": "G1692-01",
+    "name": "Bumblebee"
+  },
+  "hasbro-g1692-02-shockwave": {
+    "code": "G1692-02",
+    "name": "Shockwave"
+  },
+  "hasbro-g1751-buster-dran": {
+    "code": "G1751",
+    "name": "Buster Dran"
+  },
+  "hasbro-g1754-yell-kong": {
+    "code": "G1754",
+    "name": "Yell Kong"
+  },
+  "hasbro-g1940-01-cutter-shinobi": {
+    "code": "G1940-01",
+    "name": "Cutter Shinobi"
+  },
+  "hasbro-g1940-02-rampart-aegis": {
+    "code": "G1940-02",
+    "name": "Rampart Aegis"
+  },
+  "hasbro-g2733-gust-bat": {
+    "code": "G2733",
+    "name": "Gust Bat"
+  },
+  "hasbro-g2738-stun-medusa": {
+    "code": "G2738",
+    "name": "Stun Medusa"
+  },
+  "hasbro-g2748-fang-leon-t": {
+    "code": "G2748",
+    "name": "Fang Leon T"
+  },
+  "hasbro-g2750-hurricane-enlil-is": {
+    "code": "G2750",
+    "name": "Hurricane Enlil IS"
+  },
+  "hasbro-g2755-01-hack-viking": {
+    "code": "G2755-01",
+    "name": "Hack Viking"
+  },
+  "hasbro-g2759-01-clamp-crab": {
+    "code": "G2759-01",
+    "name": "Clamp Crab"
+  },
+  "hasbro-g3061-01-grogu": {
+    "code": "G3061-01",
+    "name": "Grogu"
+  },
+  "hasbro-g3061-02-snowtrooper": {
+    "code": "G3061-02",
+    "name": "Snowtrooper"
+  },
+  "hasbro-g3063-01-mister-fantastic": {
+    "code": "G3063-01",
+    "name": "Mister Fantastic"
+  },
+  "hasbro-g3063-02-doctor-doom": {
+    "code": "G3063-02",
+    "name": "Doctor Doom"
+  },
+  "hasbro-g3064-01-spider-man": {
+    "code": "G3064-01",
+    "name": "Spider-Man"
+  },
+  "hasbro-g3064-02-hulk": {
+    "code": "G3064-02",
+    "name": "Hulk"
+  },
+  "hasbro-g3084-01-pearl-tiger": {
+    "code": "G3084-01",
+    "name": "Pearl Tiger"
+  },
+  "hasbro-g3084-02-gill-shark": {
+    "code": "G3084-02",
+    "name": "Gill Shark"
+  },
+  "hasbro-g3084-05-fort-hornet-r": {
+    "code": "G3084-05",
+    "name": "Fort Hornet R"
+  },
+  "hasbro-g3084-06-wriggle-kraken-s": {
+    "code": "G3084-06",
+    "name": "Wriggle Kraken S"
+  },
+  "hasbro-g3392-ridge-triceratops": {
+    "code": "G3392",
+    "name": "Ridge Triceratops"
+  },
+  "hasbro-g3607-01-afc-courage-s": {
+    "code": "G3607-01",
+    "name": "AFC Courage S"
+  },
+  "hasbro-g3607-02-nfc-arc-r": {
+    "code": "G3607-02",
+    "name": "NFC Arc R"
+  },
+  "hasbro-g3611-buster-dran": {
+    "code": "G3611",
+    "name": "Buster Dran"
+  },
+  "hasbro-g3745-01-cutter-shinobi": {
+    "code": "G3745-01",
+    "name": "Cutter Shinobi"
+  },
+  "hasbro-g3745-02-rampart-aegis": {
+    "code": "G3745-02",
+    "name": "Rampart Aegis"
+  },
+  "hasbro-g3797-01-optimus-prime": {
+    "code": "G3797-01",
+    "name": "Optimus Prime"
+  },
+  "hasbro-g3797-02-bumblebee": {
+    "code": "G3797-02",
+    "name": "Bumblebee"
+  },
+  "hasbro-g4567-shatter-horus": {
+    "code": "G4567",
+    "name": "Shatter Horus"
+  },
+  "hasbro-g4569-glare-cyclops": {
+    "code": "G4569",
+    "name": "Glare Cyclops"
+  },
+  "hasbro-g4570-seize-jaguar": {
+    "code": "G4570",
+    "name": "Seize Jaguar"
+  },
+  "hasbro-g4571-ring-aether": {
+    "code": "G4571",
+    "name": "Ring Aether"
+  },
+  "hasbro-g4706-01-hunt-wolf-f": {
+    "code": "G4706-01",
+    "name": "Hunt Wolf F"
+  },
+  "hasbro-g4706-03-pearl-tiger": {
+    "code": "G4706-03",
+    "name": "Pearl Tiger"
+  },
+  "lock-bx-50-05-wolf": {
+    "code": "BX-50-05",
+    "name": "Wolf"
+  },
+  "lock-bx-50-06-cerberus": {
+    "code": "BX-50-06",
+    "name": "Cerberus"
+  },
+  "lock-bx-55-03-leon": {
+    "code": "BX-55-03",
+    "name": "Leon"
+  },
+  "lock-bx-55-04-fox": {
+    "code": "BX-55-04",
+    "name": "Fox"
+  },
+  "lock-bxc-13-dran": {
+    "code": "BXC-13",
+    "name": "Dran"
+  },
+  "lock-bxc-19-bahamut": {
+    "code": "BXC-19",
+    "name": "Bahamut"
+  },
+  "lock-bxc-21-kid": {
+    "code": "BXC-21",
+    "name": "Kid"
+  },
+  "lock-bxg-38-leon": {
+    "code": "BXG-38",
+    "name": "Leon"
+  },
+  "lock-bxg-43-wizard": {
+    "code": "BXG-43",
+    "name": "Wizard"
+  },
+  "lock-bxg-45-pegasus": {
+    "code": "BXG-45",
+    "name": "Pegasus"
+  },
+  "lock-bxg-51-dran": {
+    "code": "BXG-51",
+    "name": "Dran"
+  },
+  "lock-bxg-57-01-eva": {
+    "code": "BXG-57-01",
+    "name": "Eva"
+  },
+  "lock-bxg-57-02-eva": {
+    "code": "BXG-57-02",
+    "name": "Eva"
+  },
+  "lock-bxg-57-03-eva": {
+    "code": "BXG-57-03",
+    "name": "Eva"
+  },
+  "lock-bxg-64-bahamut": {
+    "code": "BXG-64",
+    "name": "Bahamut"
+  },
+  "lock-bxg-65-valkyrie": {
+    "code": "BXG-65",
+    "name": "Valkyrie"
+  },
+  "lock-bxg-70-01-tiga": {
+    "code": "BXG-70-01",
+    "name": "Tiga"
+  },
+  "lock-bxg-70-11-tiga": {
+    "code": "BXG-70-11",
+    "name": "Tiga"
+  },
+  "lock-bxg-79-hornet": {
+    "code": "BXG-79",
+    "name": "Hornet"
+  },
+  "lock-bxg-80-kraken": {
+    "code": "BXG-80",
+    "name": "Kraken"
+  },
+  "lock-bxg-81-bucks": {
+    "code": "BXG-81",
+    "name": "Bucks"
+  },
+  "lock-bxh-00-01-drake": {
+    "code": "BXH-00-01",
+    "name": "Drake"
+  },
+  "lock-bxh-14-valkyrie": {
+    "code": "BXH-14",
+    "name": "Valkyrie"
+  },
+  "lock-bxh-15-perseus": {
+    "code": "BXH-15",
+    "name": "Perseus"
+  },
+  "lock-bxh-16-01-dran": {
+    "code": "BXH-16-01",
+    "name": "Dran"
+  },
+  "lock-bxh-16-02-dran": {
+    "code": "BXH-16-02",
+    "name": "Dran"
+  },
+  "lock-bxh-16-03-dran": {
+    "code": "BXH-16-03",
+    "name": "Dran"
+  },
+  "lock-bxh-17-dran": {
+    "code": "BXH-17",
+    "name": "Dran"
+  },
+  "lock-bxh-22-ragna": {
+    "code": "BXH-22",
+    "name": "Ragna"
+  },
+  "lock-bxh-23-drake": {
+    "code": "BXH-23",
+    "name": "Drake"
+  },
+  "lock-cx-01-dran": {
+    "code": "CX-01",
+    "name": "Dran"
+  },
+  "lock-cx-02-wizard": {
+    "code": "CX-02",
+    "name": "Wizard"
+  },
+  "lock-cx-03-perseus": {
+    "code": "CX-03",
+    "name": "Perseus"
+  },
+  "lock-cx-04-01-dran": {
+    "code": "CX-04-01",
+    "name": "Dran"
+  },
+  "lock-cx-04-02-perseus": {
+    "code": "CX-04-02",
+    "name": "Perseus"
+  },
+  "lock-cx-05-01-hells": {
+    "code": "CX-05-01",
+    "name": "Hells"
+  },
+  "lock-cx-05-02-rhino": {
+    "code": "CX-05-02",
+    "name": "Rhino"
+  },
+  "lock-cx-05-03-hells": {
+    "code": "CX-05-03",
+    "name": "Hells"
+  },
+  "lock-cx-06-01-fox": {
+    "code": "CX-06-01",
+    "name": "Fox"
+  },
+  "lock-cx-06-02-fox": {
+    "code": "CX-06-02",
+    "name": "Fox"
+  },
+  "lock-cx-06-03-fox": {
+    "code": "CX-06-03",
+    "name": "Fox"
+  },
+  "lock-cx-07-pegasus": {
+    "code": "CX-07",
+    "name": "Pegasus"
+  },
+  "lock-cx-08-01-cerberus": {
+    "code": "CX-08-01",
+    "name": "Cerberus"
+  },
+  "lock-cx-08-02-whale": {
+    "code": "CX-08-02",
+    "name": "Whale"
+  },
+  "lock-cx-08-03-cerberus": {
+    "code": "CX-08-03",
+    "name": "Cerberus"
+  },
+  "lock-cx-09-sol": {
+    "code": "CX-09",
+    "name": "Sol"
+  },
+  "lock-cx-10-wolf": {
+    "code": "CX-10",
+    "name": "Wolf"
+  },
+  "lock-cx-11-01-emperor": {
+    "code": "CX-11-01",
+    "name": "Emperor"
+  },
+  "lock-cx-12-phoenix": {
+    "code": "CX-12",
+    "name": "Phoenix"
+  },
+  "lock-cx-13-bahamut": {
+    "code": "CX-13",
+    "name": "Bahamut"
+  },
+  "lock-cx-14-knight": {
+    "code": "CX-14",
+    "name": "Knight"
+  },
+  "lock-cx-15-ragna": {
+    "code": "CX-15",
+    "name": "Ragna"
+  },
+  "lock-cx-16-bahamut": {
+    "code": "CX-16",
+    "name": "Bahamut"
+  },
+  "lock-cx-17-01-unicorn": {
+    "code": "CX-17-01",
+    "name": "Unicorn"
+  },
+  "lock-cx-17-02-unicorn": {
+    "code": "CX-17-02",
+    "name": "Unicorn"
+  },
+  "lock-cx-18-01-brachio": {
+    "code": "CX-18-01",
+    "name": "Brachio"
+  },
+  "lock-cx-18-02-brachio": {
+    "code": "CX-18-02",
+    "name": "Brachio"
+  },
+  "lock-cx-18-03-brachio": {
+    "code": "CX-18-03",
+    "name": "Brachio"
+  },
+  "lock-cx-19-01-croco": {
+    "code": "CX-19-01",
+    "name": "Croco"
+  },
+  "lock-cx-19-02-croco": {
+    "code": "CX-19-02",
+    "name": "Croco"
+  },
+  "lock-cx-19-03-croco": {
+    "code": "CX-19-03",
+    "name": "Croco"
+  },
+  "lock-cx-20-01-phoenix": {
+    "code": "CX-20-01",
+    "name": "Phoenix"
+  },
+  "lock-g1677-dran": {
+    "code": "G1677",
+    "name": "Dran"
+  },
+  "lock-g1678-incendio": {
+    "code": "G1678",
+    "name": "Incendio"
+  },
+  "lock-g1679-wizard": {
+    "code": "G1679",
+    "name": "Wizard"
+  },
+  "lock-g1680-perseus": {
+    "code": "G1680",
+    "name": "Perseus"
+  },
+  "lock-g1681-fox": {
+    "code": "G1681",
+    "name": "Fox"
+  },
+  "lock-g1682-hornet": {
+    "code": "G1682",
+    "name": "Hornet"
+  },
+  "lock-g1683-kraken": {
+    "code": "G1683",
+    "name": "Kraken"
+  },
+  "lock-g1684-stag": {
+    "code": "G1684",
+    "name": "Stag"
+  },
+  "lock-g2350-pegasus": {
+    "code": "G2350",
+    "name": "Pegasus"
+  },
+  "lock-g2746-rhino": {
+    "code": "G2746",
+    "name": "Rhino"
+  },
+  "lock-g2747-cerberus": {
+    "code": "G2747",
+    "name": "Cerberus"
+  },
+  "lock-g2748-leon": {
+    "code": "G2748",
+    "name": "Leon"
+  },
+  "lock-g2750-enlil": {
+    "code": "G2750",
+    "name": "Enlil"
+  },
+  "lock-g2752-unicorn": {
+    "code": "G2752",
+    "name": "Unicorn"
+  },
+  "lock-g3028-03-emperor": {
+    "code": "G3028-03",
+    "name": "Emperor"
+  },
+  "lock-g3084-05-hornet": {
+    "code": "G3084-05",
+    "name": "Hornet"
+  },
+  "lock-g3084-06-kraken": {
+    "code": "G3084-06",
+    "name": "Kraken"
+  },
+  "lock-g3607-01-afc": {
+    "code": "G3607-01",
+    "name": "AFC"
+  },
+  "lock-g3607-02-nfc": {
+    "code": "G3607-02",
+    "name": "NFC"
+  },
+  "lock-g4562-ragna": {
+    "code": "G4562",
+    "name": "Ragna"
+  },
+  "lock-g4563-knight": {
+    "code": "G4563",
+    "name": "Knight"
+  },
+  "lock-g4565-croc": {
+    "code": "G4565",
+    "name": "Croc"
+  },
+  "lock-g4566-brachio": {
+    "code": "G4566",
+    "name": "Brachio"
+  },
+  "lock-g4572-bahamut": {
+    "code": "G4572",
+    "name": "Bahamut"
+  },
+  "lock-g4706-01-wolf": {
+    "code": "G4706-01",
+    "name": "Wolf"
+  },
+  "lock-ux-15-03-hells": {
+    "code": "UX-15-03",
+    "name": "Hells"
+  },
+  "lock-ux-18-03-pegasus": {
+    "code": "UX-18-03",
+    "name": "Pegasus"
+  },
+  "lock-ux-18-04-sol": {
+    "code": "UX-18-04",
+    "name": "Sol"
+  },
+  "main-bx-50-05-flame": {
+    "code": "BX-50-05",
+    "name": "Flame"
+  },
+  "main-bx-50-06-reaper": {
+    "code": "BX-50-06",
+    "name": "Reaper"
+  },
+  "main-bx-55-03-fang": {
+    "code": "BX-55-03",
+    "name": "Fang"
+  },
+  "main-bx-55-04-blast": {
+    "code": "BX-55-04",
+    "name": "Blast"
+  },
+  "main-bxc-13-arc": {
+    "code": "BXC-13",
+    "name": "Arc"
+  },
+  "main-bxc-19-b-blitz": {
+    "code": "BXC-19",
+    "name": "B/Blitz"
+  },
+  "main-bxc-21-hunt": {
+    "code": "BXC-21",
+    "name": "Hunt"
+  },
+  "main-bxg-38-fang": {
+    "code": "BXG-38",
+    "name": "Fang"
+  },
+  "main-bxg-43-arc": {
+    "code": "BXG-43",
+    "name": "Arc"
+  },
+  "main-bxg-45-blast": {
+    "code": "BXG-45",
+    "name": "Blast"
+  },
+  "main-bxg-51-brave": {
+    "code": "BXG-51",
+    "name": "Brave"
+  },
+  "main-bxg-57-01-arc": {
+    "code": "BXG-57-01",
+    "name": "Arc"
+  },
+  "main-bxg-57-02-brave": {
+    "code": "BXG-57-02",
+    "name": "Brave"
+  },
+  "main-bxg-57-03-brush": {
+    "code": "BXG-57-03",
+    "name": "Brush"
+  },
+  "main-bxg-64-b-blitz": {
+    "code": "BXG-64",
+    "name": "B/Blitz"
+  },
+  "main-bxg-65-volt": {
+    "code": "BXG-65",
+    "name": "Volt"
+  },
+  "main-bxg-70-01-f-rage": {
+    "code": "BXG-70-01",
+    "name": "F/Rage"
+  },
+  "main-bxg-79-fort": {
+    "code": "BXG-79",
+    "name": "Fort"
+  },
+  "main-bxg-80-wriggle": {
+    "code": "BXG-80",
+    "name": "Wriggle"
+  },
+  "main-bxg-81-antlers": {
+    "code": "BXG-81",
+    "name": "Antlers"
+  },
+  "main-bxh-14-volt": {
+    "code": "BXH-14",
+    "name": "Volt"
+  },
+  "main-bxh-15-dark": {
+    "code": "BXH-15",
+    "name": "Dark"
+  },
+  "main-bxh-16-01-brave": {
+    "code": "BXH-16-01",
+    "name": "Brave"
+  },
+  "main-bxh-16-02-brave": {
+    "code": "BXH-16-02",
+    "name": "Brave"
+  },
+  "main-bxh-16-03-brave": {
+    "code": "BXH-16-03",
+    "name": "Brave"
+  },
+  "main-bxh-22-f-rage": {
+    "code": "BXH-22",
+    "name": "F/Rage"
+  },
+  "main-bxh-23-brave": {
+    "code": "BXH-23",
+    "name": "Brave"
+  },
+  "main-cx-01-brave": {
+    "code": "CX-01",
+    "name": "Brave"
+  },
+  "main-cx-02-arc": {
+    "code": "CX-02",
+    "name": "Arc"
+  },
+  "main-cx-03-dark": {
+    "code": "CX-03",
+    "name": "Dark"
+  },
+  "main-cx-04-01-brave": {
+    "code": "CX-04-01",
+    "name": "Brave"
+  },
+  "main-cx-04-02-dark": {
+    "code": "CX-04-02",
+    "name": "Dark"
+  },
+  "main-cx-05-01-reaper": {
+    "code": "CX-05-01",
+    "name": "Reaper"
+  },
+  "main-cx-05-02-reaper": {
+    "code": "CX-05-02",
+    "name": "Reaper"
+  },
+  "main-cx-05-03-arc": {
+    "code": "CX-05-03",
+    "name": "Arc"
+  },
+  "main-cx-06-01-brush": {
+    "code": "CX-06-01",
+    "name": "Brush"
+  },
+  "main-cx-06-02-brush": {
+    "code": "CX-06-02",
+    "name": "Brush"
+  },
+  "main-cx-06-03-brush": {
+    "code": "CX-06-03",
+    "name": "Brush"
+  },
+  "main-cx-07-blast": {
+    "code": "CX-07",
+    "name": "Blast"
+  },
+  "main-cx-08-01-flame": {
+    "code": "CX-08-01",
+    "name": "Flame"
+  },
+  "main-cx-08-02-flame": {
+    "code": "CX-08-02",
+    "name": "Flame"
+  },
+  "main-cx-08-03-dark": {
+    "code": "CX-08-03",
+    "name": "Dark"
+  },
+  "main-cx-09-eclipse": {
+    "code": "CX-09",
+    "name": "Eclipse"
+  },
+  "main-cx-10-hunt": {
+    "code": "CX-10",
+    "name": "Hunt"
+  },
+  "main-cx-11-01-might": {
+    "code": "CX-11-01",
+    "name": "Might"
+  },
+  "main-cx-12-flare": {
+    "code": "CX-12",
+    "name": "Flare"
+  },
+  "main-cx-13-b-blitz": {
+    "code": "CX-13",
+    "name": "B/Blitz"
+  },
+  "main-cx-14-g-fortress": {
+    "code": "CX-14",
+    "name": "G/Fortress"
+  },
+  "main-cx-15-f-rage": {
+    "code": "CX-15",
+    "name": "F/Rage"
+  },
+  "main-cx-16-b-blitz": {
+    "code": "CX-16",
+    "name": "B/Blitz"
+  },
+  "main-cx-17-01-p-delta": {
+    "code": "CX-17-01",
+    "name": "P/Delta"
+  },
+  "main-cx-17-02-p-delta": {
+    "code": "CX-17-02",
+    "name": "P/Delta"
+  },
+  "main-cx-18-01-o-whip": {
+    "code": "CX-18-01",
+    "name": "O/Whip"
+  },
+  "main-cx-18-02-o-whip": {
+    "code": "CX-18-02",
+    "name": "O/Whip"
+  },
+  "main-cx-18-03-o-whip": {
+    "code": "CX-18-03",
+    "name": "O/Whip"
+  },
+  "main-cx-19-01-t-tread": {
+    "code": "CX-19-01",
+    "name": "T/Tread"
+  },
+  "main-cx-19-02-t-tread": {
+    "code": "CX-19-02",
+    "name": "T/Tread"
+  },
+  "main-cx-19-03-t-tread": {
+    "code": "CX-19-03",
+    "name": "T/Tread"
+  },
+  "main-cx-20-01-w-force": {
+    "code": "CX-20-01",
+    "name": "W/Force"
+  },
+  "main-g1677-courage": {
+    "code": "G1677",
+    "name": "Courage"
+  },
+  "main-g1678-reaper": {
+    "code": "G1678",
+    "name": "Reaper"
+  },
+  "main-g1679-arc": {
+    "code": "G1679",
+    "name": "Arc"
+  },
+  "main-g1680-dark": {
+    "code": "G1680",
+    "name": "Dark"
+  },
+  "main-g1681-brush": {
+    "code": "G1681",
+    "name": "Brush"
+  },
+  "main-g1682-fort": {
+    "code": "G1682",
+    "name": "Fort"
+  },
+  "main-g1683-wriggle": {
+    "code": "G1683",
+    "name": "Wriggle"
+  },
+  "main-g1684-antlers": {
+    "code": "G1684",
+    "name": "Antlers"
+  },
+  "main-g2350-blast": {
+    "code": "G2350",
+    "name": "Blast"
+  },
+  "main-g2746-reaper": {
+    "code": "G2746",
+    "name": "Reaper"
+  },
+  "main-g2747-flame": {
+    "code": "G2747",
+    "name": "Flame"
+  },
+  "main-g2748-fang": {
+    "code": "G2748",
+    "name": "Fang"
+  },
+  "main-g2752-p-delta": {
+    "code": "G2752",
+    "name": "P/Delta"
+  },
+  "main-g3028-03-might": {
+    "code": "G3028-03",
+    "name": "Might"
+  },
+  "main-g3084-05-fort": {
+    "code": "G3084-05",
+    "name": "Fort"
+  },
+  "main-g3084-06-wriggle": {
+    "code": "G3084-06",
+    "name": "Wriggle"
+  },
+  "main-g3607-01-courage": {
+    "code": "G3607-01",
+    "name": "Courage"
+  },
+  "main-g3607-02-arc": {
+    "code": "G3607-02",
+    "name": "Arc"
+  },
+  "main-g4562-f-rage": {
+    "code": "G4562",
+    "name": "F/Rage"
+  },
+  "main-g4563-g-armor": {
+    "code": "G4563",
+    "name": "G/Armor"
+  },
+  "main-g4565-t-tread": {
+    "code": "G4565",
+    "name": "T/Tread"
+  },
+  "main-g4566-o-whip": {
+    "code": "G4566",
+    "name": "O/Whip"
+  },
+  "main-g4572-b-blitz": {
+    "code": "G4572",
+    "name": "B/Blitz"
+  },
+  "main-g4706-01-hunt": {
+    "code": "G4706-01",
+    "name": "Hunt"
+  },
+  "main-ux-15-03-brave": {
+    "code": "UX-15-03",
+    "name": "Brave"
+  },
+  "main-ux-18-03-brush": {
+    "code": "UX-18-03",
+    "name": "Brush"
+  },
+  "main-ux-18-04-brave": {
+    "code": "UX-18-04",
+    "name": "Brave"
+  },
+  "metal-bxc-19-blitz": {
+    "code": "BXC-19",
+    "name": "Blitz"
+  },
+  "metal-bxg-64-blitz": {
+    "code": "BXG-64",
+    "name": "Blitz"
+  },
+  "metal-bxg-70-01-rage": {
+    "code": "BXG-70-01",
+    "name": "Rage"
+  },
+  "metal-bxh-22-rage": {
+    "code": "BXH-22",
+    "name": "Rage"
+  },
+  "metal-cx-13-blitz": {
+    "code": "CX-13",
+    "name": "Blitz"
+  },
+  "metal-cx-14-fortress": {
+    "code": "CX-14",
+    "name": "Fortress"
+  },
+  "metal-cx-15-rage": {
+    "code": "CX-15",
+    "name": "Rage"
+  },
+  "metal-cx-16-blitz": {
+    "code": "CX-16",
+    "name": "Blitz"
+  },
+  "metal-cx-17-01-delta": {
+    "code": "CX-17-01",
+    "name": "Delta"
+  },
+  "metal-cx-17-02-delta": {
+    "code": "CX-17-02",
+    "name": "Delta"
+  },
+  "metal-cx-18-01-whip": {
+    "code": "CX-18-01",
+    "name": "Whip"
+  },
+  "metal-cx-18-02-whip": {
+    "code": "CX-18-02",
+    "name": "Whip"
+  },
+  "metal-cx-18-03-whip": {
+    "code": "CX-18-03",
+    "name": "Whip"
+  },
+  "metal-cx-19-01-tread": {
+    "code": "CX-19-01",
+    "name": "Tread"
+  },
+  "metal-cx-19-02-tread": {
+    "code": "CX-19-02",
+    "name": "Tread"
+  },
+  "metal-cx-19-03-tread": {
+    "code": "CX-19-03",
+    "name": "Tread"
+  },
+  "metal-cx-20-01-force": {
+    "code": "CX-20-01",
+    "name": "Force"
+  },
+  "metal-g2750-hurricane": {
+    "code": "G2750",
+    "name": "Hurricane"
+  },
+  "metal-g2752-delta": {
+    "code": "G2752",
+    "name": "Delta"
+  },
+  "metal-g4562-rage": {
+    "code": "G4562",
+    "name": "Rage"
+  },
+  "metal-g4563-armor": {
+    "code": "G4563",
+    "name": "Armor"
+  },
+  "metal-g4565-tread": {
+    "code": "G4565",
+    "name": "Tread"
+  },
+  "metal-g4566-whip": {
+    "code": "G4566",
+    "name": "Whip"
+  },
+  "metal-g4572-blitz": {
+    "code": "G4572",
+    "name": "Blitz"
+  },
+  "over-bxc-19-b": {
+    "code": "BXC-19",
+    "name": "Break (B)"
+  },
+  "over-bxg-64-b": {
+    "code": "BXG-64",
+    "name": "Break (B)"
+  },
+  "over-bxg-70-01-f": {
+    "code": "BXG-70-01",
+    "name": "Flow (F)"
+  },
+  "over-bxg-70-11-f": {
+    "code": "BXG-70-11",
+    "name": "Flow (F)"
+  },
+  "over-bxh-22-f": {
+    "code": "BXH-22",
+    "name": "Flow (F)"
+  },
+  "over-cx-13-b": {
+    "code": "CX-13",
+    "name": "Break (B)"
+  },
+  "over-cx-14-g": {
+    "code": "CX-14",
+    "name": "Guard (G)"
+  },
+  "over-cx-15-f": {
+    "code": "CX-15",
+    "name": "Flow (F)"
+  },
+  "over-cx-16-b": {
+    "code": "CX-16",
+    "name": "Break (B)"
+  },
+  "over-cx-17-01-p": {
+    "code": "CX-17-01",
+    "name": "Peak (P)"
+  },
+  "over-cx-17-02-p": {
+    "code": "CX-17-02",
+    "name": "Peak (P)"
+  },
+  "over-cx-18-01-o": {
+    "code": "CX-18-01",
+    "name": "Outer (O)"
+  },
+  "over-cx-18-02-o": {
+    "code": "CX-18-02",
+    "name": "Outer (O)"
+  },
+  "over-cx-18-03-o": {
+    "code": "CX-18-03",
+    "name": "Outer (O)"
+  },
+  "over-cx-19-01-t": {
+    "code": "CX-19-01",
+    "name": "Tough (T)"
+  },
+  "over-cx-19-02-t": {
+    "code": "CX-19-02",
+    "name": "Tough (T)"
+  },
+  "over-cx-19-03-t": {
+    "code": "CX-19-03",
+    "name": "Tough (T)"
+  },
+  "over-cx-20-01-w": {
+    "code": "CX-20-01",
+    "name": "W"
+  },
+  "over-g2750-i": {
+    "code": "G2750",
+    "name": "I"
+  },
+  "over-g2752-p": {
+    "code": "G2752",
+    "name": "Peak (P)"
+  },
+  "over-g4562-f": {
+    "code": "G4562",
+    "name": "Flow (F)"
+  },
+  "over-g4563-g": {
+    "code": "G4563",
+    "name": "Guard (G)"
+  },
+  "over-g4565-t": {
+    "code": "G4565",
+    "name": "Tough (T)"
+  },
+  "over-g4566-o": {
+    "code": "G4566",
+    "name": "Outer (O)"
+  },
+  "over-g4572-b": {
+    "code": "G4572",
+    "name": "Break (B)"
   },
   "ratchet-0-60": {
     "code": "0-60",

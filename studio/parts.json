@@ -1,4 +1,1174 @@
 {
+  "assist-bx-50-05-d": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1089,
+    "radius": 24.011,
+    "datum": [
+      -0.2999,
+      2.1575,
+      0.3
+    ],
+    "grams": 5.9,
+    "source": "part"
+  },
+  "assist-bx-50-06-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "part"
+  },
+  "assist-bx-55-03-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "family"
+  },
+  "assist-bx-55-04-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "family"
+  },
+  "assist-bxc-13-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-bxc-14-j": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0555,
+    "radius": 23.03,
+    "datum": [
+      0.1644,
+      2.1575,
+      0.2
+    ],
+    "grams": 4.8,
+    "source": "part"
+  },
+  "assist-bxc-19-k": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.032,
+    "radius": 24.013,
+    "datum": [
+      0.5502,
+      2.1575,
+      0.2494
+    ],
+    "grams": 4.9,
+    "source": "part"
+  },
+  "assist-bxc-21-k": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.032,
+    "radius": 24.013,
+    "datum": [
+      0.5502,
+      2.1575,
+      0.2494
+    ],
+    "grams": 4.9,
+    "source": "family"
+  },
+  "assist-bxg-38-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "part"
+  },
+  "assist-bxg-43-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "part"
+  },
+  "assist-bxg-45-a": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0931,
+    "radius": 23.779,
+    "datum": [
+      0.3153,
+      2.1575,
+      1.0499
+    ],
+    "grams": 5.0,
+    "source": "part"
+  },
+  "assist-bxg-51-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-bxg-57-01-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "part"
+  },
+  "assist-bxg-57-02-a": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0931,
+    "radius": 23.779,
+    "datum": [
+      0.3153,
+      2.1575,
+      1.0499
+    ],
+    "grams": 5.0,
+    "source": "part"
+  },
+  "assist-bxg-57-03-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "part"
+  },
+  "assist-bxg-64-k": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.032,
+    "radius": 24.013,
+    "datum": [
+      0.5502,
+      2.1575,
+      0.2494
+    ],
+    "grams": 4.9,
+    "source": "family"
+  },
+  "assist-bxg-65-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "family"
+  },
+  "assist-bxg-70-01-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "family"
+  },
+  "assist-bxg-70-11-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "family"
+  },
+  "assist-bxg-79-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "part"
+  },
+  "assist-bxg-80-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-bxg-81-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "part"
+  },
+  "assist-bxh-00-01-g": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.035,
+    "radius": 24.052,
+    "datum": [
+      0.115,
+      2.1575,
+      0.0991
+    ],
+    "grams": 11.5,
+    "source": "family"
+  },
+  "assist-bxh-14-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-bxh-15-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "part"
+  },
+  "assist-bxh-16-01-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-bxh-16-02-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-bxh-16-03-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-bxh-22-e": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0908,
+    "radius": 24.045,
+    "datum": [
+      0.0997,
+      2.1575,
+      -0.3503
+    ],
+    "grams": 6.1,
+    "source": "part"
+  },
+  "assist-bxh-23-g": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0333,
+    "radius": 24.028,
+    "datum": [
+      0.0144,
+      2.1575,
+      -0.0
+    ],
+    "grams": 11.5,
+    "source": "part"
+  },
+  "assist-cx-01-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-cx-02-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "part"
+  },
+  "assist-cx-03-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "part"
+  },
+  "assist-cx-04-01-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "part"
+  },
+  "assist-cx-04-02-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "part"
+  },
+  "assist-cx-05-01-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "part"
+  },
+  "assist-cx-05-02-c": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0979,
+    "radius": 22.525,
+    "datum": [
+      0.5144,
+      2.1575,
+      0.0004
+    ],
+    "grams": 5.0,
+    "source": "part"
+  },
+  "assist-cx-05-03-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "part"
+  },
+  "assist-cx-06-01-j": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0555,
+    "radius": 23.03,
+    "datum": [
+      0.1644,
+      2.1575,
+      0.2
+    ],
+    "grams": 4.8,
+    "source": "part"
+  },
+  "assist-cx-06-02-j": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0555,
+    "radius": 23.03,
+    "datum": [
+      0.1644,
+      2.1575,
+      0.2
+    ],
+    "grams": 4.8,
+    "source": "part"
+  },
+  "assist-cx-06-03-j": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0555,
+    "radius": 23.03,
+    "datum": [
+      0.1644,
+      2.1575,
+      0.2
+    ],
+    "grams": 4.8,
+    "source": "part"
+  },
+  "assist-cx-07-a": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0931,
+    "radius": 23.779,
+    "datum": [
+      0.3153,
+      2.1575,
+      1.0499
+    ],
+    "grams": 5.0,
+    "source": "part"
+  },
+  "assist-cx-08-01-w": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1063,
+    "radius": 24.273,
+    "datum": [
+      0.1156,
+      2.1575,
+      0.0
+    ],
+    "grams": 7.1,
+    "source": "part"
+  },
+  "assist-cx-08-02-m": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0842,
+    "radius": 25.005,
+    "datum": [
+      -1.2999,
+      2.1575,
+      0.1
+    ],
+    "grams": 5.4,
+    "source": "part"
+  },
+  "assist-cx-08-03-w": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1063,
+    "radius": 24.273,
+    "datum": [
+      0.1156,
+      2.1575,
+      0.0
+    ],
+    "grams": 7.1,
+    "source": "part"
+  },
+  "assist-cx-09-d": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1097,
+    "radius": 24.019,
+    "datum": [
+      -0.3854,
+      2.1575,
+      -0.7
+    ],
+    "grams": 5.9,
+    "source": "part"
+  },
+  "assist-cx-10-f": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0843,
+    "radius": 25.236,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 5.8,
+    "source": "part"
+  },
+  "assist-cx-11-01-h": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0055,
+    "radius": 24.279,
+    "datum": [
+      0.0005,
+      2.1575,
+      0.0004
+    ],
+    "grams": 7.9,
+    "source": "part"
+  },
+  "assist-cx-12-z": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0845,
+    "radius": 24.026,
+    "datum": [
+      0.1644,
+      2.1575,
+      -0.2
+    ],
+    "grams": 6.7,
+    "source": "part"
+  },
+  "assist-cx-13-k": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.032,
+    "radius": 24.013,
+    "datum": [
+      0.5502,
+      2.1575,
+      0.2494
+    ],
+    "grams": 4.9,
+    "source": "part"
+  },
+  "assist-cx-14-v": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0615,
+    "radius": 24.0,
+    "datum": [
+      0.0006,
+      2.1575,
+      -0.0
+    ],
+    "grams": 5.3,
+    "source": "part"
+  },
+  "assist-cx-15-e": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0907,
+    "radius": 24.036,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.1001
+    ],
+    "grams": 6.1,
+    "source": "part"
+  },
+  "assist-cx-16-k": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.032,
+    "radius": 24.013,
+    "datum": [
+      0.5502,
+      2.1575,
+      0.2494
+    ],
+    "grams": 4.9,
+    "source": "part"
+  },
+  "assist-cx-17-01-o": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0497,
+    "radius": 23.524,
+    "datum": [
+      0.0503,
+      2.1575,
+      -0.1005
+    ],
+    "grams": 4.5,
+    "source": "part"
+  },
+  "assist-cx-17-02-o": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0633,
+    "radius": 23.665,
+    "datum": [
+      -0.0501,
+      2.1575,
+      -0.0501
+    ],
+    "grams": 4.5,
+    "source": "part"
+  },
+  "assist-cx-18-01-w": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1063,
+    "radius": 24.273,
+    "datum": [
+      0.1156,
+      2.1575,
+      0.0
+    ],
+    "grams": 7.1,
+    "source": "part"
+  },
+  "assist-cx-18-02-w": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1063,
+    "radius": 24.273,
+    "datum": [
+      0.1156,
+      2.1575,
+      0.0
+    ],
+    "grams": 7.1,
+    "source": "part"
+  },
+  "assist-cx-18-03-w": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1063,
+    "radius": 24.273,
+    "datum": [
+      0.1156,
+      2.1575,
+      0.0
+    ],
+    "grams": 7.1,
+    "source": "part"
+  },
+  "assist-cx-19-01-q": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0741,
+    "radius": 24.046,
+    "datum": [
+      0.1011,
+      2.1575,
+      0.8999
+    ],
+    "grams": 5.4,
+    "source": "median"
+  },
+  "assist-cx-19-02-q": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0741,
+    "radius": 24.046,
+    "datum": [
+      0.1011,
+      2.1575,
+      0.8999
+    ],
+    "grams": 5.4,
+    "source": "median"
+  },
+  "assist-cx-19-03-q": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0741,
+    "radius": 24.046,
+    "datum": [
+      0.1011,
+      2.1575,
+      0.8999
+    ],
+    "grams": 5.4,
+    "source": "median"
+  },
+  "assist-cx-20-01-h": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0055,
+    "radius": 24.279,
+    "datum": [
+      0.0005,
+      2.1575,
+      0.0004
+    ],
+    "grams": 7.9,
+    "source": "family"
+  },
+  "assist-g1677-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "family"
+  },
+  "assist-g1678-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "family"
+  },
+  "assist-g1679-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "family"
+  },
+  "assist-g1680-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "family"
+  },
+  "assist-g1681-j": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0555,
+    "radius": 23.03,
+    "datum": [
+      0.1644,
+      2.1575,
+      0.2
+    ],
+    "grams": 4.8,
+    "source": "family"
+  },
+  "assist-g1682-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "family"
+  },
+  "assist-g1683-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "family"
+  },
+  "assist-g1684-b": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0313,
+    "radius": 24.028,
+    "datum": [
+      0.05,
+      2.1575,
+      0.1009
+    ],
+    "grams": 5.2,
+    "source": "family"
+  },
+  "assist-g2350-a": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0931,
+    "radius": 23.779,
+    "datum": [
+      0.3153,
+      2.1575,
+      1.0499
+    ],
+    "grams": 5.0,
+    "source": "family"
+  },
+  "assist-g2746-c": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0979,
+    "radius": 22.525,
+    "datum": [
+      0.5144,
+      2.1575,
+      0.0004
+    ],
+    "grams": 5.0,
+    "source": "family"
+  },
+  "assist-g2747-w": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1063,
+    "radius": 24.273,
+    "datum": [
+      0.1156,
+      2.1575,
+      0.0
+    ],
+    "grams": 7.1,
+    "source": "family"
+  },
+  "assist-g2748-t": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1126,
+    "radius": 24.273,
+    "datum": [
+      0.1,
+      2.1575,
+      -0.05
+    ],
+    "grams": 5.6,
+    "source": "family"
+  },
+  "assist-g2750-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "family"
+  },
+  "assist-g2752-o": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0497,
+    "radius": 23.524,
+    "datum": [
+      0.0503,
+      2.1575,
+      -0.1005
+    ],
+    "grams": 4.5,
+    "source": "family"
+  },
+  "assist-g3028-03-h": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0055,
+    "radius": 24.279,
+    "datum": [
+      0.0005,
+      2.1575,
+      0.0004
+    ],
+    "grams": 7.9,
+    "source": "family"
+  },
+  "assist-g3084-05-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "family"
+  },
+  "assist-g3084-06-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "family"
+  },
+  "assist-g3607-01-s": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0785,
+    "radius": 23.741,
+    "datum": [
+      0.0003,
+      2.1575,
+      0.4505
+    ],
+    "grams": 4.6,
+    "source": "family"
+  },
+  "assist-g3607-02-r": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": -0.0338,
+    "radius": 23.773,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.0
+    ],
+    "grams": 4.7,
+    "source": "family"
+  },
+  "assist-g4562-e": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0907,
+    "radius": 24.036,
+    "datum": [
+      0.0001,
+      2.1575,
+      -0.1001
+    ],
+    "grams": 6.1,
+    "source": "family"
+  },
+  "assist-g4563-v": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0615,
+    "radius": 24.0,
+    "datum": [
+      0.0006,
+      2.1575,
+      -0.0
+    ],
+    "grams": 5.3,
+    "source": "family"
+  },
+  "assist-g4565-q": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0741,
+    "radius": 24.046,
+    "datum": [
+      0.1011,
+      2.1575,
+      0.8999
+    ],
+    "grams": 5.4,
+    "source": "median"
+  },
+  "assist-g4566-w": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.1063,
+    "radius": 24.273,
+    "datum": [
+      0.1156,
+      2.1575,
+      0.0
+    ],
+    "grams": 7.1,
+    "source": "family"
+  },
+  "assist-g4572-k": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.032,
+    "radius": 24.013,
+    "datum": [
+      0.5502,
+      2.1575,
+      0.2494
+    ],
+    "grams": 4.9,
+    "source": "family"
+  },
+  "assist-g4706-01-f": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0449,
+    "radius": 25.289,
+    "datum": [
+      0.05,
+      2.1575,
+      0.65
+    ],
+    "grams": 5.8,
+    "source": "family"
+  },
+  "assist-ux-15-03-j": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0555,
+    "radius": 23.03,
+    "datum": [
+      0.1644,
+      2.1575,
+      0.2
+    ],
+    "grams": 4.8,
+    "source": "part"
+  },
+  "assist-ux-18-03-m": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0841,
+    "radius": 25.024,
+    "datum": [
+      -0.7995,
+      2.1575,
+      -0.8496
+    ],
+    "grams": 5.4,
+    "source": "part"
+  },
+  "assist-ux-18-04-c": {
+    "minY": -2.5375,
+    "maxY": 2.5375,
+    "surfaceY": 0.0979,
+    "radius": 22.525,
+    "datum": [
+      0.5144,
+      2.1575,
+      0.0004
+    ],
+    "grams": 5.0,
+    "source": "part"
+  },
   "bit-a": {
     "minY": -13.099,
     "maxY": 13.099,
@@ -3063,6 +4233,3730 @@
     "radius": 27.915,
     "grams": 37.0,
     "source": "median"
+  },
+  "hasbro-f9584-dranzer-spiral": {
+    "minY": -5.1965,
+    "maxY": 5.1965,
+    "surfaceY": 0.4615,
+    "radius": 25.52,
+    "datum": [
+      -0.0856,
+      4.9281,
+      -0.0
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-f9585-dranzer-spiral": {
+    "minY": -5.1962,
+    "maxY": 5.1962,
+    "surfaceY": 0.4591,
+    "radius": 25.526,
+    "datum": [
+      0.2995,
+      4.9277,
+      -0.0992
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-f9588-02-tusk-mammoth": {
+    "minY": -5.1937,
+    "maxY": 5.1937,
+    "surfaceY": 0.5494,
+    "radius": 25.54,
+    "datum": [
+      0.0643,
+      4.9246,
+      0.25
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0188-steel-samurai": {
+    "minY": -5.1924,
+    "maxY": 5.1924,
+    "surfaceY": 0.488,
+    "radius": 25.521,
+    "datum": [
+      -0.4001,
+      4.9241,
+      0.3003
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0190-01-knife-shinobi": {
+    "minY": -5.194,
+    "maxY": 5.194,
+    "surfaceY": 0.4613,
+    "radius": 25.543,
+    "datum": [
+      0.0501,
+      4.9257,
+      -0.05
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0195-talon-ptera": {
+    "minY": -5.1821,
+    "maxY": 5.1821,
+    "surfaceY": 0.4776,
+    "radius": 25.535,
+    "datum": [
+      -0.1357,
+      4.9137,
+      -0.0501
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0198-01-yell-kong": {
+    "minY": -5.225,
+    "maxY": 5.225,
+    "surfaceY": 0.7106,
+    "radius": 25.535,
+    "datum": [
+      0.0144,
+      4.955,
+      -0.1
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0199-01-bite-croc": {
+    "minY": -5.183,
+    "maxY": 5.183,
+    "surfaceY": 0.4379,
+    "radius": 25.552,
+    "datum": [
+      0.05,
+      4.9133,
+      -0.3
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0199-02-sting-unicorn": {
+    "minY": -5.1915,
+    "maxY": 5.1915,
+    "surfaceY": 0.5244,
+    "radius": 25.515,
+    "datum": [
+      0.4503,
+      4.9241,
+      -0.1501
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0284-roar-tyranno": {
+    "minY": -5.1687,
+    "maxY": 5.1687,
+    "surfaceY": 0.5535,
+    "radius": 25.513,
+    "datum": [
+      -0.6856,
+      4.9,
+      -0.4
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g0286-savage-bear": {
+    "minY": -5.194,
+    "maxY": 5.194,
+    "surfaceY": 0.5177,
+    "radius": 25.56,
+    "datum": [
+      0.0144,
+      4.9257,
+      -0.15
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1542-02-knife-shinobi": {
+    "minY": -5.194,
+    "maxY": 5.194,
+    "surfaceY": 0.4613,
+    "radius": 25.543,
+    "datum": [
+      0.0501,
+      4.9257,
+      -0.05
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1682-fort-hornet-r": {
+    "minY": -5.0863,
+    "maxY": 5.0863,
+    "surfaceY": 0.5029,
+    "radius": 25.514,
+    "datum": [
+      0.0499,
+      4.818,
+      -0.0722
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1683-wriggle-kraken-s": {
+    "minY": -5.1899,
+    "maxY": 5.1899,
+    "surfaceY": 0.424,
+    "radius": 25.506,
+    "datum": [
+      0.0,
+      4.9223,
+      -0.05
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1684-antler-stag-b": {
+    "minY": -5.1851,
+    "maxY": 5.1851,
+    "surfaceY": 0.4672,
+    "radius": 25.52,
+    "datum": [
+      -0.1499,
+      4.9169,
+      -0.4492
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1686-01-pearl-tiger": {
+    "minY": -5.1675,
+    "maxY": 5.1675,
+    "surfaceY": 0.5048,
+    "radius": 25.52,
+    "datum": [
+      -0.1501,
+      4.8986,
+      0.1998
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1686-02-gill-shark": {
+    "minY": -5.1929,
+    "maxY": 5.1929,
+    "surfaceY": 0.509,
+    "radius": 25.532,
+    "datum": [
+      -0.8,
+      4.9245,
+      -0.0498
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1688-01-tackle-goat": {
+    "minY": -5.1293,
+    "maxY": 5.1293,
+    "surfaceY": 0.5307,
+    "radius": 25.54,
+    "datum": [
+      0.0145,
+      4.8604,
+      0.05
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1692-01-bumblebee": {
+    "minY": -5.138,
+    "maxY": 5.138,
+    "surfaceY": 0.5475,
+    "radius": 25.538,
+    "datum": [
+      -0.086,
+      4.8697,
+      0.3001
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1692-02-shockwave": {
+    "minY": -5.1333,
+    "maxY": 5.1333,
+    "surfaceY": 0.5193,
+    "radius": 25.554,
+    "datum": [
+      -0.1004,
+      4.8633,
+      0.75
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1751-buster-dran": {
+    "minY": -5.1961,
+    "maxY": 5.1961,
+    "surfaceY": 0.358,
+    "radius": 25.535,
+    "datum": [
+      0.6501,
+      4.9282,
+      0.0503
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1754-yell-kong": {
+    "minY": -5.225,
+    "maxY": 5.225,
+    "surfaceY": 0.7122,
+    "radius": 25.547,
+    "datum": [
+      0.0501,
+      4.955,
+      0.0001
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g1940-01-cutter-shinobi": {
+    "minY": -8.0202,
+    "maxY": 8.0202,
+    "surfaceY": 1.8223,
+    "radius": 25.517,
+    "datum": [
+      0.1,
+      2.101,
+      0.0505
+    ],
+    "grams": 43.1,
+    "source": "median",
+    "integrated": true
+  },
+  "hasbro-g1940-02-rampart-aegis": {
+    "minY": -7.9108,
+    "maxY": 7.9108,
+    "surfaceY": 1.6575,
+    "radius": 25.54,
+    "datum": [
+      -0.0499,
+      1.9925,
+      0.6
+    ],
+    "grams": 43.1,
+    "source": "median",
+    "integrated": true
+  },
+  "hasbro-g2733-gust-bat": {
+    "minY": -5.1956,
+    "maxY": 5.1956,
+    "surfaceY": 0.5057,
+    "radius": 25.534,
+    "datum": [
+      0.4001,
+      4.9272,
+      -0.7002
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g2738-stun-medusa": {
+    "minY": -5.1781,
+    "maxY": 5.1781,
+    "surfaceY": 0.5812,
+    "radius": 25.535,
+    "datum": [
+      -0.5,
+      4.91,
+      -0.4499
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g2748-fang-leon-t": {
+    "minY": -5.1277,
+    "maxY": 5.1277,
+    "surfaceY": 0.5536,
+    "radius": 25.567,
+    "datum": [
+      0.0003,
+      4.8595,
+      0.1503
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g2750-hurricane-enlil-is": {
+    "minY": -5.1646,
+    "maxY": 5.1646,
+    "surfaceY": 0.4083,
+    "radius": 25.504,
+    "datum": [
+      0.4147,
+      4.8968,
+      -0.15
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g2755-01-hack-viking": {
+    "minY": -5.1769,
+    "maxY": 5.1769,
+    "surfaceY": 0.499,
+    "radius": 25.538,
+    "datum": [
+      0.0501,
+      4.9084,
+      -1.8007
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g2759-01-clamp-crab": {
+    "minY": -5.137,
+    "maxY": 5.137,
+    "surfaceY": 0.3636,
+    "radius": 25.514,
+    "datum": [
+      -0.05,
+      4.8689,
+      -0.0
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3061-01-grogu": {
+    "minY": -5.1847,
+    "maxY": 5.1847,
+    "surfaceY": 0.4929,
+    "radius": 25.526,
+    "datum": [
+      0.2509,
+      4.9162,
+      -0.0
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3061-02-snowtrooper": {
+    "minY": -5.1388,
+    "maxY": 5.1388,
+    "surfaceY": 0.5595,
+    "radius": 25.537,
+    "datum": [
+      0.0655,
+      4.8705,
+      0.5505
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3063-01-mister-fantastic": {
+    "minY": -5.1403,
+    "maxY": 5.1403,
+    "surfaceY": 0.5419,
+    "radius": 25.532,
+    "datum": [
+      -0.4352,
+      4.8704,
+      0.9004
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3063-02-doctor-doom": {
+    "minY": -5.1942,
+    "maxY": 5.1942,
+    "surfaceY": 0.5031,
+    "radius": 25.507,
+    "datum": [
+      0.0001,
+      4.9252,
+      -0.2997
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3064-01-spider-man": {
+    "minY": -5.1965,
+    "maxY": 5.1965,
+    "surfaceY": 0.4803,
+    "radius": 25.533,
+    "datum": [
+      -0.1356,
+      4.9285,
+      1.1501
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3064-02-hulk": {
+    "minY": -5.1362,
+    "maxY": 5.1362,
+    "surfaceY": 0.508,
+    "radius": 25.504,
+    "datum": [
+      0.0001,
+      4.8675,
+      0.6497
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3084-01-pearl-tiger": {
+    "minY": -5.1675,
+    "maxY": 5.1675,
+    "surfaceY": 0.5048,
+    "radius": 25.52,
+    "datum": [
+      -0.1501,
+      4.8986,
+      0.1998
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3084-02-gill-shark": {
+    "minY": -5.1929,
+    "maxY": 5.1929,
+    "surfaceY": 0.509,
+    "radius": 25.532,
+    "datum": [
+      -0.8,
+      4.9245,
+      -0.0498
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3084-05-fort-hornet-r": {
+    "minY": -5.0863,
+    "maxY": 5.0863,
+    "surfaceY": 0.5029,
+    "radius": 25.514,
+    "datum": [
+      0.0499,
+      4.818,
+      -0.0722
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3084-06-wriggle-kraken-s": {
+    "minY": -5.1899,
+    "maxY": 5.1899,
+    "surfaceY": 0.424,
+    "radius": 25.506,
+    "datum": [
+      0.0,
+      4.9223,
+      -0.05
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3392-ridge-triceratops": {
+    "minY": -5.1875,
+    "maxY": 5.1875,
+    "surfaceY": 0.4511,
+    "radius": 25.52,
+    "datum": [
+      0.2645,
+      4.9184,
+      0.3994
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3607-01-afc-courage-s": {
+    "minY": -5.1518,
+    "maxY": 5.1518,
+    "surfaceY": 0.4101,
+    "radius": 25.524,
+    "datum": [
+      -0.4356,
+      4.884,
+      1.2223
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3607-02-nfc-arc-r": {
+    "minY": -5.1652,
+    "maxY": 5.1652,
+    "surfaceY": 0.4646,
+    "radius": 25.528,
+    "datum": [
+      0.0001,
+      4.897,
+      -0.0
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3611-buster-dran": {
+    "minY": -5.1769,
+    "maxY": 5.1769,
+    "surfaceY": 0.4111,
+    "radius": 25.549,
+    "datum": [
+      0.0001,
+      4.9073,
+      0.05
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3745-01-cutter-shinobi": {
+    "minY": -8.0212,
+    "maxY": 8.0212,
+    "surfaceY": 1.9031,
+    "radius": 25.519,
+    "datum": [
+      0.0144,
+      2.1029,
+      0.0501
+    ],
+    "grams": 43.1,
+    "source": "median",
+    "integrated": true
+  },
+  "hasbro-g3745-02-rampart-aegis": {
+    "minY": -7.9104,
+    "maxY": 7.9104,
+    "surfaceY": 1.7084,
+    "radius": 25.524,
+    "datum": [
+      0.0001,
+      1.992,
+      0.35
+    ],
+    "grams": 43.1,
+    "source": "median",
+    "integrated": true
+  },
+  "hasbro-g3797-01-optimus-prime": {
+    "minY": -5.1443,
+    "maxY": 5.1443,
+    "surfaceY": 0.5701,
+    "radius": 25.516,
+    "datum": [
+      0.0,
+      4.8766,
+      0.0009
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g3797-02-bumblebee": {
+    "minY": -5.1447,
+    "maxY": 5.1447,
+    "surfaceY": 0.5816,
+    "radius": 25.537,
+    "datum": [
+      0.0143,
+      4.8763,
+      0.0998
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g4567-shatter-horus": {
+    "minY": -5.1976,
+    "maxY": 5.1976,
+    "surfaceY": 0.5149,
+    "radius": 25.535,
+    "datum": [
+      0.0001,
+      4.9277,
+      2.2
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g4569-glare-cyclops": {
+    "minY": -5.1901,
+    "maxY": 5.1901,
+    "surfaceY": 0.4652,
+    "radius": 25.535,
+    "datum": [
+      0.0143,
+      4.9217,
+      -0.45
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g4570-seize-jaguar": {
+    "minY": -7.9649,
+    "maxY": 7.9649,
+    "surfaceY": 1.6671,
+    "radius": 25.551,
+    "datum": [
+      0.1146,
+      2.0467,
+      0.1
+    ],
+    "grams": 43.1,
+    "source": "median",
+    "integrated": true
+  },
+  "hasbro-g4571-ring-aether": {
+    "minY": -5.0821,
+    "maxY": 5.0821,
+    "surfaceY": 0.5354,
+    "radius": 25.512,
+    "datum": [
+      -0.0856,
+      4.8139,
+      0.2504
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g4706-01-hunt-wolf-f": {
+    "minY": -5.1642,
+    "maxY": 5.1642,
+    "surfaceY": 0.4977,
+    "radius": 25.523,
+    "datum": [
+      0.1001,
+      4.8955,
+      0.1001
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "hasbro-g4706-03-pearl-tiger": {
+    "minY": -5.1675,
+    "maxY": 5.1675,
+    "surfaceY": 0.5048,
+    "radius": 25.52,
+    "datum": [
+      -0.1501,
+      4.8986,
+      0.1998
+    ],
+    "grams": 36.0,
+    "source": "median"
+  },
+  "lock-bx-50-05-wolf": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bx-50-06-cerberus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bx-55-03-leon": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-bx-55-04-fox": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-bxc-13-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxc-19-bahamut": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxc-21-kid": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "median"
+  },
+  "lock-bxg-38-leon": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-43-wizard": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-45-pegasus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-51-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-57-01-eva": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-57-02-eva": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-57-03-eva": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-64-bahamut": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-bxg-65-valkyrie": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.6804,
+    "radius": 12.27,
+    "datum": [
+      1.2154,
+      8.205,
+      1.1273
+    ],
+    "grams": 5.6,
+    "source": "family"
+  },
+  "lock-bxg-70-01-tiga": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "median"
+  },
+  "lock-bxg-70-11-tiga": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "median"
+  },
+  "lock-bxg-79-hornet": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-80-kraken": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxg-81-bucks": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxh-00-01-drake": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-bxh-14-valkyrie": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.6804,
+    "radius": 12.27,
+    "datum": [
+      1.2154,
+      8.205,
+      1.1273
+    ],
+    "grams": 5.6,
+    "source": "part"
+  },
+  "lock-bxh-15-perseus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxh-16-01-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxh-16-02-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxh-16-03-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxh-17-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxh-22-ragna": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-bxh-23-drake": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-01-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-02-wizard": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-03-perseus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-04-01-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-04-02-perseus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-05-01-hells": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-05-02-rhino": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-05-03-hells": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-06-01-fox": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-06-02-fox": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-06-03-fox": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-07-pegasus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-08-01-cerberus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-08-02-whale": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-08-03-cerberus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-09-sol": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-10-wolf": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-11-01-emperor": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.4616,
+    "radius": 12.27,
+    "datum": [
+      1.2154,
+      8.205,
+      1.1273
+    ],
+    "grams": 4.8,
+    "source": "part"
+  },
+  "lock-cx-12-phoenix": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-13-bahamut": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-14-knight": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-15-ragna": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-16-bahamut": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-17-01-unicorn": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-17-02-unicorn": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-18-01-brachio": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-18-02-brachio": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-18-03-brachio": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-19-01-croco": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-19-02-croco": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-19-03-croco": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-cx-20-01-phoenix": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1677-dran": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1678-incendio": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1679-wizard": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1680-perseus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1681-fox": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1682-hornet": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1683-kraken": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g1684-stag": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g2350-pegasus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g2746-rhino": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g2747-cerberus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g2748-leon": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g2750-enlil": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "median"
+  },
+  "lock-g2752-unicorn": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g3028-03-emperor": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.4616,
+    "radius": 12.27,
+    "datum": [
+      1.2154,
+      8.205,
+      1.1273
+    ],
+    "grams": 4.8,
+    "source": "family"
+  },
+  "lock-g3084-05-hornet": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g3084-06-kraken": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g3607-01-afc": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "median"
+  },
+  "lock-g3607-02-nfc": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "median"
+  },
+  "lock-g4562-ragna": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g4563-knight": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g4565-croc": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g4566-brachio": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g4572-bahamut": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-g4706-01-wolf": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "family"
+  },
+  "lock-ux-15-03-hells": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5383,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-ux-18-03-pegasus": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.5391,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "lock-ux-18-04-sol": {
+    "minY": -5.075,
+    "maxY": 5.075,
+    "surfaceY": 1.541,
+    "radius": 12.41,
+    "datum": [
+      1.2991,
+      8.205,
+      1.1643
+    ],
+    "grams": 1.7,
+    "source": "part"
+  },
+  "main-bx-50-05-flame": {
+    "minY": -3.4692,
+    "maxY": 3.4692,
+    "surfaceY": 0.1225,
+    "radius": 25.519,
+    "datum": [
+      0.2002,
+      7.3068,
+      0.4999
+    ],
+    "grams": 29.0,
+    "source": "part"
+  },
+  "main-bx-50-06-reaper": {
+    "minY": -3.4598,
+    "maxY": 3.4598,
+    "surfaceY": 0.1542,
+    "radius": 25.766,
+    "datum": [
+      0.1504,
+      7.298,
+      -0.1999
+    ],
+    "grams": 28.9,
+    "source": "part"
+  },
+  "main-bx-55-03-fang": {
+    "minY": -3.44,
+    "maxY": 3.44,
+    "surfaceY": 0.1894,
+    "radius": 25.177,
+    "datum": [
+      0.0003,
+      7.2777,
+      -0.0
+    ],
+    "grams": 30.3,
+    "source": "family"
+  },
+  "main-bx-55-04-blast": {
+    "minY": -3.4889,
+    "maxY": 3.4889,
+    "surfaceY": 0.12,
+    "radius": 25.162,
+    "datum": [
+      1.1001,
+      7.3255,
+      -0.8499
+    ],
+    "grams": 32.7,
+    "source": "family"
+  },
+  "main-bxc-13-arc": {
+    "minY": -3.4784,
+    "maxY": 3.4784,
+    "surfaceY": 0.1783,
+    "radius": 25.537,
+    "datum": [
+      0.0,
+      7.3162,
+      0.05
+    ],
+    "grams": 29.4,
+    "source": "part"
+  },
+  "main-bxc-19-b-blitz": {
+    "minY": -4.1007,
+    "maxY": 4.1007,
+    "surfaceY": -0.0708,
+    "radius": 25.639,
+    "datum": [
+      -0.5997,
+      7.7878,
+      0.4505
+    ],
+    "grams": 33.5,
+    "source": "family",
+    "split": [
+      "over-bxc-19-b",
+      "metal-bxc-19-blitz"
+    ]
+  },
+  "main-bxc-21-hunt": {
+    "minY": -3.4215,
+    "maxY": 3.4215,
+    "surfaceY": 0.1373,
+    "radius": 24.755,
+    "datum": [
+      -0.0355,
+      7.2588,
+      -0.0501
+    ],
+    "grams": 31.4,
+    "source": "family"
+  },
+  "main-bxg-38-fang": {
+    "minY": -3.44,
+    "maxY": 3.44,
+    "surfaceY": 0.1894,
+    "radius": 25.177,
+    "datum": [
+      0.0003,
+      7.2777,
+      -0.0
+    ],
+    "grams": 30.3,
+    "source": "part"
+  },
+  "main-bxg-43-arc": {
+    "minY": -3.4784,
+    "maxY": 3.4784,
+    "surfaceY": 0.1783,
+    "radius": 25.537,
+    "datum": [
+      0.0,
+      7.3162,
+      0.05
+    ],
+    "grams": 29.4,
+    "source": "part"
+  },
+  "main-bxg-45-blast": {
+    "minY": -3.4889,
+    "maxY": 3.4889,
+    "surfaceY": 0.12,
+    "radius": 25.162,
+    "datum": [
+      1.1001,
+      7.3255,
+      -0.8499
+    ],
+    "grams": 32.7,
+    "source": "part"
+  },
+  "main-bxg-51-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-bxg-57-01-arc": {
+    "minY": -3.4784,
+    "maxY": 3.4784,
+    "surfaceY": 0.1783,
+    "radius": 25.537,
+    "datum": [
+      0.0,
+      7.3162,
+      0.05
+    ],
+    "grams": 29.4,
+    "source": "part"
+  },
+  "main-bxg-57-02-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-bxg-57-03-brush": {
+    "minY": -3.2851,
+    "maxY": 3.2851,
+    "surfaceY": -0.1407,
+    "radius": 25.509,
+    "datum": [
+      0.6144,
+      7.3062,
+      -0.0002
+    ],
+    "grams": 30.4,
+    "source": "part"
+  },
+  "main-bxg-64-b-blitz": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": -0.0854,
+    "radius": 25.539,
+    "datum": [
+      -0.2503,
+      7.7878,
+      0.1003
+    ],
+    "grams": 33.5,
+    "source": "family",
+    "split": [
+      "over-bxg-64-b",
+      "metal-bxg-64-blitz"
+    ]
+  },
+  "main-bxg-65-volt": {
+    "minY": -3.4717,
+    "maxY": 3.4717,
+    "surfaceY": 0.2124,
+    "radius": 26.025,
+    "datum": [
+      -0.1357,
+      7.3097,
+      0.9999
+    ],
+    "grams": 31.2,
+    "source": "family"
+  },
+  "main-bxg-70-01-f-rage": {
+    "minY": -4.1002,
+    "maxY": 4.1002,
+    "surfaceY": -0.0227,
+    "radius": 25.803,
+    "datum": [
+      0.0147,
+      7.787,
+      0.0224
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-bxg-70-01-f",
+      "metal-bxg-70-01-rage"
+    ]
+  },
+  "main-bxg-79-fort": {
+    "minY": -3.3977,
+    "maxY": 3.3977,
+    "surfaceY": 0.0591,
+    "radius": 25.529,
+    "datum": [
+      -0.0,
+      7.2348,
+      -0.0501
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-bxg-80-wriggle": {
+    "minY": -3.3438,
+    "maxY": 3.3438,
+    "surfaceY": 0.2008,
+    "radius": 25.528,
+    "datum": [
+      0.0642,
+      7.1817,
+      -0.05
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-bxg-81-antlers": {
+    "minY": -3.4575,
+    "maxY": 3.4575,
+    "surfaceY": 0.1028,
+    "radius": 25.529,
+    "datum": [
+      -0.3999,
+      7.2947,
+      -0.249
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-bxh-14-volt": {
+    "minY": -3.4717,
+    "maxY": 3.4717,
+    "surfaceY": 0.2124,
+    "radius": 26.025,
+    "datum": [
+      -0.1357,
+      7.3097,
+      0.9999
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-bxh-15-dark": {
+    "minY": -3.4597,
+    "maxY": 3.4597,
+    "surfaceY": 0.0601,
+    "radius": 25.829,
+    "datum": [
+      -0.0998,
+      7.2973,
+      -1.1508
+    ],
+    "grams": 30.3,
+    "source": "part"
+  },
+  "main-bxh-16-01-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-bxh-16-02-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-bxh-16-03-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-bxh-22-f-rage": {
+    "minY": -4.1009,
+    "maxY": 4.1009,
+    "surfaceY": 0.0119,
+    "radius": 25.818,
+    "datum": [
+      -0.0,
+      7.7878,
+      0.0008
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-bxh-22-f",
+      "metal-bxh-22-rage"
+    ]
+  },
+  "main-bxh-23-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-cx-01-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-cx-02-arc": {
+    "minY": -3.4784,
+    "maxY": 3.4784,
+    "surfaceY": 0.1783,
+    "radius": 25.537,
+    "datum": [
+      0.0,
+      7.3162,
+      0.05
+    ],
+    "grams": 29.4,
+    "source": "part"
+  },
+  "main-cx-03-dark": {
+    "minY": -3.4597,
+    "maxY": 3.4597,
+    "surfaceY": 0.0601,
+    "radius": 25.829,
+    "datum": [
+      -0.0998,
+      7.2973,
+      -1.1508
+    ],
+    "grams": 30.3,
+    "source": "part"
+  },
+  "main-cx-04-01-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-cx-04-02-dark": {
+    "minY": -3.4597,
+    "maxY": 3.4597,
+    "surfaceY": 0.0601,
+    "radius": 25.829,
+    "datum": [
+      -0.0998,
+      7.2973,
+      -1.1508
+    ],
+    "grams": 30.3,
+    "source": "part"
+  },
+  "main-cx-05-01-reaper": {
+    "minY": -3.4598,
+    "maxY": 3.4598,
+    "surfaceY": 0.1542,
+    "radius": 25.766,
+    "datum": [
+      0.1504,
+      7.298,
+      -0.1999
+    ],
+    "grams": 28.9,
+    "source": "part"
+  },
+  "main-cx-05-02-reaper": {
+    "minY": -3.4598,
+    "maxY": 3.4598,
+    "surfaceY": 0.1542,
+    "radius": 25.766,
+    "datum": [
+      0.1504,
+      7.298,
+      -0.1999
+    ],
+    "grams": 28.9,
+    "source": "part"
+  },
+  "main-cx-05-03-arc": {
+    "minY": -3.4784,
+    "maxY": 3.4784,
+    "surfaceY": 0.1783,
+    "radius": 25.537,
+    "datum": [
+      0.0,
+      7.3162,
+      0.05
+    ],
+    "grams": 29.4,
+    "source": "part"
+  },
+  "main-cx-06-01-brush": {
+    "minY": -3.2851,
+    "maxY": 3.2851,
+    "surfaceY": -0.1407,
+    "radius": 25.509,
+    "datum": [
+      0.6144,
+      7.3062,
+      -0.0002
+    ],
+    "grams": 30.4,
+    "source": "part"
+  },
+  "main-cx-06-02-brush": {
+    "minY": -3.2851,
+    "maxY": 3.2851,
+    "surfaceY": -0.1407,
+    "radius": 25.509,
+    "datum": [
+      0.6144,
+      7.3062,
+      -0.0002
+    ],
+    "grams": 30.4,
+    "source": "part"
+  },
+  "main-cx-06-03-brush": {
+    "minY": -3.2851,
+    "maxY": 3.2851,
+    "surfaceY": -0.1407,
+    "radius": 25.509,
+    "datum": [
+      0.6144,
+      7.3062,
+      -0.0002
+    ],
+    "grams": 30.4,
+    "source": "part"
+  },
+  "main-cx-07-blast": {
+    "minY": -3.4889,
+    "maxY": 3.4889,
+    "surfaceY": 0.12,
+    "radius": 25.162,
+    "datum": [
+      1.1001,
+      7.3255,
+      -0.8499
+    ],
+    "grams": 32.7,
+    "source": "part"
+  },
+  "main-cx-08-01-flame": {
+    "minY": -3.4692,
+    "maxY": 3.4692,
+    "surfaceY": 0.1225,
+    "radius": 25.519,
+    "datum": [
+      0.2002,
+      7.3068,
+      0.4999
+    ],
+    "grams": 29.0,
+    "source": "part"
+  },
+  "main-cx-08-02-flame": {
+    "minY": -3.4692,
+    "maxY": 3.4692,
+    "surfaceY": 0.1225,
+    "radius": 25.519,
+    "datum": [
+      0.2002,
+      7.3068,
+      0.4999
+    ],
+    "grams": 29.0,
+    "source": "part"
+  },
+  "main-cx-08-03-dark": {
+    "minY": -3.4597,
+    "maxY": 3.4597,
+    "surfaceY": 0.0601,
+    "radius": 25.829,
+    "datum": [
+      -0.0998,
+      7.2973,
+      -1.1508
+    ],
+    "grams": 30.3,
+    "source": "part"
+  },
+  "main-cx-09-eclipse": {
+    "minY": -3.5067,
+    "maxY": 3.5067,
+    "surfaceY": 0.1122,
+    "radius": 25.04,
+    "datum": [
+      -0.784,
+      7.3429,
+      -0.35
+    ],
+    "grams": 32.2,
+    "source": "part"
+  },
+  "main-cx-10-hunt": {
+    "minY": -3.4215,
+    "maxY": 3.4215,
+    "surfaceY": 0.1373,
+    "radius": 24.755,
+    "datum": [
+      -0.0355,
+      7.2588,
+      -0.0501
+    ],
+    "grams": 31.4,
+    "source": "part"
+  },
+  "main-cx-11-01-might": {
+    "minY": -3.4573,
+    "maxY": 3.4573,
+    "surfaceY": 0.1302,
+    "radius": 25.345,
+    "datum": [
+      -0.0499,
+      7.2949,
+      -0.0
+    ],
+    "grams": 33.2,
+    "source": "part"
+  },
+  "main-cx-12-flare": {
+    "minY": -3.4573,
+    "maxY": 3.4573,
+    "surfaceY": 0.1581,
+    "radius": 25.028,
+    "datum": [
+      -0.4999,
+      7.2947,
+      0.7
+    ],
+    "grams": 30.9,
+    "source": "part"
+  },
+  "main-cx-13-b-blitz": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": -0.0994,
+    "radius": 25.539,
+    "datum": [
+      -0.2861,
+      7.7878,
+      0.1002
+    ],
+    "grams": 33.5,
+    "source": "family",
+    "split": [
+      "over-cx-13-b",
+      "metal-cx-13-blitz"
+    ]
+  },
+  "main-cx-14-g-fortress": {
+    "minY": -4.0786,
+    "maxY": 4.0786,
+    "surfaceY": -0.0961,
+    "radius": 25.27,
+    "datum": [
+      0.0003,
+      7.7653,
+      -0.5001
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-cx-14-g",
+      "metal-cx-14-fortress"
+    ]
+  },
+  "main-cx-15-f-rage": {
+    "minY": -4.1002,
+    "maxY": 4.1002,
+    "surfaceY": -0.0227,
+    "radius": 25.803,
+    "datum": [
+      0.0147,
+      7.787,
+      0.0224
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-cx-15-f",
+      "metal-cx-15-rage"
+    ]
+  },
+  "main-cx-16-b-blitz": {
+    "minY": -4.1007,
+    "maxY": 4.1007,
+    "surfaceY": -0.0938,
+    "radius": 25.549,
+    "datum": [
+      -0.2365,
+      7.7878,
+      0.1496
+    ],
+    "grams": 33.5,
+    "source": "family",
+    "split": [
+      "over-cx-16-b",
+      "metal-cx-16-blitz"
+    ]
+  },
+  "main-cx-17-01-p-delta": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": -0.0825,
+    "radius": 25.537,
+    "datum": [
+      -0.7499,
+      7.7878,
+      0.3996
+    ],
+    "grams": 31.3,
+    "source": "family",
+    "split": [
+      "over-cx-17-01-p",
+      "metal-cx-17-01-delta"
+    ]
+  },
+  "main-cx-17-02-p-delta": {
+    "minY": -4.0895,
+    "maxY": 4.0895,
+    "surfaceY": -0.0354,
+    "radius": 25.601,
+    "datum": [
+      -0.4501,
+      7.7762,
+      0.8496
+    ],
+    "grams": 31.3,
+    "source": "family",
+    "split": [
+      "over-cx-17-02-p",
+      "metal-cx-17-02-delta"
+    ]
+  },
+  "main-cx-18-01-o-whip": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": 0.0074,
+    "radius": 25.782,
+    "datum": [
+      0.05,
+      7.7878,
+      0.3498
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-cx-18-01-o",
+      "metal-cx-18-01-whip"
+    ]
+  },
+  "main-cx-18-02-o-whip": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": -0.0063,
+    "radius": 25.782,
+    "datum": [
+      0.0503,
+      7.7878,
+      -0.0
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-cx-18-02-o",
+      "metal-cx-18-02-whip"
+    ]
+  },
+  "main-cx-18-03-o-whip": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": 0.0014,
+    "radius": 25.775,
+    "datum": [
+      0.1001,
+      7.7878,
+      0.4
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-cx-18-03-o",
+      "metal-cx-18-03-whip"
+    ]
+  },
+  "main-cx-19-01-t-tread": {
+    "minY": -4.0486,
+    "maxY": 4.0486,
+    "surfaceY": 0.0264,
+    "radius": 25.528,
+    "datum": [
+      0.4143,
+      7.7355,
+      -0.0001
+    ],
+    "grams": 31.3,
+    "source": "median",
+    "split": [
+      "over-cx-19-01-t",
+      "metal-cx-19-01-tread"
+    ]
+  },
+  "main-cx-19-02-t-tread": {
+    "minY": -4.0488,
+    "maxY": 4.0488,
+    "surfaceY": 0.0204,
+    "radius": 25.537,
+    "datum": [
+      0.4644,
+      7.7356,
+      -0.0
+    ],
+    "grams": 31.3,
+    "source": "median",
+    "split": [
+      "over-cx-19-02-t",
+      "metal-cx-19-02-tread"
+    ]
+  },
+  "main-cx-19-03-t-tread": {
+    "minY": -4.0492,
+    "maxY": 4.0492,
+    "surfaceY": 0.0219,
+    "radius": 25.556,
+    "datum": [
+      -0.0997,
+      7.7355,
+      0.5001
+    ],
+    "grams": 31.3,
+    "source": "median",
+    "split": [
+      "over-cx-19-03-t",
+      "metal-cx-19-03-tread"
+    ]
+  },
+  "main-cx-20-01-w-force": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": 0.001,
+    "radius": 25.559,
+    "datum": [
+      -0.0003,
+      7.7878,
+      0.7502
+    ],
+    "grams": 31.3,
+    "source": "median",
+    "split": [
+      "over-cx-20-01-w",
+      "metal-cx-20-01-force"
+    ]
+  },
+  "main-g1677-courage": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "family"
+  },
+  "main-g1678-reaper": {
+    "minY": -3.4598,
+    "maxY": 3.4598,
+    "surfaceY": 0.1542,
+    "radius": 25.766,
+    "datum": [
+      0.1504,
+      7.298,
+      -0.1999
+    ],
+    "grams": 28.9,
+    "source": "family"
+  },
+  "main-g1679-arc": {
+    "minY": -3.4784,
+    "maxY": 3.4784,
+    "surfaceY": 0.1783,
+    "radius": 25.537,
+    "datum": [
+      0.0,
+      7.3162,
+      0.05
+    ],
+    "grams": 29.4,
+    "source": "family"
+  },
+  "main-g1680-dark": {
+    "minY": -3.4597,
+    "maxY": 3.4597,
+    "surfaceY": 0.0601,
+    "radius": 25.829,
+    "datum": [
+      -0.0998,
+      7.2973,
+      -1.1508
+    ],
+    "grams": 30.3,
+    "source": "family"
+  },
+  "main-g1681-brush": {
+    "minY": -3.2851,
+    "maxY": 3.2851,
+    "surfaceY": -0.1407,
+    "radius": 25.509,
+    "datum": [
+      0.6144,
+      7.3062,
+      -0.0002
+    ],
+    "grams": 30.4,
+    "source": "family"
+  },
+  "main-g1682-fort": {
+    "minY": -3.4029,
+    "maxY": 3.4029,
+    "surfaceY": 0.1496,
+    "radius": 25.54,
+    "datum": [
+      0.0514,
+      7.2407,
+      -0.1
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-g1683-wriggle": {
+    "minY": -3.5124,
+    "maxY": 3.5124,
+    "surfaceY": 0.1021,
+    "radius": 25.511,
+    "datum": [
+      0.0007,
+      7.3495,
+      -0.5498
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-g1684-antlers": {
+    "minY": -3.4914,
+    "maxY": 3.4914,
+    "surfaceY": 0.186,
+    "radius": 25.524,
+    "datum": [
+      -0.1495,
+      7.329,
+      -0.45
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-g2350-blast": {
+    "minY": -3.4889,
+    "maxY": 3.4889,
+    "surfaceY": 0.12,
+    "radius": 25.162,
+    "datum": [
+      1.1001,
+      7.3255,
+      -0.8499
+    ],
+    "grams": 32.7,
+    "source": "family"
+  },
+  "main-g2746-reaper": {
+    "minY": -3.4598,
+    "maxY": 3.4598,
+    "surfaceY": 0.1542,
+    "radius": 25.766,
+    "datum": [
+      0.1504,
+      7.298,
+      -0.1999
+    ],
+    "grams": 28.9,
+    "source": "family"
+  },
+  "main-g2747-flame": {
+    "minY": -3.4692,
+    "maxY": 3.4692,
+    "surfaceY": 0.1225,
+    "radius": 25.519,
+    "datum": [
+      0.2002,
+      7.3068,
+      0.4999
+    ],
+    "grams": 29.0,
+    "source": "family"
+  },
+  "main-g2748-fang": {
+    "minY": -3.44,
+    "maxY": 3.44,
+    "surfaceY": 0.1894,
+    "radius": 25.177,
+    "datum": [
+      0.0003,
+      7.2777,
+      -0.0
+    ],
+    "grams": 30.3,
+    "source": "family"
+  },
+  "main-g2752-p-delta": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": -0.0825,
+    "radius": 25.537,
+    "datum": [
+      -0.7499,
+      7.7878,
+      0.3996
+    ],
+    "grams": 31.3,
+    "source": "family",
+    "split": [
+      "over-g2752-p",
+      "metal-g2752-delta"
+    ]
+  },
+  "main-g3028-03-might": {
+    "minY": -3.4573,
+    "maxY": 3.4573,
+    "surfaceY": 0.1302,
+    "radius": 25.345,
+    "datum": [
+      -0.0499,
+      7.2949,
+      -0.0
+    ],
+    "grams": 33.2,
+    "source": "family"
+  },
+  "main-g3084-05-fort": {
+    "minY": -3.4029,
+    "maxY": 3.4029,
+    "surfaceY": 0.1496,
+    "radius": 25.54,
+    "datum": [
+      0.0514,
+      7.2407,
+      -0.1
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-g3084-06-wriggle": {
+    "minY": -3.5124,
+    "maxY": 3.5124,
+    "surfaceY": 0.1021,
+    "radius": 25.511,
+    "datum": [
+      0.0007,
+      7.3495,
+      -0.5498
+    ],
+    "grams": 30.4,
+    "source": "median"
+  },
+  "main-g3607-01-courage": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "family"
+  },
+  "main-g3607-02-arc": {
+    "minY": -3.4784,
+    "maxY": 3.4784,
+    "surfaceY": 0.1783,
+    "radius": 25.537,
+    "datum": [
+      0.0,
+      7.3162,
+      0.05
+    ],
+    "grams": 29.4,
+    "source": "family"
+  },
+  "main-g4562-f-rage": {
+    "minY": -4.1009,
+    "maxY": 4.1009,
+    "surfaceY": -0.0305,
+    "radius": 25.803,
+    "datum": [
+      0.0147,
+      7.7878,
+      0.0224
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-g4562-f",
+      "metal-g4562-rage"
+    ]
+  },
+  "main-g4563-g-armor": {
+    "minY": -4.0786,
+    "maxY": 4.0786,
+    "surfaceY": -0.0961,
+    "radius": 25.27,
+    "datum": [
+      0.0003,
+      7.7653,
+      -0.5001
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-g4563-g",
+      "metal-g4563-armor"
+    ]
+  },
+  "main-g4565-t-tread": {
+    "minY": -4.0487,
+    "maxY": 4.0487,
+    "surfaceY": 0.0273,
+    "radius": 25.559,
+    "datum": [
+      0.464,
+      7.7355,
+      -0.15
+    ],
+    "grams": 31.3,
+    "source": "median",
+    "split": [
+      "over-g4565-t",
+      "metal-g4565-tread"
+    ]
+  },
+  "main-g4566-o-whip": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": 0.0074,
+    "radius": 25.782,
+    "datum": [
+      0.05,
+      7.7878,
+      0.3498
+    ],
+    "grams": 31.0,
+    "source": "family",
+    "split": [
+      "over-g4566-o",
+      "metal-g4566-whip"
+    ]
+  },
+  "main-g4572-b-blitz": {
+    "minY": -4.1008,
+    "maxY": 4.1008,
+    "surfaceY": -0.0994,
+    "radius": 25.539,
+    "datum": [
+      -0.2861,
+      7.7878,
+      0.1002
+    ],
+    "grams": 33.5,
+    "source": "family",
+    "split": [
+      "over-g4572-b",
+      "metal-g4572-blitz"
+    ]
+  },
+  "main-g4706-01-hunt": {
+    "minY": -3.4215,
+    "maxY": 3.4215,
+    "surfaceY": 0.1373,
+    "radius": 24.755,
+    "datum": [
+      -0.0355,
+      7.2588,
+      -0.0501
+    ],
+    "grams": 31.4,
+    "source": "family"
+  },
+  "main-ux-15-03-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "main-ux-18-03-brush": {
+    "minY": -3.2851,
+    "maxY": 3.2851,
+    "surfaceY": -0.1407,
+    "radius": 25.509,
+    "datum": [
+      0.6144,
+      7.3062,
+      -0.0002
+    ],
+    "grams": 30.4,
+    "source": "part"
+  },
+  "main-ux-18-04-brave": {
+    "minY": -3.4737,
+    "maxY": 3.4737,
+    "surfaceY": 0.1003,
+    "radius": 26.289,
+    "datum": [
+      -1.5497,
+      7.3111,
+      0.351
+    ],
+    "grams": 31.2,
+    "source": "part"
+  },
+  "metal-bxc-19-blitz": {
+    "minY": -2.977,
+    "maxY": 2.977,
+    "surfaceY": -0.0328,
+    "radius": 25.639,
+    "datum": [
+      -0.5997,
+      6.6646,
+      0.4505
+    ],
+    "grams": 29.7,
+    "source": "part"
+  },
+  "metal-bxg-64-blitz": {
+    "minY": -2.9729,
+    "maxY": 2.9729,
+    "surfaceY": 0.0404,
+    "radius": 25.539,
+    "datum": [
+      -0.2503,
+      6.6593,
+      0.1003
+    ],
+    "grams": 29.7,
+    "source": "family"
+  },
+  "metal-bxg-70-01-rage": {
+    "minY": -2.9737,
+    "maxY": 2.9737,
+    "surfaceY": 0.0837,
+    "radius": 25.803,
+    "datum": [
+      0.0147,
+      6.661,
+      0.0224
+    ],
+    "grams": 27.2,
+    "source": "family"
+  },
+  "metal-bxh-22-rage": {
+    "minY": -2.9794,
+    "maxY": 2.9794,
+    "surfaceY": 0.0349,
+    "radius": 25.818,
+    "datum": [
+      -0.0,
+      6.6668,
+      0.0008
+    ],
+    "grams": 27.2,
+    "source": "part"
+  },
+  "metal-cx-13-blitz": {
+    "minY": -2.9713,
+    "maxY": 2.9713,
+    "surfaceY": 0.0418,
+    "radius": 25.539,
+    "datum": [
+      -0.2861,
+      6.6586,
+      0.1002
+    ],
+    "grams": 29.7,
+    "source": "part"
+  },
+  "metal-cx-14-fortress": {
+    "minY": -2.9749,
+    "maxY": 2.9749,
+    "surfaceY": 0.0375,
+    "radius": 25.27,
+    "datum": [
+      0.0003,
+      6.6614,
+      -0.5001
+    ],
+    "grams": 27.7,
+    "source": "part"
+  },
+  "metal-cx-15-rage": {
+    "minY": -2.9737,
+    "maxY": 2.9737,
+    "surfaceY": 0.0837,
+    "radius": 25.803,
+    "datum": [
+      0.0147,
+      6.661,
+      0.0224
+    ],
+    "grams": 27.2,
+    "source": "part"
+  },
+  "metal-cx-16-blitz": {
+    "minY": -2.971,
+    "maxY": 2.971,
+    "surfaceY": 0.02,
+    "radius": 25.549,
+    "datum": [
+      -0.2365,
+      6.657,
+      0.1496
+    ],
+    "grams": 29.7,
+    "source": "part"
+  },
+  "metal-cx-17-01-delta": {
+    "minY": -2.9737,
+    "maxY": 2.9737,
+    "surfaceY": 0.0947,
+    "radius": 25.537,
+    "datum": [
+      -0.7499,
+      6.661,
+      0.3996
+    ],
+    "grams": 27.9,
+    "source": "part"
+  },
+  "metal-cx-17-02-delta": {
+    "minY": -2.9764,
+    "maxY": 2.9764,
+    "surfaceY": 0.0607,
+    "radius": 25.601,
+    "datum": [
+      -0.4501,
+      6.6637,
+      0.8496
+    ],
+    "grams": 27.9,
+    "source": "part"
+  },
+  "metal-cx-18-01-whip": {
+    "minY": -2.9795,
+    "maxY": 2.9795,
+    "surfaceY": 0.0742,
+    "radius": 25.782,
+    "datum": [
+      0.05,
+      6.6675,
+      0.3498
+    ],
+    "grams": 27.4,
+    "source": "part"
+  },
+  "metal-cx-18-02-whip": {
+    "minY": -2.9779,
+    "maxY": 2.9779,
+    "surfaceY": 0.0698,
+    "radius": 25.782,
+    "datum": [
+      0.0503,
+      6.6657,
+      -0.0
+    ],
+    "grams": 27.4,
+    "source": "part"
+  },
+  "metal-cx-18-03-whip": {
+    "minY": -2.9791,
+    "maxY": 2.9791,
+    "surfaceY": 0.0685,
+    "radius": 25.775,
+    "datum": [
+      0.1001,
+      6.6666,
+      0.4
+    ],
+    "grams": 27.4,
+    "source": "part"
+  },
+  "metal-cx-19-01-tread": {
+    "minY": -2.9549,
+    "maxY": 2.9549,
+    "surfaceY": 0.0239,
+    "radius": 25.528,
+    "datum": [
+      0.4143,
+      6.6409,
+      -0.0001
+    ],
+    "grams": 27.7,
+    "source": "median"
+  },
+  "metal-cx-19-02-tread": {
+    "minY": -2.9458,
+    "maxY": 2.9458,
+    "surfaceY": 0.037,
+    "radius": 25.537,
+    "datum": [
+      0.4644,
+      6.6318,
+      -0.0
+    ],
+    "grams": 27.7,
+    "source": "median"
+  },
+  "metal-cx-19-03-tread": {
+    "minY": -2.9436,
+    "maxY": 2.9436,
+    "surfaceY": 0.0378,
+    "radius": 25.556,
+    "datum": [
+      -0.0997,
+      6.6296,
+      0.5001
+    ],
+    "grams": 27.7,
+    "source": "median"
+  },
+  "metal-cx-20-01-force": {
+    "minY": -2.9695,
+    "maxY": 2.9695,
+    "surfaceY": 0.0576,
+    "radius": 25.559,
+    "datum": [
+      -0.0003,
+      6.6569,
+      0.7502
+    ],
+    "grams": 27.7,
+    "source": "median"
+  },
+  "metal-g2750-hurricane": {
+    "minY": -2.9349,
+    "maxY": 2.9349,
+    "surfaceY": -0.0187,
+    "radius": 25.5,
+    "datum": [
+      0.9506,
+      6.6209,
+      -0.25
+    ],
+    "grams": 27.7,
+    "source": "median"
+  },
+  "metal-g2752-delta": {
+    "minY": -2.9737,
+    "maxY": 2.9737,
+    "surfaceY": 0.0947,
+    "radius": 25.537,
+    "datum": [
+      -0.7499,
+      6.661,
+      0.3996
+    ],
+    "grams": 27.9,
+    "source": "family"
+  },
+  "metal-g4562-rage": {
+    "minY": -2.9737,
+    "maxY": 2.9737,
+    "surfaceY": 0.0837,
+    "radius": 25.803,
+    "datum": [
+      0.0147,
+      6.661,
+      0.0224
+    ],
+    "grams": 27.2,
+    "source": "family"
+  },
+  "metal-g4563-armor": {
+    "minY": -2.9749,
+    "maxY": 2.9749,
+    "surfaceY": 0.0375,
+    "radius": 25.27,
+    "datum": [
+      0.0003,
+      6.6614,
+      -0.5001
+    ],
+    "grams": 27.7,
+    "source": "family"
+  },
+  "metal-g4565-tread": {
+    "minY": -2.9395,
+    "maxY": 2.9395,
+    "surfaceY": 0.0435,
+    "radius": 25.559,
+    "datum": [
+      0.464,
+      6.6255,
+      -0.15
+    ],
+    "grams": 27.7,
+    "source": "median"
+  },
+  "metal-g4566-whip": {
+    "minY": -2.9795,
+    "maxY": 2.9795,
+    "surfaceY": 0.0742,
+    "radius": 25.782,
+    "datum": [
+      0.05,
+      6.6675,
+      0.3498
+    ],
+    "grams": 27.4,
+    "source": "family"
+  },
+  "metal-g4572-blitz": {
+    "minY": -2.9713,
+    "maxY": 2.9713,
+    "surfaceY": 0.0418,
+    "radius": 25.539,
+    "datum": [
+      -0.2861,
+      6.6586,
+      0.1002
+    ],
+    "grams": 29.7,
+    "source": "family"
+  },
+  "over-bxc-19-b": {
+    "minY": -3.9252,
+    "maxY": 3.9252,
+    "surfaceY": 0.7461,
+    "radius": 24.122,
+    "datum": [
+      -1.3489,
+      7.9633,
+      -0.2183
+    ],
+    "grams": 3.8,
+    "source": "part"
+  },
+  "over-bxg-64-b": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.7272,
+    "radius": 24.033,
+    "datum": [
+      -1.5356,
+      7.9633,
+      -0.0504
+    ],
+    "grams": 3.8,
+    "source": "family"
+  },
+  "over-bxg-70-01-f": {
+    "minY": -3.9247,
+    "maxY": 3.9247,
+    "surfaceY": 0.8142,
+    "radius": 23.544,
+    "datum": [
+      -0.05,
+      7.9625,
+      0.0
+    ],
+    "grams": 3.8,
+    "source": "family"
+  },
+  "over-bxg-70-11-f": {
+    "minY": -3.9247,
+    "maxY": 3.9247,
+    "surfaceY": 0.8142,
+    "radius": 23.544,
+    "datum": [
+      -0.05,
+      7.9625,
+      0.0
+    ],
+    "grams": 3.8,
+    "source": "family"
+  },
+  "over-bxh-22-f": {
+    "minY": -3.9254,
+    "maxY": 3.9254,
+    "surfaceY": 0.8502,
+    "radius": 23.667,
+    "datum": [
+      -0.0359,
+      7.9633,
+      0.2
+    ],
+    "grams": 3.8,
+    "source": "part"
+  },
+  "over-cx-13-b": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.7105,
+    "radius": 24.032,
+    "datum": [
+      -1.5,
+      7.9633,
+      -0.0148
+    ],
+    "grams": 3.8,
+    "source": "part"
+  },
+  "over-cx-14-g": {
+    "minY": -3.9031,
+    "maxY": 3.9031,
+    "surfaceY": 0.7588,
+    "radius": 23.528,
+    "datum": [
+      0.3495,
+      7.9408,
+      -1.7512
+    ],
+    "grams": 3.3,
+    "source": "part"
+  },
+  "over-cx-15-f": {
+    "minY": -3.9247,
+    "maxY": 3.9247,
+    "surfaceY": 0.8142,
+    "radius": 23.544,
+    "datum": [
+      -0.05,
+      7.9625,
+      0.0
+    ],
+    "grams": 3.8,
+    "source": "part"
+  },
+  "over-cx-16-b": {
+    "minY": -3.9252,
+    "maxY": 3.9252,
+    "surfaceY": 0.7228,
+    "radius": 24.015,
+    "datum": [
+      -1.4845,
+      7.9633,
+      0.0004
+    ],
+    "grams": 3.8,
+    "source": "part"
+  },
+  "over-cx-17-01-p": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.7316,
+    "radius": 22.036,
+    "datum": [
+      0.015,
+      7.9633,
+      0.1
+    ],
+    "grams": 3.4,
+    "source": "part"
+  },
+  "over-cx-17-02-p": {
+    "minY": -3.914,
+    "maxY": 3.914,
+    "surfaceY": 0.7854,
+    "radius": 22.061,
+    "datum": [
+      -0.3496,
+      7.9517,
+      -0.55
+    ],
+    "grams": 3.4,
+    "source": "part"
+  },
+  "over-cx-18-01-o": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.8478,
+    "radius": 22.521,
+    "datum": [
+      -0.4854,
+      7.9633,
+      -0.5
+    ],
+    "grams": 3.6,
+    "source": "part"
+  },
+  "over-cx-18-02-o": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.8316,
+    "radius": 22.543,
+    "datum": [
+      -0.35,
+      7.9633,
+      -0.9497
+    ],
+    "grams": 3.6,
+    "source": "part"
+  },
+  "over-cx-18-03-o": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.8412,
+    "radius": 22.495,
+    "datum": [
+      -0.4998,
+      7.9633,
+      -0.5008
+    ],
+    "grams": 3.6,
+    "source": "part"
+  },
+  "over-cx-19-01-t": {
+    "minY": -3.8731,
+    "maxY": 3.8731,
+    "surfaceY": 0.9545,
+    "radius": 23.026,
+    "datum": [
+      0.0138,
+      7.911,
+      -0.2501
+    ],
+    "grams": 3.6,
+    "source": "median"
+  },
+  "over-cx-19-02-t": {
+    "minY": -3.8733,
+    "maxY": 3.8733,
+    "surfaceY": 0.9459,
+    "radius": 23.042,
+    "datum": [
+      0.0503,
+      7.9111,
+      -0.3
+    ],
+    "grams": 3.6,
+    "source": "median"
+  },
+  "over-cx-19-03-t": {
+    "minY": -3.8737,
+    "maxY": 3.8737,
+    "surfaceY": 0.9491,
+    "radius": 23.02,
+    "datum": [
+      -0.25,
+      7.911,
+      -0.0004
+    ],
+    "grams": 3.6,
+    "source": "median"
+  },
+  "over-cx-20-01-w": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.8581,
+    "radius": 23.048,
+    "datum": [
+      -0.0856,
+      7.9633,
+      1.6002
+    ],
+    "grams": 3.6,
+    "source": "median"
+  },
+  "over-g2750-i": {
+    "minY": -3.9066,
+    "maxY": 3.9066,
+    "surfaceY": 0.7619,
+    "radius": 22.985,
+    "datum": [
+      1.0011,
+      7.947,
+      -0.0
+    ],
+    "grams": 3.6,
+    "source": "median"
+  },
+  "over-g2752-p": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.7316,
+    "radius": 22.036,
+    "datum": [
+      0.015,
+      7.9633,
+      0.1
+    ],
+    "grams": 3.4,
+    "source": "family"
+  },
+  "over-g4562-f": {
+    "minY": -3.9254,
+    "maxY": 3.9254,
+    "surfaceY": 0.8058,
+    "radius": 23.528,
+    "datum": [
+      0.1137,
+      7.9633,
+      -0.0
+    ],
+    "grams": 3.8,
+    "source": "family"
+  },
+  "over-g4563-g": {
+    "minY": -3.9031,
+    "maxY": 3.9031,
+    "surfaceY": 0.7588,
+    "radius": 23.528,
+    "datum": [
+      0.3495,
+      7.9408,
+      -1.7512
+    ],
+    "grams": 3.3,
+    "source": "family"
+  },
+  "over-g4565-t": {
+    "minY": -3.8732,
+    "maxY": 3.8732,
+    "surfaceY": 0.9555,
+    "radius": 23.013,
+    "datum": [
+      0.0143,
+      7.911,
+      -0.2999
+    ],
+    "grams": 3.6,
+    "source": "median"
+  },
+  "over-g4566-o": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.8478,
+    "radius": 22.521,
+    "datum": [
+      -0.4854,
+      7.9633,
+      -0.5
+    ],
+    "grams": 3.6,
+    "source": "family"
+  },
+  "over-g4572-b": {
+    "minY": -3.9253,
+    "maxY": 3.9253,
+    "surfaceY": 0.7105,
+    "radius": 24.032,
+    "datum": [
+      -1.5,
+      7.9633,
+      -0.0148
+    ],
+    "grams": 3.8,
+    "source": "family"
   },
   "ratchet-0-60": {
     "minY": -4.49,

@@ -133,7 +133,7 @@ function append(doc: Doc, layer: Placement, bytes: Uint8Array): Uint8Array {
   doc.scenes[0].nodes.push(doc.nodes.length);
   doc.nodes.push({
     name: layer.category + " | " + layer.code,
-    translation: [0, layer.y / 1000, 0],
+    translation: [(layer.x ?? 0) / 1000, layer.y / 1000, (layer.z ?? 0) / 1000],
     children: d.scenes[0].nodes.map((n) => n + addN),
     extras: layer,
   });
@@ -144,7 +144,10 @@ function append(doc: Doc, layer: Placement, bytes: Uint8Array): Uint8Array {
 
 export function packGLB(combo: Assembly, assets: Uint8Array[]): Uint8Array {
   valid(
-    assets.length === combo.layers.length && [2, 3].includes(assets.length),
+    assets.length === combo.layers.length &&
+      assets.length >= 2 &&
+      assets.length <= 6 &&
+      new Set(combo.layers.map((l) => l.category)).size === assets.length,
   );
   const doc: Doc = {
     asset: {

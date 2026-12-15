@@ -1,0 +1,2390 @@
+{
+  "CX-01": {
+    "name": "Dran Brave S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-01-dran",
+      "mainBlade": "main-cx-01-brave",
+      "assistBlade": "assist-cx-01-s",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-v"
+    }
+  },
+  "CX-02": {
+    "name": "Wizard Arc R",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-02-wizard",
+      "mainBlade": "main-cx-02-arc",
+      "assistBlade": "assist-cx-02-r",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-lo"
+    }
+  },
+  "CX-03": {
+    "name": "Perseus Dark B",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-03-perseus",
+      "mainBlade": "main-cx-03-dark",
+      "assistBlade": "assist-cx-03-b",
+      "ratchet": "ratchet-6-80",
+      "bit": "bit-w"
+    }
+  },
+  "CX-04-01": {
+    "name": "Dran Brave S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-04-01-dran",
+      "mainBlade": "main-cx-04-01-brave",
+      "assistBlade": "assist-cx-04-01-s",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-v"
+    }
+  },
+  "CX-04-02": {
+    "name": "Perseus Dark B",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-04-02-perseus",
+      "mainBlade": "main-cx-04-02-dark",
+      "assistBlade": "assist-cx-04-02-b",
+      "ratchet": "ratchet-6-80",
+      "bit": "bit-w"
+    }
+  },
+  "CX-05-01": {
+    "name": "Hells Reaper T",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-05-01-hells",
+      "mainBlade": "main-cx-05-01-reaper",
+      "assistBlade": "assist-cx-05-01-t",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-k"
+    }
+  },
+  "CX-05-02": {
+    "name": "Rhino Reaper C",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-05-02-rhino",
+      "mainBlade": "main-cx-05-02-reaper",
+      "assistBlade": "assist-cx-05-02-c",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-d"
+    }
+  },
+  "CX-05-03": {
+    "name": "Hells Arc T",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-05-03-hells",
+      "mainBlade": "main-cx-05-03-arc",
+      "assistBlade": "assist-cx-05-03-t",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-o"
+    }
+  },
+  "CX-06-01": {
+    "name": "Fox Brush J",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-06-01-fox",
+      "mainBlade": "main-cx-06-01-brush",
+      "assistBlade": "assist-cx-06-01-j",
+      "ratchet": "ratchet-9-70",
+      "bit": "bit-gr"
+    }
+  },
+  "CX-06-02": {
+    "name": "Fox Brush J",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-06-02-fox",
+      "mainBlade": "main-cx-06-02-brush",
+      "assistBlade": "assist-cx-06-02-j",
+      "ratchet": "ratchet-0-80",
+      "bit": "bit-db"
+    }
+  },
+  "CX-06-03": {
+    "name": "Fox Brush J",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-06-03-fox",
+      "mainBlade": "main-cx-06-03-brush",
+      "assistBlade": "assist-cx-06-03-j",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-u"
+    }
+  },
+  "CX-07": {
+    "name": "Pegasus Blast A",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-07-pegasus",
+      "mainBlade": "main-cx-07-blast",
+      "assistBlade": "assist-cx-07-a",
+      "bit": "bit-tr"
+    }
+  },
+  "CX-08-01": {
+    "name": "Cerberus Flame W",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-08-01-cerberus",
+      "mainBlade": "main-cx-08-01-flame",
+      "assistBlade": "assist-cx-08-01-w",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-wb"
+    }
+  },
+  "CX-08-02": {
+    "name": "Whale Flame M",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-08-02-whale",
+      "mainBlade": "main-cx-08-02-flame",
+      "assistBlade": "assist-cx-08-02-m",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-ht"
+    }
+  },
+  "CX-08-03": {
+    "name": "Cerberus Dark W",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-08-03-cerberus",
+      "mainBlade": "main-cx-08-03-dark",
+      "assistBlade": "assist-cx-08-03-w",
+      "ratchet": "ratchet-1-60",
+      "bit": "bit-f"
+    }
+  },
+  "CX-09": {
+    "name": "Sol Eclipse D",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-09-sol",
+      "mainBlade": "main-cx-09-eclipse",
+      "assistBlade": "assist-cx-09-d",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-tk"
+    }
+  },
+  "CX-10": {
+    "name": "Wolf Hunt F",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-10-wolf",
+      "mainBlade": "main-cx-10-hunt",
+      "assistBlade": "assist-cx-10-f",
+      "ratchet": "ratchet-0-60",
+      "bit": "bit-db"
+    }
+  },
+  "CX-11-01": {
+    "name": "Emperor Might H",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-11-01-emperor",
+      "mainBlade": "main-cx-11-01-might",
+      "assistBlade": "assist-cx-11-01-h",
+      "bit": "bit-op"
+    }
+  },
+  "CX-12": {
+    "name": "Phoenix Flare Z",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-12-phoenix",
+      "mainBlade": "main-cx-12-flare",
+      "assistBlade": "assist-cx-12-z",
+      "ratchet": "ratchet-9-80",
+      "bit": "bit-ww"
+    }
+  },
+  "CX-13": {
+    "name": "Bahamut Blitz BK",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-13-bahamut",
+      "overBlade": "over-cx-13-b",
+      "metalBlade": "metal-cx-13-blitz",
+      "assistBlade": "assist-cx-13-k",
+      "ratchet": "ratchet-1-50",
+      "bit": "bit-i"
+    }
+  },
+  "CX-14": {
+    "name": "Knight Fortress GV",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-14-knight",
+      "overBlade": "over-cx-14-g",
+      "metalBlade": "metal-cx-14-fortress",
+      "assistBlade": "assist-cx-14-v",
+      "ratchet": "ratchet-8-70",
+      "bit": "bit-un"
+    }
+  },
+  "CX-15": {
+    "name": "Ragna Rage FE",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-15-ragna",
+      "overBlade": "over-cx-15-f",
+      "metalBlade": "metal-cx-15-rage",
+      "assistBlade": "assist-cx-15-e",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-y"
+    }
+  },
+  "CX-16": {
+    "name": "Bahamut Blitz BK",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-16-bahamut",
+      "overBlade": "over-cx-16-b",
+      "metalBlade": "metal-cx-16-blitz",
+      "assistBlade": "assist-cx-16-k",
+      "ratchet": "ratchet-1-50",
+      "bit": "bit-i"
+    }
+  },
+  "CX-17-01": {
+    "name": "Unicorn Delta PO",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-17-01-unicorn",
+      "overBlade": "over-cx-17-01-p",
+      "metalBlade": "metal-cx-17-01-delta",
+      "assistBlade": "assist-cx-17-01-o",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-gu"
+    }
+  },
+  "CX-17-02": {
+    "name": "Unicorn Delta PO",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-17-02-unicorn",
+      "overBlade": "over-cx-17-02-p",
+      "metalBlade": "metal-cx-17-02-delta",
+      "assistBlade": "assist-cx-17-02-o",
+      "ratchet": "ratchet-1-80",
+      "bit": "bit-gr"
+    }
+  },
+  "CX-18-01": {
+    "name": "Brachio Whip OW",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-18-01-brachio",
+      "overBlade": "over-cx-18-01-o",
+      "metalBlade": "metal-cx-18-01-whip",
+      "assistBlade": "assist-cx-18-01-w",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-nr"
+    }
+  },
+  "CX-18-02": {
+    "name": "Brachio Whip OW",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-18-02-brachio",
+      "overBlade": "over-cx-18-02-o",
+      "metalBlade": "metal-cx-18-02-whip",
+      "assistBlade": "assist-cx-18-02-w",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-nr"
+    }
+  },
+  "CX-18-03": {
+    "name": "Brachio Whip OW",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-18-03-brachio",
+      "overBlade": "over-cx-18-03-o",
+      "metalBlade": "metal-cx-18-03-whip",
+      "assistBlade": "assist-cx-18-03-w",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-nr"
+    }
+  },
+  "CX-19-01": {
+    "name": "Croco Tread TQ",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-19-01-croco",
+      "overBlade": "over-cx-19-01-t",
+      "metalBlade": "metal-cx-19-01-tread",
+      "assistBlade": "assist-cx-19-01-q",
+      "ratchet": "ratchet-5-50",
+      "bit": "bit-gn"
+    }
+  },
+  "CX-19-02": {
+    "name": "Croco Tread TQ",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-19-02-croco",
+      "overBlade": "over-cx-19-02-t",
+      "metalBlade": "metal-cx-19-02-tread",
+      "assistBlade": "assist-cx-19-02-q",
+      "ratchet": "ratchet-5-50",
+      "bit": "bit-gn"
+    }
+  },
+  "CX-19-03": {
+    "name": "Croco Tread TQ",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-19-03-croco",
+      "overBlade": "over-cx-19-03-t",
+      "metalBlade": "metal-cx-19-03-tread",
+      "assistBlade": "assist-cx-19-03-q",
+      "ratchet": "ratchet-5-50",
+      "bit": "bit-gn"
+    }
+  },
+  "CX-20-01": {
+    "name": "Phoenix Force WH",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-cx-20-01-phoenix",
+      "overBlade": "over-cx-20-01-w",
+      "metalBlade": "metal-cx-20-01-force",
+      "assistBlade": "assist-cx-20-01-h",
+      "ratchet": "ratchet-m-65",
+      "bit": "bit-mt"
+    }
+  },
+  "BX-50-05": {
+    "name": "Wolf Flame D",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bx-50-05-wolf",
+      "mainBlade": "main-bx-50-05-flame",
+      "assistBlade": "assist-bx-50-05-d",
+      "ratchet": "ratchet-9-65",
+      "bit": "bit-l"
+    }
+  },
+  "BX-50-06": {
+    "name": "Cerberus Reaper B",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bx-50-06-cerberus",
+      "mainBlade": "main-bx-50-06-reaper",
+      "assistBlade": "assist-bx-50-06-b",
+      "ratchet": "ratchet-0-80",
+      "bit": "bit-wb"
+    }
+  },
+  "BX-55-03": {
+    "name": "Leon Fang T",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bx-55-03-leon",
+      "mainBlade": "main-bx-55-03-fang",
+      "assistBlade": "assist-bx-55-03-t",
+      "ratchet": "ratchet-9-65",
+      "bit": "bit-ht"
+    }
+  },
+  "BX-55-04": {
+    "name": "Fox Blast R",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bx-55-04-fox",
+      "mainBlade": "main-bx-55-04-blast",
+      "assistBlade": "assist-bx-55-04-r",
+      "ratchet": "ratchet-6-70",
+      "bit": "bit-a"
+    }
+  },
+  "BXC-13": {
+    "name": "Dran Arc S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxc-13-dran",
+      "mainBlade": "main-bxc-13-arc",
+      "assistBlade": "assist-bxc-13-s",
+      "ratchet": "ratchet-2-70",
+      "bit": "bit-k"
+    }
+  },
+  "BXC-19": {
+    "name": "Bahamut Blitz BK",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxc-19-bahamut",
+      "overBlade": "over-bxc-19-b",
+      "metalBlade": "metal-bxc-19-blitz",
+      "assistBlade": "assist-bxc-19-k",
+      "ratchet": "ratchet-1-50",
+      "bit": "bit-i"
+    }
+  },
+  "BXC-21": {
+    "name": "Kid Hunt K",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxc-21-kid",
+      "mainBlade": "main-bxc-21-hunt",
+      "assistBlade": "assist-bxc-21-k",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-tk"
+    }
+  },
+  "BXG-38": {
+    "name": "Leon Fang T",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-38-leon",
+      "mainBlade": "main-bxg-38-fang",
+      "assistBlade": "assist-bxg-38-t",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-a"
+    }
+  },
+  "BXG-43": {
+    "name": "Wizard Arc R",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-43-wizard",
+      "mainBlade": "main-bxg-43-arc",
+      "assistBlade": "assist-bxg-43-r",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-lo"
+    }
+  },
+  "BXG-45": {
+    "name": "Pegasus Blast A",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-45-pegasus",
+      "mainBlade": "main-bxg-45-blast",
+      "assistBlade": "assist-bxg-45-a",
+      "bit": "bit-tr"
+    }
+  },
+  "BXG-51": {
+    "name": "Dran Brave S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-51-dran",
+      "mainBlade": "main-bxg-51-brave",
+      "assistBlade": "assist-bxg-51-s",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-v"
+    }
+  },
+  "BXG-57-01": {
+    "name": "Eva Arc B",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-57-01-eva",
+      "mainBlade": "main-bxg-57-01-arc",
+      "assistBlade": "assist-bxg-57-01-b",
+      "ratchet": "ratchet-0-70",
+      "bit": "bit-e"
+    }
+  },
+  "BXG-57-02": {
+    "name": "Eva Brave A",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-57-02-eva",
+      "mainBlade": "main-bxg-57-02-brave",
+      "assistBlade": "assist-bxg-57-02-a",
+      "ratchet": "ratchet-1-70",
+      "bit": "bit-v"
+    }
+  },
+  "BXG-57-03": {
+    "name": "Eva Brush T",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-57-03-eva",
+      "mainBlade": "main-bxg-57-03-brush",
+      "assistBlade": "assist-bxg-57-03-t",
+      "ratchet": "ratchet-2-70",
+      "bit": "bit-a"
+    }
+  },
+  "BXG-64": {
+    "name": "Bahamut Blitz BK",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-64-bahamut",
+      "overBlade": "over-bxg-64-b",
+      "metalBlade": "metal-bxg-64-blitz",
+      "assistBlade": "assist-bxg-64-k",
+      "ratchet": "ratchet-1-50",
+      "bit": "bit-i"
+    }
+  },
+  "BXG-65": {
+    "name": "Valkyrie Volt S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-65-valkyrie",
+      "mainBlade": "main-bxg-65-volt",
+      "assistBlade": "assist-bxg-65-s",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-v"
+    }
+  },
+  "BXG-70-01": {
+    "name": "Tiga Rage FT",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-70-01-tiga",
+      "overBlade": "over-bxg-70-01-f",
+      "metalBlade": "metal-bxg-70-01-rage",
+      "assistBlade": "assist-bxg-70-01-t",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-t"
+    }
+  },
+  "BXG-70-11": {
+    "name": "Tiga Rage FT",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-70-11-tiga",
+      "overBlade": "over-bxg-70-11-f",
+      "metalBlade": "metal-bxg-70-01-rage",
+      "assistBlade": "assist-bxg-70-11-t",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-t"
+    }
+  },
+  "BXG-79": {
+    "name": "Hornet Fort R",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-79-hornet",
+      "mainBlade": "main-bxg-79-fort",
+      "assistBlade": "assist-bxg-79-r",
+      "ratchet": "ratchet-7-60",
+      "bit": "bit-t"
+    }
+  },
+  "BXG-80": {
+    "name": "Kraken Wriggle S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-80-kraken",
+      "mainBlade": "main-bxg-80-wriggle",
+      "assistBlade": "assist-bxg-80-s",
+      "ratchet": "ratchet-3-70",
+      "bit": "bit-o"
+    }
+  },
+  "BXG-81": {
+    "name": "Bucks Antlers B",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxg-81-bucks",
+      "mainBlade": "main-bxg-81-antlers",
+      "assistBlade": "assist-bxg-81-b",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-d"
+    }
+  },
+  "BXH-00-01": {
+    "name": "Drake Brave G",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-00-01-drake",
+      "mainBlade": "main-bxh-23-brave",
+      "assistBlade": "assist-bxh-00-01-g",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-i"
+    }
+  },
+  "BXH-14": {
+    "name": "Valkyrie Volt S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-14-valkyrie",
+      "mainBlade": "main-bxh-14-volt",
+      "assistBlade": "assist-bxh-14-s",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-v"
+    }
+  },
+  "BXH-15": {
+    "name": "Perseus Dark B",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-15-perseus",
+      "mainBlade": "main-bxh-15-dark",
+      "assistBlade": "assist-bxh-15-b",
+      "ratchet": "ratchet-6-80",
+      "bit": "bit-w"
+    }
+  },
+  "BXH-16-01": {
+    "name": "Dran Brave S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-16-01-dran",
+      "mainBlade": "main-bxh-16-01-brave",
+      "assistBlade": "assist-bxh-16-01-s",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-v"
+    }
+  },
+  "BXH-16-02": {
+    "name": "Dran Brave S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-16-02-dran",
+      "mainBlade": "main-bxh-16-02-brave",
+      "assistBlade": "assist-bxh-16-02-s",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-v"
+    }
+  },
+  "BXH-16-03": {
+    "name": "Dran Brave S",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-16-03-dran",
+      "mainBlade": "main-bxh-16-03-brave",
+      "assistBlade": "assist-bxh-16-03-s",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-v"
+    }
+  },
+  "BXH-22": {
+    "name": "Ragna Rage FE",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-22-ragna",
+      "overBlade": "over-bxh-22-f",
+      "metalBlade": "metal-bxh-22-rage",
+      "assistBlade": "assist-bxh-22-e",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-y"
+    }
+  },
+  "BXH-23": {
+    "name": "Drake Brave G",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-bxh-23-drake",
+      "mainBlade": "main-bxh-23-brave",
+      "assistBlade": "assist-bxh-23-g",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-i"
+    }
+  },
+  "UX-15-03": {
+    "name": "Hells Brave J",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-ux-15-03-hells",
+      "mainBlade": "main-ux-15-03-brave",
+      "assistBlade": "assist-ux-15-03-j",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-gf"
+    }
+  },
+  "UX-18-03": {
+    "name": "Pegasus Brush M",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-ux-18-03-pegasus",
+      "mainBlade": "main-ux-18-03-brush",
+      "assistBlade": "assist-ux-18-03-m",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-w"
+    }
+  },
+  "UX-18-04": {
+    "name": "Sol Brave C",
+    "line": "CX",
+    "parts": {
+      "lockChip": "lock-ux-18-04-sol",
+      "mainBlade": "main-ux-18-04-brave",
+      "assistBlade": "assist-ux-18-04-c",
+      "ratchet": "ratchet-9-70",
+      "bit": "bit-tp"
+    }
+  },
+  "F9580": {
+    "name": "Sword Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "bx01-dran-sword-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-f"
+    }
+  },
+  "F9581": {
+    "name": "Helm Knight",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-04-knightshield-a60246-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-n"
+    }
+  },
+  "F9582": {
+    "name": "Arrow Wizard",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "bx03-wizard-arrow-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-b"
+    }
+  },
+  "F9583": {
+    "name": "Scythe Incendio",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "bx02-hells-scythe-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-t"
+    }
+  },
+  "F9584": {
+    "name": "Dranzer Spiral",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-f9584-dranzer-spiral",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-t"
+    }
+  },
+  "F9585": {
+    "name": "Dranzer Spiral",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-f9585-dranzer-spiral",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-t"
+    }
+  },
+  "F9588-01": {
+    "name": "Dagger Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-20-01-drandagger-03be38-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-r"
+    }
+  },
+  "F9588-02": {
+    "name": "Tusk Mammoth",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-f9588-02-tusk-mammoth",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-t"
+    }
+  },
+  "F9589-01": {
+    "name": "The Mandalorian",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-34-01-bxg-34-01-the-mandalorian-3c0fcd-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-f"
+    }
+  },
+  "F9589-02": {
+    "name": "Moff Gideon",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-34-02-bxg-34-02-moff-gideon-5bdbd8-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-n"
+    }
+  },
+  "G0184": {
+    "name": "Lance Knight",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-13-knightlance-a4189d-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-hn"
+    }
+  },
+  "G0188": {
+    "name": "Steel Samurai",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0188-steel-samurai",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-t"
+    }
+  },
+  "G0190-01": {
+    "name": "Knife Shinobi",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0190-01-knife-shinobi",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-hn"
+    }
+  },
+  "G0190-02": {
+    "name": "Keel Shark",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-20-02-sharkedge-2b5c0e-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-f"
+    }
+  },
+  "G0192": {
+    "name": "Horn Rhino",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-19-rhinohorn-880507-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-s"
+    }
+  },
+  "G0193": {
+    "name": "Claw Leon",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-15-leonclaw-74631f-clean",
+      "ratchet": "ratchet-5-60",
+      "bit": "bit-p"
+    }
+  },
+  "G0194": {
+    "name": "Keel Shark",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-14-01-sharkedge-3595ac-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-lf"
+    }
+  },
+  "G0195": {
+    "name": "Talon Ptera",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0195-talon-ptera",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-b"
+    }
+  },
+  "G0196-01": {
+    "name": "Chain Incendio",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-21-01-hellschain-c75861-clean",
+      "ratchet": "ratchet-5-60",
+      "bit": "bit-ht"
+    }
+  },
+  "G0196-02": {
+    "name": "Arrow Wizard",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-08-03-wizardarrow-0f5603-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-n"
+    }
+  },
+  "G0197-01": {
+    "name": "Tail Viper",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-16-01-vipertail-c043d1-clean",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-o"
+    }
+  },
+  "G0197-02": {
+    "name": "Sword Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-17-01-dransword-937e86-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-f"
+    }
+  },
+  "G0198-01": {
+    "name": "Yell Kong",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0198-01-yell-kong",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-gb"
+    }
+  },
+  "G0198-02": {
+    "name": "Helm Knight",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-20-03-knightshield-ae35c4-clean",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-t"
+    }
+  },
+  "G0199-01": {
+    "name": "Bite Croc",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0199-01-bite-croc",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-lf"
+    }
+  },
+  "G0199-02": {
+    "name": "Sting Unicorn",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0199-02-sting-unicorn",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-p"
+    }
+  },
+  "G0282-01": {
+    "name": "Gale Wyvern",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-24-01-wyverngale-274ced-clean",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-gb"
+    }
+  },
+  "G0282-02": {
+    "name": "Tail Viper",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-16-03-vipertail-97f5f5-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-hn"
+    }
+  },
+  "G0283": {
+    "name": "Sting Unicorn",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-26-unicornsting-e63ece-clean",
+      "ratchet": "ratchet-5-60",
+      "bit": "bit-gp"
+    }
+  },
+  "G0284": {
+    "name": "Roar Tyranno",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0284-roar-tyranno",
+      "ratchet": "ratchet-9-60",
+      "bit": "bit-gf"
+    }
+  },
+  "G0285": {
+    "name": "Scythe Incendio",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-08-01-hellsscythe-9d15ef-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-b"
+    }
+  },
+  "G0286": {
+    "name": "Savage Bear",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g0286-savage-bear",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-s"
+    }
+  },
+  "G0287-01": {
+    "name": "Iron Man",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-30-01-bxg-30-01-iron-man-fb6e06-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-b"
+    }
+  },
+  "G0287-02": {
+    "name": "Thanos",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-30-02-bxg-30-02-thanos-ad7ac9-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-p"
+    }
+  },
+  "G0288-01": {
+    "name": "Spider-Man",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-29-01-bxg-29-01-spider-man-93de17-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-f"
+    }
+  },
+  "G0288-02": {
+    "name": "Venom",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-29-02-bxg-29-02-venom-c9191f-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-n"
+    }
+  },
+  "G0290-01": {
+    "name": "Luke Skywalker",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-33-01-bxg-33-01-luke-skywalker-19eb5f-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-b"
+    }
+  },
+  "G0290-02": {
+    "name": "Darth Vader",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-33-02-bxg-33-02-darth-vader-6cbefb-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-p"
+    }
+  },
+  "G0352-01": {
+    "name": "Optimus Primal",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-37-01-bxg-37-01-optimus-primal-27bf0f-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-f"
+    }
+  },
+  "G0352-02": {
+    "name": "Starscream",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-37-02-bxg-37-02-starscream-d7e8ec-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-n"
+    }
+  },
+  "G0353-01": {
+    "name": "Optimus Prime",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-36-01-bxg-36-01-optimus-prime-dda736-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-p"
+    }
+  },
+  "G0353-02": {
+    "name": "Megatron",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-36-02-bxg-36-02-megatron-2cf69c-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-b"
+    }
+  },
+  "G0842-01": {
+    "name": "Hover Wyvern",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-21-03-wyvernhover-c5f9ea-clean",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-n"
+    }
+  },
+  "G0842-02": {
+    "name": "Impact Drake",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-11-ux-11-impactdrake-b49c0c-clean",
+      "ratchet": "ratchet-9-60",
+      "bit": "bit-lr"
+    }
+  },
+  "G1491": {
+    "name": "Cobalt Dragoon",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-34-cobaltdragoon-8bd253-clean",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-c"
+    }
+  },
+  "G1530": {
+    "name": "Cowl Sphinx",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-27-01-sphinxcowl-386a27-clean",
+      "ratchet": "ratchet-9-80",
+      "bit": "bit-gn"
+    }
+  },
+  "G1531": {
+    "name": "Arrow Wizard",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-24-06-wizardarrow-eb5ef4-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-gb"
+    }
+  },
+  "G1533": {
+    "name": "Obsidian Shell",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-35-01-blackshell-c05389-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-d"
+    }
+  },
+  "G1534": {
+    "name": "Keel Shark",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-31-05-sharkedge-63727a-clean",
+      "ratchet": "ratchet-1-60",
+      "bit": "bit-q"
+    }
+  },
+  "G1536": {
+    "name": "Buster Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "ux01-dran-buster-clean",
+      "ratchet": "ratchet-1-60",
+      "bit": "bit-a"
+    }
+  },
+  "G1538": {
+    "name": "Wand Wizard",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-35-04-wizardrod-d4eee0-clean",
+      "ratchet": "ratchet-1-60",
+      "bit": "bit-r"
+    }
+  },
+  "G1539": {
+    "name": "Shadow Shinobi",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-05-01-ux-05-01-shinobishadow-56adb7-clean",
+      "ratchet": "ratchet-1-80",
+      "bit": "bit-mn"
+    }
+  },
+  "G1542-01": {
+    "name": "Beat Tyranno",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-31-01-tyrannobeat-b63773-clean",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-q"
+    }
+  },
+  "G1542-02": {
+    "name": "Knife Shinobi",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1542-02-knife-shinobi",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-hn"
+    }
+  },
+  "G1543-01": {
+    "name": "Gale Wyvern",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-24-02-wyverngale-b1fd32-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-t"
+    }
+  },
+  "G1543-02": {
+    "name": "Sword Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-14-03-dransword-effc1d-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-b"
+    }
+  },
+  "G1669": {
+    "name": "Tide Whale",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-36-01-whalewave-5bf468-clean",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-e"
+    }
+  },
+  "G1670": {
+    "name": "Dagger Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-31-04-drandagger-14d342-clean",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-q"
+    }
+  },
+  "G1671": {
+    "name": "Lance Knight",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-21-02-knightlance-37e020-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-lf"
+    }
+  },
+  "G1673": {
+    "name": "Scarlet Garuda",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-38-crimsongaruda-2d019f-clean",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-tp"
+    }
+  },
+  "G1674": {
+    "name": "Sterling Wolf",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-08-ux-08-silverwolf-b0ebee-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-fb"
+    }
+  },
+  "G1675": {
+    "name": "Shelter Drake",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-39-01-shelterdrake-58ad77-clean",
+      "ratchet": "ratchet-7-80",
+      "bit": "bit-gp"
+    }
+  },
+  "G1676": {
+    "name": "Rock Golem",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-13-ux-13-golemrock-397b37-clean",
+      "ratchet": "ratchet-1-60",
+      "bit": "bit-un"
+    }
+  },
+  "G1677": {
+    "name": "Courage Dran S",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1677-dran",
+      "mainBlade": "main-g1677-courage",
+      "assistBlade": "assist-g1677-s",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-v"
+    }
+  },
+  "G1678": {
+    "name": "Reaper Incendio T",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1678-incendio",
+      "mainBlade": "main-g1678-reaper",
+      "assistBlade": "assist-g1678-t",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-k"
+    }
+  },
+  "G1679": {
+    "name": "Arc Wizard R",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1679-wizard",
+      "mainBlade": "main-g1679-arc",
+      "assistBlade": "assist-g1679-r",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-lo"
+    }
+  },
+  "G1680": {
+    "name": "Dark Perseus B",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1680-perseus",
+      "mainBlade": "main-g1680-dark",
+      "assistBlade": "assist-g1680-b",
+      "ratchet": "ratchet-6-80",
+      "bit": "bit-w"
+    }
+  },
+  "G1681": {
+    "name": "Brush Fox J",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1681-fox",
+      "mainBlade": "main-g1681-brush",
+      "assistBlade": "assist-g1681-j",
+      "ratchet": "ratchet-9-70",
+      "bit": "bit-gr"
+    }
+  },
+  "G1682": {
+    "name": "Fort Hornet R",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1682-hornet",
+      "mainBlade": "main-g1682-fort",
+      "assistBlade": "assist-g1682-r",
+      "ratchet": "ratchet-7-60",
+      "bit": "bit-t"
+    }
+  },
+  "G1683": {
+    "name": "Wriggle Kraken S",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1683-kraken",
+      "mainBlade": "main-g1683-wriggle",
+      "assistBlade": "assist-g1683-s",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-o"
+    }
+  },
+  "G1684": {
+    "name": "Antler Stag B",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g1684-stag",
+      "mainBlade": "main-g1684-antlers",
+      "assistBlade": "assist-g1684-b",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-hn"
+    }
+  },
+  "G1685-01": {
+    "name": "Cowl Sphinx",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-07-03-ux-07-03-sphinxcowl-cd6c66-clean",
+      "ratchet": "ratchet-1-80",
+      "bit": "bit-gf"
+    }
+  },
+  "G1685-02": {
+    "name": "Crest Leon",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-06-ux-06-leoncrest-c7a8a1-clean",
+      "ratchet": "ratchet-7-60",
+      "bit": "bit-gn"
+    }
+  },
+  "G1686-01": {
+    "name": "Pearl Tiger",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1686-01-pearl-tiger",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-u"
+    }
+  },
+  "G1686-02": {
+    "name": "Gill Shark",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1686-02-gill-shark",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-o"
+    }
+  },
+  "G1687-01": {
+    "name": "Circle Ghost",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-12-01-ux-12-01-ghostcircle-215a32-clean",
+      "ratchet": "ratchet-0-80",
+      "bit": "bit-gb"
+    }
+  },
+  "G1687-02": {
+    "name": "Chain Incendio",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-21-01-hellschain-c75861-clean",
+      "ratchet": "ratchet-5-60",
+      "bit": "bit-ht"
+    }
+  },
+  "G1688-01": {
+    "name": "Tackle Goat",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1688-01-tackle-goat",
+      "ratchet": "ratchet-2-70",
+      "bit": "bit-n"
+    }
+  },
+  "G1688-02": {
+    "name": "Sword Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-17-01-dransword-937e86-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-f"
+    }
+  },
+  "G1690-01": {
+    "name": "Captain America",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-03-bx-00-03-captain-america-9fcde9-clean",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-gb"
+    }
+  },
+  "G1690-02": {
+    "name": "Red Hulk",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-03-bx-00-03-red-hulk-6508e1-clean",
+      "ratchet": "ratchet-1-80",
+      "bit": "bit-r"
+    }
+  },
+  "G1691-01": {
+    "name": "Miles Morales",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-04-bx-00-04-miles-morales-7bd09b-clean",
+      "ratchet": "ratchet-1-60",
+      "bit": "bit-gn"
+    }
+  },
+  "G1691-02": {
+    "name": "Green Goblin",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-04-bx-00-04-green-goblin-6af4d9-clean",
+      "ratchet": "ratchet-9-80",
+      "bit": "bit-ht"
+    }
+  },
+  "G1692-01": {
+    "name": "Bumblebee",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1692-01-bumblebee",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-gp"
+    }
+  },
+  "G1692-02": {
+    "name": "Shockwave",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1692-02-shockwave",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-o"
+    }
+  },
+  "G1694-01": {
+    "name": "Obi-Wan Kenobi",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-01-bx-00-01-obi-wan-kenobi-5a0652-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-p"
+    }
+  },
+  "G1694-02": {
+    "name": "General Grievous",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-01-bx-00-01-general-grievous-73a86f-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-hn"
+    }
+  },
+  "G1695-01": {
+    "name": "Chewbacca",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-02-bx-00-02-chewbacca-56973d-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-lf"
+    }
+  },
+  "G1695-02": {
+    "name": "Stormtrooper",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-00-02-bx-00-02-stormtrooper-7fe72e-clean",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-b"
+    }
+  },
+  "G1751": {
+    "name": "Buster Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1751-buster-dran",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-db"
+    }
+  },
+  "G1752": {
+    "name": "Hammer Incendio",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "ux02-hells-hammer-clean",
+      "ratchet": "ratchet-3-70",
+      "bit": "bit-h"
+    }
+  },
+  "G1754": {
+    "name": "Yell Kong",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1754-yell-kong",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-gb"
+    }
+  },
+  "G1755": {
+    "name": "Arrow Wizard",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-21-03-wizardarrow-7e2672-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-o"
+    }
+  },
+  "G1756": {
+    "name": "Soar Phoenix",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-35-05-phoenixwing-d37594-clean",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-h"
+    }
+  },
+  "G1842": {
+    "name": "Dranzer Spiral",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-01-dranzerspiral-405362-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-t"
+    }
+  },
+  "G1843": {
+    "name": "Driger Slash",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-04-drigerslash-0ea7fe-clean",
+      "ratchet": "ratchet-4-80",
+      "bit": "bit-p"
+    }
+  },
+  "G1844-01": {
+    "name": "DragoonStorm",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-22-dragoonstorm-44efff-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-ra"
+    }
+  },
+  "G1844-02": {
+    "name": "StormPegasis",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-47-stormpegasis-db94c8-clean",
+      "ratchet": "ratchet-3-70",
+      "bit": "bit-ra"
+    }
+  },
+  "G1844-03": {
+    "name": "VictoryValkyrie",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-12-03-victoryvalkyrie-8c7619-clean",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-ra"
+    }
+  },
+  "G1844-04": {
+    "name": "Sword Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "bx01-dran-sword-clean",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-f"
+    }
+  },
+  "G1862": {
+    "name": "Samurai Saber",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-09-ux-09-warriorsaber-feeb58-clean",
+      "ratchet": "ratchet-2-70",
+      "bit": "bit-l"
+    }
+  },
+  "G1898-01": {
+    "name": "T. Rex",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-40-01-bxg-40-01-jurassic-world-t-rex-155997-clean",
+      "ratchet": "ratchet-1-80",
+      "bit": "bit-gb"
+    }
+  },
+  "G1898-02": {
+    "name": "Mosasaurus",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-40-02-bxg-40-02-jurassic-world-mosasau-c4bc23-clean",
+      "ratchet": "ratchet-9-60",
+      "bit": "bit-u"
+    }
+  },
+  "G1899-01": {
+    "name": "Spinosaurus",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-41-01-bxg-41-01-jurassic-world-spinosa-b43d41-clean",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-a"
+    }
+  },
+  "G1899-02": {
+    "name": "Quetzalcoatlus",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-41-02-bxg-41-02-jurassic-world-quetzal-2277d9-clean",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-d"
+    }
+  },
+  "G1940-01": {
+    "name": "Cutter Shinobi",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1940-01-cutter-shinobi",
+      "bit": "bit-lf"
+    }
+  },
+  "G1940-02": {
+    "name": "Rampart Aegis",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g1940-02-rampart-aegis",
+      "bit": "bit-gb"
+    }
+  },
+  "G2218": {
+    "name": "Draciel Shield",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-11-dracielshield-5bdd42-clean",
+      "ratchet": "ratchet-7-60",
+      "bit": "bit-d"
+    }
+  },
+  "G2350": {
+    "name": "Blast Pegasus A",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g2350-pegasus",
+      "mainBlade": "main-g2350-blast",
+      "assistBlade": "assist-g2350-a",
+      "bit": "bit-tr"
+    }
+  },
+  "G2732": {
+    "name": "Shelter Drake",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-39-02-shelterdrake-2deeed-clean",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-o"
+    }
+  },
+  "G2733": {
+    "name": "Gust Bat",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g2733-gust-bat",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-gp"
+    }
+  },
+  "G2734": {
+    "name": "Curse Mummy",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-18-01-ux-18-01-mummycurse-ccb833-clean",
+      "ratchet": "ratchet-7-55",
+      "bit": "bit-w"
+    }
+  },
+  "G2735": {
+    "name": "Savage Bear",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-37-bearscratch-4da4b0-clean",
+      "ratchet": "ratchet-5-60",
+      "bit": "bit-f"
+    }
+  },
+  "G2736": {
+    "name": "Cobalt Drake",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-23-cobaltdrake-522f81-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-f"
+    }
+  },
+  "G2737": {
+    "name": "Mirage Clock",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-16-01-ux-16-01-clockmirage-5bc1b4-clean",
+      "ratchet": "ratchet-9-65",
+      "bit": "bit-b"
+    }
+  },
+  "G2738": {
+    "name": "Stun Medusa",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g2738-stun-medusa",
+      "ratchet": "ratchet-9-60",
+      "bit": "bit-gb"
+    }
+  },
+  "G2739": {
+    "name": "Rudder Phoenix",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-cx-05-05-cx-05-05-phoenixrudder-057ce9-clean",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-lf"
+    }
+  },
+  "G2740": {
+    "name": "Feather Phoenix",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-12-05-ux-12-05-phoenixfeather-e836ae-clean",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-n"
+    }
+  },
+  "G2745": {
+    "name": "Suppress Superion",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-54-suppresssuperion-3af6f6-clean",
+      "ratchet": "ratchet-0-70",
+      "bit": "bit-lp"
+    }
+  },
+  "G2746": {
+    "name": "Reaper Rhino C",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g2746-rhino",
+      "mainBlade": "main-g2746-reaper",
+      "assistBlade": "assist-g2746-c",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-d"
+    }
+  },
+  "G2747": {
+    "name": "Flame Cerberus W",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g2747-cerberus",
+      "mainBlade": "main-g2747-flame",
+      "assistBlade": "assist-g2747-w",
+      "ratchet": "ratchet-5-80",
+      "bit": "bit-wb"
+    }
+  },
+  "G2748": {
+    "name": "Fang Leon T",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g2748-leon",
+      "mainBlade": "main-g2748-fang",
+      "assistBlade": "assist-g2748-t",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-u"
+    }
+  },
+  "G2750": {
+    "name": "Hurricane Enlil IS",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g2750-enlil",
+      "overBlade": "over-g2750-i",
+      "metalBlade": "metal-g2750-hurricane",
+      "assistBlade": "assist-g2750-s",
+      "ratchet": "ratchet-7-55",
+      "bit": "bit-t"
+    }
+  },
+  "G2752": {
+    "name": "Delta Unicorn PO",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g2752-unicorn",
+      "overBlade": "over-g2752-p",
+      "metalBlade": "metal-g2752-delta",
+      "assistBlade": "assist-g2752-o",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-gu"
+    }
+  },
+  "G2754-01": {
+    "name": "Calibur Samurai",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-45-samuraicalibur-2b595d-clean",
+      "ratchet": "ratchet-6-70",
+      "bit": "bit-m"
+    }
+  },
+  "G2754-02": {
+    "name": "Obsidian Shell",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-35-02-blackshell-59a6da-clean",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-s"
+    }
+  },
+  "G2755-01": {
+    "name": "Hack Viking",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g2755-01-hack-viking",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-o"
+    }
+  },
+  "G2755-02": {
+    "name": "Circle Ghost",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-12-02-ux-12-02-ghostcircle-1986dc-clean",
+      "ratchet": "ratchet-4-60",
+      "bit": "bit-lr"
+    }
+  },
+  "G2758-01": {
+    "name": "Spear Scorpio",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-14-ux-14-scorpiospear-c7c4e9-clean",
+      "ratchet": "ratchet-0-70",
+      "bit": "bit-z"
+    }
+  },
+  "G2758-02": {
+    "name": "Tail Viper",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-35-06-vipertail-ddaf64-clean",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-lo"
+    }
+  },
+  "G2759-01": {
+    "name": "Clamp Crab",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g2759-01-clamp-crab",
+      "ratchet": "ratchet-9-65",
+      "bit": "bit-s"
+    }
+  },
+  "G2759-02": {
+    "name": "Crest Leon",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-cx-05-04-cx-05-04-leoncrest-321c9f-clean",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-a"
+    }
+  },
+  "G2762-01": {
+    "name": "Coil Orochi",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxc-15-orochicluster-347179-clean",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-lf"
+    }
+  },
+  "G2762-02": {
+    "name": "Pearl Tiger",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-18-06-ux-18-06-weisstiger-ce6c62-clean",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-wb"
+    }
+  },
+  "G2763-01": {
+    "name": "Brace Triceratops",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-44-tricerapress-a10912-clean",
+      "ratchet": "ratchet-m-85",
+      "bit": "bit-bs"
+    }
+  },
+  "G2763-02": {
+    "name": "Dagger Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-18-05-ux-18-05-drandagger-3b3cad-clean",
+      "ratchet": "ratchet-7-55",
+      "bit": "bit-k"
+    }
+  },
+  "G2951-01": {
+    "name": "Cobalt Dragoon",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-34-cobaltdragoon-8bd253-clean",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-c"
+    }
+  },
+  "G3028-01": {
+    "name": "Rock Golem",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-cx-11-02-cx-11-02-golemrock-metallic-coat-12058a-clean",
+      "ratchet": "ratchet-m-85",
+      "bit": "bit-hn"
+    }
+  },
+  "G3028-02": {
+    "name": "Gill Shark",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-cx-11-03-cx-11-03-sharkgill-49fdd4-clean",
+      "ratchet": "ratchet-5-60",
+      "bit": "bit-fb"
+    }
+  },
+  "G3028-03": {
+    "name": "Might Emperor H",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g3028-03-emperor",
+      "mainBlade": "main-g3028-03-might",
+      "assistBlade": "assist-g3028-03-h",
+      "bit": "bit-op"
+    }
+  },
+  "G3061-01": {
+    "name": "Grogu",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3061-01-grogu",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-e"
+    }
+  },
+  "G3061-02": {
+    "name": "Snowtrooper",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3061-02-snowtrooper",
+      "ratchet": "ratchet-7-60",
+      "bit": "bit-o"
+    }
+  },
+  "G3063-01": {
+    "name": "Mister Fantastic",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3063-01-mister-fantastic",
+      "ratchet": "ratchet-9-65",
+      "bit": "bit-a"
+    }
+  },
+  "G3063-02": {
+    "name": "Doctor Doom",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3063-02-doctor-doom",
+      "ratchet": "ratchet-0-80",
+      "bit": "bit-lo"
+    }
+  },
+  "G3064-01": {
+    "name": "Spider-Man",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3064-01-spider-man",
+      "ratchet": "ratchet-6-60",
+      "bit": "bit-r"
+    }
+  },
+  "G3064-02": {
+    "name": "Hulk",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3064-02-hulk",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-n"
+    }
+  },
+  "G3083": {
+    "name": "Bite Croc",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxc-07-crococrunch-59b6ce-clean",
+      "ratchet": "ratchet-2-60",
+      "bit": "bit-q"
+    }
+  },
+  "G3084-01": {
+    "name": "Pearl Tiger",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3084-01-pearl-tiger",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-u"
+    }
+  },
+  "G3084-02": {
+    "name": "Gill Shark",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3084-02-gill-shark",
+      "ratchet": "ratchet-4-70",
+      "bit": "bit-o"
+    }
+  },
+  "G3084-03": {
+    "name": "Crest Leon",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-06-ux-06-leoncrest-c7a8a1-clean",
+      "ratchet": "ratchet-7-60",
+      "bit": "bit-gn"
+    }
+  },
+  "G3084-04": {
+    "name": "Sterling Wolf",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-08-ux-08-silverwolf-b0ebee-clean",
+      "ratchet": "ratchet-3-80",
+      "bit": "bit-fb"
+    }
+  },
+  "G3084-05": {
+    "name": "Fort Hornet R",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g3084-05-hornet",
+      "mainBlade": "main-g3084-05-fort",
+      "assistBlade": "assist-g3084-05-r",
+      "ratchet": "ratchet-7-60",
+      "bit": "bit-t"
+    }
+  },
+  "G3084-06": {
+    "name": "Wriggle Kraken S",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g3084-06-kraken",
+      "mainBlade": "main-g3084-06-wriggle",
+      "assistBlade": "assist-g3084-06-s",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-o"
+    }
+  },
+  "G3195-01": {
+    "name": "Mail Knight",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-10-01-ux-10-01-knightmail-08fb19-clean",
+      "ratchet": "ratchet-3-85",
+      "bit": "bit-bs"
+    }
+  },
+  "G3392": {
+    "name": "Ridge Triceratops",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3392-ridge-triceratops",
+      "ratchet": "ratchet-9-80",
+      "bit": "bit-gn"
+    }
+  },
+  "G3393-01": {
+    "name": "Rudder Phoenix",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-ux-07-01-ux-07-01-phoenixrudder-metallic-c-0873d2-clean",
+      "ratchet": "ratchet-9-70",
+      "bit": "bit-g"
+    }
+  },
+  "G3393-02": {
+    "name": "Sting Unicorn",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-26-unicornsting-e63ece-clean",
+      "ratchet": "ratchet-5-60",
+      "bit": "bit-gp"
+    }
+  },
+  "G3393-03": {
+    "name": "Cowl Sphinx",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-27-01-sphinxcowl-386a27-clean",
+      "ratchet": "ratchet-9-80",
+      "bit": "bit-gn"
+    }
+  },
+  "G3497": {
+    "name": "Valor Bison",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-71-01-valorbison-a1af65-clean",
+      "bit": "bit-fb"
+    }
+  },
+  "G3607-01": {
+    "name": "AFC Courage S",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g3607-01-afc",
+      "mainBlade": "main-g3607-01-courage",
+      "assistBlade": "assist-g3607-01-s",
+      "ratchet": "ratchet-6-70",
+      "bit": "bit-h"
+    }
+  },
+  "G3607-02": {
+    "name": "NFC Arc R",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g3607-02-nfc",
+      "mainBlade": "main-g3607-02-arc",
+      "assistBlade": "assist-g3607-02-r",
+      "ratchet": "ratchet-9-60",
+      "bit": "bit-lo"
+    }
+  },
+  "G3611": {
+    "name": "Buster Dran",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3611-buster-dran",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-db"
+    }
+  },
+  "G3745-01": {
+    "name": "Cutter Shinobi",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3745-01-cutter-shinobi",
+      "bit": "bit-gf"
+    }
+  },
+  "G3745-02": {
+    "name": "Rampart Aegis",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3745-02-rampart-aegis",
+      "bit": "bit-b"
+    }
+  },
+  "G3797-01": {
+    "name": "Optimus Prime",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3797-01-optimus-prime",
+      "ratchet": "ratchet-7-70",
+      "bit": "bit-l"
+    }
+  },
+  "G3797-02": {
+    "name": "Bumblebee",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g3797-02-bumblebee",
+      "ratchet": "ratchet-1-60",
+      "bit": "bit-w"
+    }
+  },
+  "G4562": {
+    "name": "Rage Ragna FE",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g4562-ragna",
+      "overBlade": "over-g4562-f",
+      "metalBlade": "metal-g4562-rage",
+      "assistBlade": "assist-g4562-e",
+      "ratchet": "ratchet-4-55",
+      "bit": "bit-y"
+    }
+  },
+  "G4563": {
+    "name": "Armor Knight GV",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g4563-knight",
+      "overBlade": "over-g4563-g",
+      "metalBlade": "metal-g4563-armor",
+      "assistBlade": "assist-g4563-v",
+      "ratchet": "ratchet-8-70",
+      "bit": "bit-un"
+    }
+  },
+  "G4565": {
+    "name": "Tread Croc TQ",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g4565-croc",
+      "overBlade": "over-g4565-t",
+      "metalBlade": "metal-g4565-tread",
+      "assistBlade": "assist-g4565-q",
+      "ratchet": "ratchet-5-50",
+      "bit": "bit-gn"
+    }
+  },
+  "G4566": {
+    "name": "Whip Brachio OW",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g4566-brachio",
+      "overBlade": "over-g4566-o",
+      "metalBlade": "metal-g4566-whip",
+      "assistBlade": "assist-g4566-w",
+      "ratchet": "ratchet-5-70",
+      "bit": "bit-nr"
+    }
+  },
+  "G4567": {
+    "name": "Shatter Horus",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g4567-shatter-horus",
+      "ratchet": "ratchet-9-65",
+      "bit": "bit-gb"
+    }
+  },
+  "G4569": {
+    "name": "Glare Cyclops",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g4569-glare-cyclops",
+      "ratchet": "ratchet-7-55",
+      "bit": "bit-fb"
+    }
+  },
+  "G4570": {
+    "name": "Seize Jaguar",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g4570-seize-jaguar",
+      "bit": "bit-hn"
+    }
+  },
+  "G4571": {
+    "name": "Ring Aether",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g4571-ring-aether",
+      "ratchet": "ratchet-0-80",
+      "bit": "bit-ds"
+    }
+  },
+  "G4572": {
+    "name": "Blitz Bahamut BK",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g4572-bahamut",
+      "overBlade": "over-g4572-b",
+      "metalBlade": "metal-g4572-blitz",
+      "assistBlade": "assist-g4572-k",
+      "ratchet": "ratchet-1-50",
+      "bit": "bit-i"
+    }
+  },
+  "G4704": {
+    "name": "Storm Pegasus",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-47-stormpegasis-db94c8-clean",
+      "ratchet": "ratchet-3-70",
+      "bit": "bit-ra"
+    }
+  },
+  "G4706-01": {
+    "name": "Hunt Wolf F",
+    "line": "Hasbro",
+    "parts": {
+      "lockChip": "lock-g4706-01-wolf",
+      "mainBlade": "main-g4706-01-hunt",
+      "assistBlade": "assist-g4706-01-f",
+      "ratchet": "ratchet-0-60",
+      "bit": "bit-db"
+    }
+  },
+  "G4706-02": {
+    "name": "Shelter Drake",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bx-39-01-shelterdrake-58ad77-clean",
+      "ratchet": "ratchet-7-80",
+      "bit": "bit-gp"
+    }
+  },
+  "G4706-03": {
+    "name": "Pearl Tiger",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "hasbro-g4706-03-pearl-tiger",
+      "ratchet": "ratchet-3-60",
+      "bit": "bit-u"
+    }
+  },
+  "G4905": {
+    "name": "Rock Leone",
+    "line": "Hasbro",
+    "parts": {
+      "blade": "blade-bxg-20-rockleone-b11ba9-clean",
+      "ratchet": "ratchet-6-80",
+      "bit": "bit-gn"
+    }
+  }
+}

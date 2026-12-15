@@ -1,0 +1,722 @@
+{
+  "CX-01": {
+    "slug": "lock-cx-01-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "d9dbe4",
+    "accent": "30b4f4",
+    "alloy": "96a2ae"
+  },
+  "CX-02": {
+    "slug": "lock-cx-02-wizard",
+    "family": "Wizard",
+    "category": "lockChip",
+    "polymer": "c3ed59",
+    "accent": "f4d33d",
+    "alloy": "bfea54"
+  },
+  "CX-03": {
+    "slug": "lock-cx-03-perseus",
+    "family": "Perseus",
+    "category": "lockChip",
+    "polymer": "5c38a1",
+    "accent": "59d6e8",
+    "alloy": "56339d"
+  },
+  "CX-04-01": {
+    "slug": "lock-cx-04-01-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "f47a25",
+    "accent": "f43939",
+    "alloy": "f47423"
+  },
+  "CX-04-02": {
+    "slug": "lock-cx-04-02-perseus",
+    "family": "Perseus",
+    "category": "lockChip",
+    "polymer": "0e6fc3",
+    "accent": "19a5e9",
+    "alloy": "0e71c5"
+  },
+  "CX-05-01": {
+    "slug": "lock-cx-05-01-hells",
+    "family": "Hells",
+    "category": "lockChip",
+    "polymer": "464645",
+    "accent": "f4ba43",
+    "alloy": "31353f"
+  },
+  "CX-05-02": {
+    "slug": "lock-cx-05-02-rhino",
+    "family": "Rhino",
+    "category": "lockChip",
+    "polymer": "778693",
+    "accent": "4e5961",
+    "alloy": "96a2ae"
+  },
+  "CX-05-03": {
+    "slug": "lock-cx-05-03-hells",
+    "family": "Hells",
+    "category": "lockChip",
+    "polymer": "439ee7",
+    "accent": "3657b8",
+    "alloy": "47a1ea"
+  },
+  "CX-06-01": {
+    "slug": "lock-cx-06-01-fox",
+    "family": "Fox",
+    "category": "lockChip",
+    "polymer": "bebebf",
+    "accent": "e8575d",
+    "alloy": "96a2ae"
+  },
+  "CX-06-02": {
+    "slug": "lock-cx-06-02-fox",
+    "family": "Fox",
+    "category": "lockChip",
+    "polymer": "4f5b72",
+    "accent": "343c4b",
+    "alloy": "96a2ae"
+  },
+  "CX-06-03": {
+    "slug": "lock-cx-06-03-fox",
+    "family": "Fox",
+    "category": "lockChip",
+    "polymer": "f4c634",
+    "accent": "edb250",
+    "alloy": "f4cf3d"
+  },
+  "CX-07": {
+    "slug": "lock-cx-07-pegasus",
+    "family": "Pegasus",
+    "category": "lockChip",
+    "polymer": "cff447",
+    "accent": "41aef4",
+    "alloy": "cdf449"
+  },
+  "CX-08-01": {
+    "slug": "lock-cx-08-01-cerberus",
+    "family": "Cerberus",
+    "category": "lockChip",
+    "polymer": "48555c",
+    "accent": "e04f54",
+    "alloy": "96a2ae"
+  },
+  "CX-08-02": {
+    "slug": "lock-cx-08-02-whale",
+    "family": "Whale",
+    "category": "lockChip",
+    "polymer": "f4568b",
+    "accent": "2794f4",
+    "alloy": "f45689"
+  },
+  "CX-08-03": {
+    "slug": "lock-cx-08-03-cerberus",
+    "family": "Cerberus",
+    "category": "lockChip",
+    "polymer": "b79eec",
+    "accent": "5070d4",
+    "alloy": "96a2ae"
+  },
+  "CX-09": {
+    "slug": "lock-cx-09-sol",
+    "family": "Sol",
+    "category": "lockChip",
+    "polymer": "807375",
+    "accent": "f42420",
+    "alloy": "96a2ae"
+  },
+  "CX-10": {
+    "slug": "lock-cx-10-wolf",
+    "family": "Wolf",
+    "category": "lockChip",
+    "polymer": "0fc4ab",
+    "accent": "25b9d0",
+    "alloy": "0ec2a9"
+  },
+  "CX-11-01": {
+    "slug": "lock-cx-11-01-emperor",
+    "family": "Emperor",
+    "category": "lockChip",
+    "polymer": "303338",
+    "accent": "e0a323",
+    "alloy": "31353f"
+  },
+  "CX-12": {
+    "slug": "lock-cx-12-phoenix",
+    "family": "Phoenix",
+    "category": "lockChip",
+    "polymer": "a33236",
+    "accent": "f42e2b",
+    "alloy": "9f3034"
+  },
+  "CX-13": {
+    "slug": "lock-cx-13-bahamut",
+    "family": "Bahamut",
+    "category": "lockChip",
+    "polymer": "f43591",
+    "accent": "ebf40e",
+    "alloy": "f43490"
+  },
+  "CX-14": {
+    "slug": "lock-cx-14-knight",
+    "family": "Knight",
+    "category": "lockChip",
+    "polymer": "747475",
+    "accent": "dcec26",
+    "alloy": "96a2ae"
+  },
+  "CX-15": {
+    "slug": "lock-cx-15-ragna",
+    "family": "Ragna",
+    "category": "lockChip",
+    "polymer": "f46818",
+    "accent": "f4111a",
+    "alloy": "f46617"
+  },
+  "CX-16": {
+    "slug": "lock-cx-16-bahamut",
+    "family": "Bahamut",
+    "category": "lockChip",
+    "polymer": "d2cec0",
+    "accent": "cff43f",
+    "alloy": "96a2ae"
+  },
+  "CX-17-01": {
+    "slug": "lock-cx-17-01-unicorn",
+    "family": "Unicorn",
+    "category": "lockChip",
+    "polymer": "6945a4",
+    "accent": "60c2e0",
+    "alloy": "65449f"
+  },
+  "CX-17-02": {
+    "slug": "lock-cx-17-02-unicorn",
+    "family": "Unicorn",
+    "category": "lockChip",
+    "polymer": "f43a92",
+    "accent": "dd0e87",
+    "alloy": "f43d95"
+  },
+  "CX-18-01": {
+    "slug": "lock-cx-18-01-brachio",
+    "family": "Brachio",
+    "category": "lockChip",
+    "polymer": "40a99c",
+    "accent": "17b9f4",
+    "alloy": "43b2a4"
+  },
+  "CX-18-02": {
+    "slug": "lock-cx-18-02-brachio",
+    "family": "Brachio",
+    "category": "lockChip",
+    "polymer": "f4b20e",
+    "accent": "f4b120",
+    "alloy": "f4c50e"
+  },
+  "CX-18-03": {
+    "slug": "lock-cx-18-03-brachio",
+    "family": "Brachio",
+    "category": "lockChip",
+    "polymer": "333435",
+    "accent": "ea3d67",
+    "alloy": "31353f"
+  },
+  "CX-19-01": {
+    "slug": "lock-cx-19-01-croco",
+    "family": "Croco",
+    "category": "lockChip",
+    "polymer": "0e864c",
+    "accent": "0eb040",
+    "alloy": "0e834d"
+  },
+  "CX-19-02": {
+    "slug": "lock-cx-19-02-croco",
+    "family": "Croco",
+    "category": "lockChip",
+    "polymer": "59b3ea",
+    "accent": "5ab9f4",
+    "alloy": "5fbaed"
+  },
+  "CX-19-03": {
+    "slug": "lock-cx-19-03-croco",
+    "family": "Croco",
+    "category": "lockChip",
+    "polymer": "f44a37",
+    "accent": "f45e4a",
+    "alloy": "f44a37"
+  },
+  "CX-20-01": {
+    "slug": "lock-cx-20-01-phoenix",
+    "family": "Phoenix",
+    "category": "lockChip",
+    "polymer": "888085",
+    "accent": "ed1021",
+    "alloy": "96a2ae"
+  },
+  "BX-50-05": {
+    "slug": "lock-bx-50-05-wolf",
+    "family": "Wolf",
+    "category": "lockChip",
+    "polymer": "464749",
+    "accent": "f4dc4e",
+    "alloy": "96a2ae"
+  },
+  "BX-50-06": {
+    "slug": "lock-bx-50-06-cerberus",
+    "family": "Cerberus",
+    "category": "lockChip",
+    "polymer": "dcbc3f",
+    "accent": "e8d756",
+    "alloy": "e2ca56"
+  },
+  "BX-55-03": {
+    "slug": "lock-bx-55-03-leon",
+    "family": "Leon",
+    "category": "lockChip",
+    "polymer": "525356",
+    "accent": "f4ed51",
+    "alloy": "96a2ae"
+  },
+  "BX-55-04": {
+    "slug": "lock-bx-55-04-fox",
+    "family": "Fox",
+    "category": "lockChip",
+    "polymer": "0e5d99",
+    "accent": "cb574a",
+    "alloy": "0e4c7f"
+  },
+  "BXC-13": {
+    "slug": "lock-bxc-13-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "3d3e3f",
+    "accent": "f2a844",
+    "alloy": "31353f"
+  },
+  "BXC-19": {
+    "slug": "lock-bxc-19-bahamut",
+    "family": "Bahamut",
+    "category": "lockChip",
+    "polymer": "6d8088",
+    "accent": "f4cd51",
+    "alloy": "96a2ae"
+  },
+  "BXC-21": {
+    "slug": "lock-bxc-21-kid",
+    "family": "Kid",
+    "category": "lockChip",
+    "polymer": "ceced3",
+    "accent": "88888b",
+    "alloy": "96a2ae"
+  },
+  "BXG-38": {
+    "slug": "lock-bxg-38-leon",
+    "family": "Leon",
+    "category": "lockChip",
+    "polymer": "e3ad5f",
+    "accent": "f41c1a",
+    "alloy": "d1a05b"
+  },
+  "BXG-43": {
+    "slug": "lock-bxg-43-wizard",
+    "family": "Wizard",
+    "category": "lockChip",
+    "polymer": "f43782",
+    "accent": "f4356d",
+    "alloy": "f43985"
+  },
+  "BXG-45": {
+    "slug": "lock-bxg-45-pegasus",
+    "family": "Pegasus",
+    "category": "lockChip",
+    "polymer": "f4577e",
+    "accent": "f45f8c",
+    "alloy": "f45b82"
+  },
+  "BXG-51": {
+    "slug": "lock-bxg-51-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "474846",
+    "accent": "bff446",
+    "alloy": "31353f"
+  },
+  "BXG-57-01": {
+    "slug": "lock-bxg-57-01-eva",
+    "family": "Eva",
+    "category": "lockChip",
+    "polymer": "c4c2cd",
+    "accent": "f4e83c",
+    "alloy": "96a2ae"
+  },
+  "BXG-57-02": {
+    "slug": "lock-bxg-57-02-eva",
+    "family": "Eva",
+    "category": "lockChip",
+    "polymer": "0e9c4b",
+    "accent": "84d346",
+    "alloy": "0e9147"
+  },
+  "BXG-57-03": {
+    "slug": "lock-bxg-57-03-eva",
+    "family": "Eva",
+    "category": "lockChip",
+    "polymer": "e39a22",
+    "accent": "f4a82c",
+    "alloy": "d18e1e"
+  },
+  "BXG-64": {
+    "slug": "lock-bxg-64-bahamut",
+    "family": "Bahamut",
+    "category": "lockChip",
+    "polymer": "e78a2d",
+    "accent": "f4c754",
+    "alloy": "f1912e"
+  },
+  "BXG-65": {
+    "slug": "lock-bxg-65-valkyrie",
+    "family": "Valkyrie",
+    "category": "lockChip",
+    "polymer": "595b66",
+    "accent": "c62225",
+    "alloy": "f40e2c"
+  },
+  "BXG-70-01": {
+    "slug": "lock-bxg-70-01-tiga",
+    "family": "Tiga",
+    "category": "lockChip",
+    "polymer": "f43243",
+    "accent": "f42c3f",
+    "alloy": "f43746"
+  },
+  "BXG-70-11": {
+    "slug": "lock-bxg-70-11-tiga",
+    "family": "Tiga",
+    "category": "lockChip",
+    "polymer": "787d85",
+    "accent": "31c0f4",
+    "alloy": "96a2ae"
+  },
+  "BXG-79": {
+    "slug": "lock-bxg-79-hornet",
+    "family": "Hornet",
+    "category": "lockChip",
+    "polymer": "ece143",
+    "accent": "f4cb5f",
+    "alloy": "ebe348"
+  },
+  "BXG-80": {
+    "slug": "lock-bxg-80-kraken",
+    "family": "Kraken",
+    "category": "lockChip",
+    "polymer": "9d4a9d",
+    "accent": "16aacb",
+    "alloy": "9e4b9c"
+  },
+  "BXG-81": {
+    "slug": "lock-bxg-81-bucks",
+    "family": "Bucks",
+    "category": "lockChip",
+    "polymer": "f46430",
+    "accent": "f48d51",
+    "alloy": "f46936"
+  },
+  "BXH-00-01": {
+    "slug": "lock-bxh-00-01-drake",
+    "family": "Drake",
+    "category": "lockChip",
+    "polymer": "4979ce",
+    "accent": "3da1c4",
+    "alloy": "4a76ce"
+  },
+  "BXH-14": {
+    "slug": "lock-bxh-14-valkyrie",
+    "family": "Valkyrie",
+    "category": "lockChip",
+    "polymer": "f2af23",
+    "accent": "d6c245",
+    "alloy": "f4e330"
+  },
+  "BXH-15": {
+    "slug": "lock-bxh-15-perseus",
+    "family": "Perseus",
+    "category": "lockChip",
+    "polymer": "cea143",
+    "accent": "f4cd36",
+    "alloy": "aa8536"
+  },
+  "BXH-16-01": {
+    "slug": "lock-bxh-16-01-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "b37d17",
+    "accent": "b6a641",
+    "alloy": "af7b1a"
+  },
+  "BXH-16-02": {
+    "slug": "lock-bxh-16-02-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "7f7e7f",
+    "accent": "545354",
+    "alloy": "96a2ae"
+  },
+  "BXH-16-03": {
+    "slug": "lock-bxh-16-03-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "80563a",
+    "accent": "543926",
+    "alloy": "81593d"
+  },
+  "BXH-17": {
+    "slug": "lock-bxh-17-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "6c739e",
+    "accent": "59efe9",
+    "alloy": "96a2ae"
+  },
+  "BXH-22": {
+    "slug": "lock-bxh-22-ragna",
+    "family": "Ragna",
+    "category": "lockChip",
+    "polymer": "ac8538",
+    "accent": "f4d52f",
+    "alloy": "92712e"
+  },
+  "BXH-23": {
+    "slug": "lock-bxh-23-drake",
+    "family": "Drake",
+    "category": "lockChip",
+    "polymer": "5073e4",
+    "accent": "42acda",
+    "alloy": "597bed"
+  },
+  "UX-15-03": {
+    "slug": "lock-ux-15-03-hells",
+    "family": "Hells",
+    "category": "lockChip",
+    "polymer": "cdcb28",
+    "accent": "c6cb27",
+    "alloy": "cecc29"
+  },
+  "UX-18-03": {
+    "slug": "lock-ux-18-03-pegasus",
+    "family": "Pegasus",
+    "category": "lockChip",
+    "polymer": "7e90e8",
+    "accent": "61a3f4",
+    "alloy": "8194ed"
+  },
+  "UX-18-04": {
+    "slug": "lock-ux-18-04-sol",
+    "family": "Sol",
+    "category": "lockChip",
+    "polymer": "dedee6",
+    "accent": "f49f16",
+    "alloy": "96a2ae"
+  },
+  "G1677": {
+    "slug": "lock-g1677-dran",
+    "family": "Dran",
+    "category": "lockChip",
+    "polymer": "d9dbe4",
+    "accent": "30b4f4",
+    "alloy": "96a2ae"
+  },
+  "G1678": {
+    "slug": "lock-g1678-incendio",
+    "family": "Hells",
+    "category": "lockChip",
+    "polymer": "464645",
+    "accent": "f4ba43",
+    "alloy": "31353f"
+  },
+  "G1679": {
+    "slug": "lock-g1679-wizard",
+    "family": "Wizard",
+    "category": "lockChip",
+    "polymer": "c3ed59",
+    "accent": "f4d23d",
+    "alloy": "bfea54"
+  },
+  "G1680": {
+    "slug": "lock-g1680-perseus",
+    "family": "Perseus",
+    "category": "lockChip",
+    "polymer": "5c38a1",
+    "accent": "5ad6e8",
+    "alloy": "56339d"
+  },
+  "G1681": {
+    "slug": "lock-g1681-fox",
+    "family": "Fox",
+    "category": "lockChip",
+    "polymer": "bebebf",
+    "accent": "e8575d",
+    "alloy": "96a2ae"
+  },
+  "G1682": {
+    "slug": "lock-g1682-hornet",
+    "family": "Hornet",
+    "category": "lockChip",
+    "polymer": "f4c676",
+    "accent": "f4f161",
+    "alloy": "f4c171"
+  },
+  "G1683": {
+    "slug": "lock-g1683-kraken",
+    "family": "Kraken",
+    "category": "lockChip",
+    "polymer": "9af44b",
+    "accent": "30e9c7",
+    "alloy": "97f451"
+  },
+  "G1684": {
+    "slug": "lock-g1684-stag",
+    "family": "Bucks",
+    "category": "lockChip",
+    "polymer": "f4af1e",
+    "accent": "f4c233",
+    "alloy": "f4ab1e"
+  },
+  "G2350": {
+    "slug": "lock-g2350-pegasus",
+    "family": "Pegasus",
+    "category": "lockChip",
+    "polymer": "cff447",
+    "accent": "41aef4",
+    "alloy": "cdf449"
+  },
+  "G2746": {
+    "slug": "lock-g2746-rhino",
+    "family": "Rhino",
+    "category": "lockChip",
+    "polymer": "778693",
+    "accent": "4e5961",
+    "alloy": "96a2ae"
+  },
+  "G2747": {
+    "slug": "lock-g2747-cerberus",
+    "family": "Cerberus",
+    "category": "lockChip",
+    "polymer": "48555c",
+    "accent": "e04f54",
+    "alloy": "96a2ae"
+  },
+  "G2748": {
+    "slug": "lock-g2748-leon",
+    "family": "Leon",
+    "category": "lockChip",
+    "polymer": "403632",
+    "accent": "f4ce34",
+    "alloy": "31353f"
+  },
+  "G2750": {
+    "slug": "lock-g2750-enlil",
+    "family": "Enlil",
+    "category": "lockChip",
+    "polymer": "395cb5",
+    "accent": "24aac4",
+    "alloy": "96a2ae"
+  },
+  "G2752": {
+    "slug": "lock-g2752-unicorn",
+    "family": "Unicorn",
+    "category": "lockChip",
+    "polymer": "6945a4",
+    "accent": "60c2e0",
+    "alloy": "65449f"
+  },
+  "G3028-03": {
+    "slug": "lock-g3028-03-emperor",
+    "family": "Emperor",
+    "category": "lockChip",
+    "polymer": "303338",
+    "accent": "e0a323",
+    "alloy": "31353f"
+  },
+  "G3084-05": {
+    "slug": "lock-g3084-05-hornet",
+    "family": "Hornet",
+    "category": "lockChip",
+    "polymer": "f4c676",
+    "accent": "f4f161",
+    "alloy": "f4c171"
+  },
+  "G3084-06": {
+    "slug": "lock-g3084-06-kraken",
+    "family": "Kraken",
+    "category": "lockChip",
+    "polymer": "9af44b",
+    "accent": "30e9c7",
+    "alloy": "97f451"
+  },
+  "G3607-01": {
+    "slug": "lock-g3607-01-afc",
+    "family": "AFC",
+    "category": "lockChip",
+    "polymer": "141516",
+    "accent": "d80e0e",
+    "alloy": "31353f"
+  },
+  "G3607-02": {
+    "slug": "lock-g3607-02-nfc",
+    "family": "NFC",
+    "category": "lockChip",
+    "polymer": "bac6c9",
+    "accent": "0e26ba",
+    "alloy": "96a2ae"
+  },
+  "G4562": {
+    "slug": "lock-g4562-ragna",
+    "family": "Ragna",
+    "category": "lockChip",
+    "polymer": "f46818",
+    "accent": "f4111a",
+    "alloy": "f46617"
+  },
+  "G4563": {
+    "slug": "lock-g4563-knight",
+    "family": "Knight",
+    "category": "lockChip",
+    "polymer": "747475",
+    "accent": "dcec26",
+    "alloy": "96a2ae"
+  },
+  "G4565": {
+    "slug": "lock-g4565-croc",
+    "family": "Croco",
+    "category": "lockChip",
+    "polymer": "75af5c",
+    "accent": "f48d5c",
+    "alloy": "86c062"
+  },
+  "G4566": {
+    "slug": "lock-g4566-brachio",
+    "family": "Brachio",
+    "category": "lockChip",
+    "polymer": "40a99c",
+    "accent": "17b9f4",
+    "alloy": "43b2a4"
+  },
+  "G4572": {
+    "slug": "lock-g4572-bahamut",
+    "family": "Bahamut",
+    "category": "lockChip",
+    "polymer": "f43591",
+    "accent": "ebf40e",
+    "alloy": "f43490"
+  },
+  "G4706-01": {
+    "slug": "lock-g4706-01-wolf",
+    "family": "Wolf",
+    "category": "lockChip",
+    "polymer": "0fc4ab",
+    "accent": "25b9d0",
+    "alloy": "0ec2a9"
+  }
+}
