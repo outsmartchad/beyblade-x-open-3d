@@ -1,8 +1,9 @@
 import { createHash } from "node:crypto";
-import { assemble, defaults } from "../studio/assembly.ts";
+import { assemble, defaults, allLayers } from "../studio/assembly.ts";
 import { packGLB } from "../studio/glb.ts";
 import {
   details,
+  stockBuild,
   search,
   saveVerified,
   receiveVerified,
@@ -54,12 +55,22 @@ function pick(category, query, notes) {
 
 export function buildCombo(args) {
   const notes = [];
-  const parts = {
-    blade: pick("blade", args.blade, notes),
-    bit: pick("bit", args.bit, notes),
-  };
-  if (args.ratchet != null)
-    parts.ratchet = pick("ratchet", args.ratchet, notes);
+  const parts = {};
+  if (args.stock != null) {
+    if (allLayers.some((layer) => args[layer] != null))
+      throw Error("Use one stock code or select the layers individually.");
+    const release = stockBuild(args.stock);
+    if (!release)
+      throw Error(
+        "Unknown or preview-only stock code. Use search_models for a downloadable edition.",
+      );
+    for (const [layer, slug] of Object.entries(release.parts))
+      parts[layer] = details(slug);
+    notes.push(release.code + " · " + release.name);
+  }
+  for (const layer of allLayers) {
+    if (args[layer] != null) parts[layer] = pick(layer, args[layer], notes);
+  }
   const combo = assemble(parts, args.grams);
   notes.push(
     "Estimated for display. Height is derived from the aligned meshes. Center of mass uses surface centroids weighted by reference or supplied masses. Median values fill gaps. No performance or legal play prediction.",

@@ -38,6 +38,11 @@ def build(root: Path) -> dict:
         ("ratchets", "ratchet", "parametric-cad-v4"),
         ("bits", "bit", "parametric-cad-v4"),
         ("blades-clean", "blade-clean", "layered-vector-cad-v4"),
+        ("lock-chips", "lockChip", "cx-carrier-cad-v1"),
+        ("main-blades", "mainBlade", "cx-carrier-cad-v1"),
+        ("over-blades", "overBlade", "cx-carrier-cad-v1"),
+        ("metal-blades", "metalBlade", "cx-carrier-cad-v1"),
+        ("assist-blades", "assistBlade", "cx-carrier-cad-v1"),
     ]
     for folder, category, generator in specs:
         d = root / "models" / folder
@@ -57,7 +62,7 @@ def build(root: Path) -> dict:
                 "name": label["name"],
                 **({"aliases": label["aliases"]} if label.get("aliases") else {}),
                 "category": category,
-                "generator": generator,
+                "generator": "regional-chassis-cad-v1" if slug.startswith("hasbro-") else generator,
                 "glb": glb.relative_to(root).as_posix(),
                 "usdz": usdz.relative_to(root).as_posix(),
                 "usdz_bytes": len(usdz_bytes),
@@ -79,6 +84,8 @@ def build(root: Path) -> dict:
             "ratchets": sum(1 for a in assets if a["category"] == "ratchet"),
             "bits": sum(1 for a in assets if a["category"] == "bit"),
             "bladesClean": sum(1 for a in assets if a["category"] == "blade-clean"),
+            **{key + "s": sum(a["category"] == key for a in assets)
+               for _, key, _ in specs[3:]},
         },
         "assets": assets,
     }

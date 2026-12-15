@@ -176,12 +176,17 @@
       <div class="sub">Clean-room parametric CAD &amp; DGX Spark meshes · GLB + ARKit USDZ</div>
     </header>
     <div class="controls">
-      <input id="search" type="search" placeholder="Filter parts (e.g. 3-60, DB, dran)..." />
+      <input id="search" type="search" placeholder="Find a code, part or slug" />
       <div class="tabs" id="tabs">
         <button class="tab active" data-cat="all">All</button>
         <button class="tab" data-cat="ratchet">Ratchets</button>
         <button class="tab" data-cat="bit">Bits</button>
-        <button class="tab" data-cat="blade-clean">Clean Blades</button>
+        <button class="tab" data-cat="blade-clean">Blades</button>
+        <button class="tab" data-cat="lockChip">Lock Chips</button>
+        <button class="tab" data-cat="mainBlade">Main</button>
+        <button class="tab" data-cat="overBlade">Over</button>
+        <button class="tab" data-cat="metalBlade">Metal</button>
+        <button class="tab" data-cat="assistBlade">Assist</button>
       </div>
     </div>
     <div class="list" id="list"></div>
@@ -257,7 +262,7 @@
         name.textContent = it.code + " · " + it.name;
         const badge = document.createElement("span");
         badge.className = "badge";
-        badge.textContent = it.category;
+        badge.textContent = it.category === "blade-clean" ? "Blade" : it.category.replace(/([A-Z])/g, " $1").replace(/^./, c => c.toUpperCase());
         btn.title = it.slug;
         btn.append(name, badge);
         btn.onclick = () => selectItem(it);
